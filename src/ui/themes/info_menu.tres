@@ -14,9 +14,9 @@ corner_radius_top_left = 45
 corner_radius_top_right = 45
 corner_radius_bottom_right = 45
 corner_radius_bottom_left = 45
-expand_margin_left = 40.0
+expand_margin_left = 50.0
 expand_margin_top = 40.0
-expand_margin_right = 40.0
+expand_margin_right = 50.0
 expand_margin_bottom = 40.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r8tr7"]
@@ -30,9 +30,9 @@ corner_radius_top_right = 45
 corner_radius_bottom_right = 45
 corner_radius_bottom_left = 45
 expand_margin_left = 40.0
-expand_margin_top = 40.0
+expand_margin_top = 35.0
 expand_margin_right = 40.0
-expand_margin_bottom = 40.0
+expand_margin_bottom = 35.0
 shadow_color = Color(0.03137255, 0, 0.33333334, 0.27450982)
 shadow_size = 4
 shadow_offset = Vector2(-11, 25)
@@ -65,10 +65,10 @@ corner_radius_top_left = 45
 corner_radius_top_right = 45
 corner_radius_bottom_right = 45
 corner_radius_bottom_left = 45
-expand_margin_left = 40.0
-expand_margin_top = 20.0
-expand_margin_right = 40.0
-expand_margin_bottom = 20.0
+expand_margin_left = 50.0
+expand_margin_top = 25.0
+expand_margin_right = 50.0
+expand_margin_bottom = 25.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_werqd"]
 bg_color = Color(0.4028082, 0.27278757, 0.5896613, 1)
@@ -114,7 +114,7 @@ DescriptionText/colors/font_outline_color = Color(0.3029196, 0.04959947, 0.26600
 DescriptionText/colors/font_shadow_color = Color(0, 0, 0, 0.39215687)
 DescriptionText/constants/outline_size = 5
 DescriptionText/constants/shadow_outline_size = 5
-DescriptionText/font_sizes/font_size = 24
+DescriptionText/font_sizes/font_size = 26
 DescriptionText/fonts/font = ExtResource("2_o74nu")
 InfoHeader/base_type = &"Label"
 InfoHeader/colors/font_color = Color(1, 1, 1, 1)
