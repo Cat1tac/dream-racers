@@ -1,6 +1,7 @@
 class_name UIManager extends Node
 
 var current_state: State = State.NONE
+@onready var title_screen: UIState = %TitleScreen
 @onready var main_menu: UIState = %MainMenu
 @onready var character_select: UIState = %CharacterSelect
 @onready var track_select: UIState = %TrackSelect
@@ -18,7 +19,8 @@ var seconds_per_beat:= 60.0/170.0 # used for precise timing calculations
 
 ## defined states that the UI can be in
 enum State {
-	NONE, 
+	NONE,
+	TITLE_SCREEN, 
 	MAIN_MENU, 
 	CHAR_SELECT, 
 	TRACK_SELECT,
@@ -29,9 +31,28 @@ func _ready() -> void:
 	_default_music_bus_fx()
 	main_music.play()
 	switch_music_stage(1)
-	if main_menu.visible:
-		current_state = State.MAIN_MENU
+	if title_screen.visible:
+		current_state = State.TITLE_SCREEN
 		main_menu.set_initial_focus(race_button)
+
+func _input(event: InputEvent) -> void:
+	for player : PlayerDefinition in GameManager.player_list:
+		if event.is_action_pressed(player.controls.actions["start"]) and current_state == State.TITLE_SCREEN:
+			title_screen.transition_to_state(main_menu)
+			is_transitioning = true
+			await title_screen.transition_finished
+			is_transitioning = false 
+			
+			current_state = State.MAIN_MENU
+			main_menu.set_initial_focus(race_button)
+		
+		elif event.is_action_pressed(player.controls.actions["backwards"]) and current_state == State.MAIN_MENU:
+			main_menu.transition_to_state(title_screen)
+			is_transitioning = true
+			await main_menu.transition_finished
+			is_transitioning = false 
+			
+			current_state = State.TITLE_SCREEN
 
 #region forward transitions
 func _race_button_pressed() -> void:
