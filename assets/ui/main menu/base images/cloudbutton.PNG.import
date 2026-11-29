@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbwy1243tnie6"
-path="res://.godot/imported/IMG_3464.PNG-9acad1ebb7f2f3ff7695d06739cbf351.ctex"
+path="res://.godot/imported/cloudbutton.PNG-d48553055c05cbd614c5c44d1f331597.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ui/main menu/base images/IMG_3464.PNG"
-dest_files=["res://.godot/imported/IMG_3464.PNG-9acad1ebb7f2f3ff7695d06739cbf351.ctex"]
+source_file="res://assets/ui/main menu/base images/cloudbutton.PNG"
+dest_files=["res://.godot/imported/cloudbutton.PNG-d48553055c05cbd614c5c44d1f331597.ctex"]
 
 [params]
 

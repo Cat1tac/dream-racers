@@ -6,7 +6,7 @@ var current_state: State = State.NONE
 @onready var character_select: UIState = %CharacterSelect
 @onready var track_select: UIState = %TrackSelect
 
-@onready var race_button: Button = $UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonVBox/RaceButton
+@onready var race_button: Button = %RaceButton
 @onready var track_icon_1: TextureButton = $UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1/TrackButton
 
 var is_transitioning: bool
