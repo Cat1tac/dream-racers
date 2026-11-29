@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://buqdt7lch34oc"]
 
-[ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info/info_screen.tscn" id="1_ii5m8"]
+[ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info menu/info_screen.tscn" id="1_ii5m8"]
 [ext_resource type="Texture2D" uid="uid://1ej7nguurprq" path="res://assets/ui/ui/Graphic.png" id="2_lp74i"]
-[ext_resource type="Script" uid="uid://b2bm86x6xi160" path="res://src/ui/scripts/info/controls_screen.gd" id="2_tankw"]
+[ext_resource type="Script" uid="uid://b2bm86x6xi160" path="res://src/ui/scripts/info menu/controls_screen.gd" id="2_tankw"]
 [ext_resource type="Texture2D" uid="uid://cc8ck4keppajc" path="res://icon.svg" id="4_eii3s"]
 
 [node name="ControlScreen" unique_id=1631472116 instance=ExtResource("1_ii5m8")]

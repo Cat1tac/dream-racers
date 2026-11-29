@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c85t2nbbmxqqg"]
 
-[ext_resource type="Script" uid="uid://dci7b4cdodyp0" path="res://src/ui/stats_page.gd" id="1_ivopo"]
+[ext_resource type="Script" uid="uid://dci7b4cdodyp0" path="res://src/ui/scripts/stats_page.gd" id="1_ivopo"]
 
 [node name="Stats_Page2" type="ColorRect" unique_id=1871581490]
 anchors_preset = -1

@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://cregn2by6jp8h"]
+
+[ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info menu/info_screen.tscn" id="1_u84w1"]
+[ext_resource type="Script" uid="uid://0slblp5o7cup" path="res://src/ui/scripts/info menu/interactables_screen.gd" id="2_k30g8"]
+[ext_resource type="PackedScene" uid="uid://bf2dqsb4a133k" path="res://assets/models/objects/dreamcatcher.glb" id="3_45rlc"]
+[ext_resource type="PackedScene" uid="uid://8h6aoscgguog" path="res://src/gameplay/objects/items/mini_energy.tscn" id="4_6nahv"]
+
+[node name="InteractablesScreen" unique_id=1631472116 instance=ExtResource("1_u84w1")]
+script = ExtResource("2_k30g8")
+
+[node name="HeaderMargin" parent="MainPanel/MainVBox" parent_id_path=PackedInt32Array(1531967798) index="0" unique_id=379201641]
+theme_override_constants/margin_left = 50
+
+[node name="HeaderLabel" parent="MainPanel/MainVBox/HeaderMargin" index="0" unique_id=1602451314]
+text = "Interactables"
+
+[node name="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="0" unique_id=731847935]
+text = "Dreamcatcher"
+
+[node name="SmallEnergyButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="1" unique_id=1110482502]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Stratus Energy"
+
+[node name="BigEnergyButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="2" unique_id=1536193002]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Alto Energy"
+
+[node name="BigCatcherButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="3" unique_id=1707852971]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Bigcatcher"
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="VBoxContainer/MediaPanel" parent_id_path=PackedInt32Array(1792334399) index="0" unique_id=1905017978]
+layout_mode = 2
+mouse_target = true
+
+[node name="SubViewport" type="SubViewport" parent="VBoxContainer/MediaPanel/SubViewportContainer" index="0" unique_id=889395521]
+transparent_bg = true
+size = Vector2i(960, 630)
+
+[node name="Camera3D" type="Camera3D" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport" index="0" unique_id=1374545111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+
+[node name="ItemRoot" type="Node3D" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport" index="1" unique_id=989204677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.052175105, -0.72325325)
+
+[node name="Dreamcatcher" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport/ItemRoot" index="0" unique_id=1949491489 instance=ExtResource("3_45rlc")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+visible = false
+
+[node name="Mini Energy" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport/ItemRoot" index="1" unique_id=2021759024 instance=ExtResource("4_6nahv")]
+
+[node name="SpotLight3D" type="SpotLight3D" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport" index="2" unique_id=1572901611]
+transform = Transform3D(1, 0, 0, 0, 0.5304781, 0.8476986, 0, -0.8476986, 0.5304781, 0, 4, 2.8047528)
+light_energy = 16.0
+spot_range = 6.125
+spot_attenuation = 0.8
+spot_angle = 46.488148
+
+[node name="DescriptionHeader" parent="VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox" parent_id_path=PackedInt32Array(724515666) index="0" unique_id=1118737400]
+theme_override_font_sizes/font_size = 48
+
+[node name="DescriptionBody" parent="VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox" parent_id_path=PackedInt32Array(724515666) index="1" unique_id=2074995379]
+theme_override_font_sizes/font_size = 32

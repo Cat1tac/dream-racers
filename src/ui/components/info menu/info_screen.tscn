@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://byllamuj5kk5i"]
 
 [ext_resource type="Theme" uid="uid://d17rcjumxbjua" path="res://src/ui/themes/info_menu.tres" id="1_rtefb"]
-[ext_resource type="Script" uid="uid://dix5gpg0a52po" path="res://src/ui/scripts/info/info_screen.gd" id="1_y8ntq"]
-[ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/UIAudio.tscn" id="3_qa6yi"]
+[ext_resource type="Script" uid="uid://dix5gpg0a52po" path="res://src/ui/scripts/info menu/info_screen.gd" id="1_y8ntq"]
+[ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/components/UIAudio.tscn" id="3_qa6yi"]
 
 [node name="InfoScreen" type="Control" unique_id=1631472116]
 layout_mode = 3
@@ -101,6 +101,7 @@ theme_override_constants/margin_bottom = 20
 layout_mode = 2
 
 [node name="DescriptionHeader" type="Label" parent="VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox" unique_id=1118737400]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 0
 theme = ExtResource("1_rtefb")
@@ -108,6 +109,7 @@ theme_type_variation = &"DescriptionHeader"
 text = "Header"
 
 [node name="DescriptionBody" type="Label" parent="VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox" unique_id=2074995379]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(920, 360)
 layout_mode = 2
 size_flags_vertical = 3

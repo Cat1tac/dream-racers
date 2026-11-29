@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cmbvotuw1fwyx"]
+
+[ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info menu/info_screen.tscn" id="1_5c167"]
+[ext_resource type="Script" uid="uid://bmidx2isvjefl" path="res://src/ui/scripts/info menu/credits_screen.gd" id="2_f0gwr"]
+
+[node name="CreditsScreen" unique_id=1631472116 instance=ExtResource("1_5c167")]
+script = ExtResource("2_f0gwr")
+
+[node name="HeaderLabel" parent="MainPanel/MainVBox/HeaderMargin" parent_id_path=PackedInt32Array(379201641) index="0" unique_id=1602451314]
+text = "Credits"
+
+[node name="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="0" unique_id=731847935]
+text = "Overview"
+
+[node name="ProgrammingButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="1" unique_id=289486061]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Programming"
+
+[node name="ArtButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="2" unique_id=1728818326]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Art"
+
+[node name="SoundButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="3" unique_id=1698976553]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Sound"
+
+[node name="MediaPanel" parent="VBoxContainer" parent_id_path=PackedInt32Array(787430363) index="0" unique_id=1792334399]
+visible = false
+
+[node name="DescriptionPanel" parent="VBoxContainer" parent_id_path=PackedInt32Array(787430363) index="1" unique_id=1031682619]
+custom_minimum_size = Vector2(960, 1080)
+
+[node name="DescriptionVBox" parent="VBoxContainer/DescriptionPanel/DescriptionMargin" parent_id_path=PackedInt32Array(1127100113) index="0" unique_id=724515666]
+theme_override_constants/separation = 15
+
+[node name="DescriptionHeader" parent="VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox" index="0" unique_id=1118737400]
+unique_name_in_owner = true
+theme_override_font_sizes/font_size = 60
+
+[node name="DescriptionBody" parent="VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox" index="1" unique_id=2074995379]
+unique_name_in_owner = true
+theme_override_font_sizes/font_size = 36
+horizontal_alignment = 1

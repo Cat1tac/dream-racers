@@ -6,9 +6,8 @@ extends InfoScreen
 @onready var big_catcher_button: Button = %BigCatcherButton
 
 # text
-@onready var header: Label = $VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox/DescriptionHeader
-@onready var body: Label = $VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox/DescriptionBody
-
+@onready var header: Label = %DescriptionHeader
+@onready var body: Label = %DescriptionBody
 
 func _process(_delta: float) -> void:
 	match get_viewport().gui_get_focus_owner():
@@ -24,7 +23,8 @@ func _process(_delta: float) -> void:
 #region Descriptions
 func _set_dreamcatcher_text() -> void:
 	header.text = "Dreamcatcher"
-	body.text = "Spin into a dreamcatcher to gain a boost that increases based on Gear Level and briefly pauses your Gear Time.
+	body.text = "Spin into a dreamcatcher to gain a boost that increases based on Gear Level and briefly pauses your Gear Time.\n
+				\"It is said to bring pleasant dreams and absorb nightmares...\"
 				"
 
 func _set_small_energy_text() -> void:
