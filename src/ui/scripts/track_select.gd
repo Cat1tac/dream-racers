@@ -1,7 +1,7 @@
 extends UIState
 
 @onready var back_button: NavButton = $BackButtonMargin/BackButton
-@onready var next_button: NavButton = $NextButtonMargin/NextButton
+@onready var next_button: NavButton = $NextButtonMargin/SpeedButton
 @onready var track_nametag: Label = $VBoxContainer/SelectedTrackView/Track_Nametag
 @export var track_names: Array[String]
 

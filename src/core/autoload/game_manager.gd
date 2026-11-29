@@ -45,11 +45,21 @@ enum SelectedTrack {
 	TREE, ## Dreamy Yggdrasil
 	SHIP, ## Baa Baa Battleship
 }
+
+enum speeds {
+	Sleepwalk,
+	Dreamstride,
+	NightChase,
+}
 #endregion
+
+var speed_multipliers := {speeds.Sleepwalk:0.7,
+							speeds.Dreamstride:1.0,
+							speeds.NightChase:1.3}
 
 ## updates when track is selected from track select
 var current_track: SelectedTrack = SelectedTrack.NONE
-
+var current_speed: speeds = speeds.Dreamstride
 
 func _init() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS

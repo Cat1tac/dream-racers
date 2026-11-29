@@ -681,7 +681,7 @@ func set_up_kart_stats() -> void:
 	traction_factor += kartStats.traction_factor
 	drift_multiplier += kartStats.drift_multiplier
 	air_resistance += kartStats.air_resistance
-	
+	top_speed *= GameManager.speed_multipliers[GameManager.current_speed]
 	boost_top_speed += kartStats.boost_top_speed
 	#drift_charge_speed (in the drift_boost_control function)
 	boost_time_adjust += kartStats.boost_time
