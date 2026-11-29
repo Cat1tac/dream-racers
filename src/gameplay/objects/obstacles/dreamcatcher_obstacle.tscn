@@ -14,7 +14,7 @@ streams_count = 2
 stream_0/stream = ExtResource("3_yebpj")
 stream_1/stream = ExtResource("4_kix6r")
 
-[node name="DreamcatcherObsatcle" type="Node3D" unique_id=186652371]
+[node name="DreamcatcherObstacle" type="Node3D" unique_id=186652371]
 script = ExtResource("1_72clq")
 
 [node name="dreamcatcher" parent="." unique_id=194089328 instance=ExtResource("1_k3och")]

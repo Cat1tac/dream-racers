@@ -233,7 +233,7 @@ area_3d = NodePath("Area3D")
 
 [node name="Stack_Cloud" parent="." unique_id=2052365394 instance=ExtResource("2_rka2m")]
 
-[node name="Energy" parent="Stack_Cloud" index="0" unique_id=1678003582]
+[node name="Energy" parent="Stack_Cloud" index="0" unique_id=250539918]
 surface_material_override/0 = SubResource("ShaderMaterial_23563")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Stack_Cloud/Energy" index="0" unique_id=1674332742]
@@ -241,17 +241,17 @@ light_color = Color(0, 0.9019608, 1, 1)
 light_cull_mask = 4293918724
 omni_range = 1.587
 
-[node name="Cloud_B" parent="Stack_Cloud/Armature_001/Skeleton3D" parent_id_path=PackedInt32Array(2052365394, 1773442672) index="0" unique_id=22451396]
+[node name="Cloud_B" parent="Stack_Cloud/Armature_001/Skeleton3D" parent_id_path=PackedInt32Array(2052365394, 760651102) index="0" unique_id=989877758]
 layers = 4
 cast_shadow = 0
 surface_material_override/0 = SubResource("ShaderMaterial_2t6qf")
 
-[node name="Cloud_M" parent="Stack_Cloud/Armature_001/Skeleton3D" parent_id_path=PackedInt32Array(2052365394, 1773442672) index="1" unique_id=1031583081]
+[node name="Cloud_M" parent="Stack_Cloud/Armature_001/Skeleton3D" parent_id_path=PackedInt32Array(2052365394, 760651102) index="1" unique_id=553764188]
 layers = 4
 cast_shadow = 0
 surface_material_override/0 = SubResource("ShaderMaterial_2t6qf")
 
-[node name="Cloud_T" parent="Stack_Cloud/Armature_001/Skeleton3D" parent_id_path=PackedInt32Array(2052365394, 1773442672) index="2" unique_id=613440555]
+[node name="Cloud_T" parent="Stack_Cloud/Armature_001/Skeleton3D" parent_id_path=PackedInt32Array(2052365394, 760651102) index="2" unique_id=465266830]
 layers = 4
 cast_shadow = 0
 surface_material_override/0 = SubResource("ShaderMaterial_2t6qf")

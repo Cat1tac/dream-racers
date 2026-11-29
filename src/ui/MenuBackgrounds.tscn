@@ -9,7 +9,9 @@
 [ext_resource type="Texture2D" uid="uid://bo3dk2teck8ri" path="res://assets/ui/main menu/base images/sun.png" id="4_wlasd"]
 [ext_resource type="Texture2D" uid="uid://desjchbsnis8q" path="res://assets/ui/main menu/base images/cloudssea.png" id="5_sjquj"]
 [ext_resource type="Texture2D" uid="uid://cwx2m4gn17vf5" path="res://assets/ui/main menu/gradients/clouds_night_gradient.tres" id="7_lge3s"]
+[ext_resource type="Texture2D" uid="uid://dinoslphodhjq" path="res://assets/ui/main menu/base images/nightstarsbg.png" id="7_xaufn"]
 [ext_resource type="Texture2D" uid="uid://d4fc7uh24338m" path="res://assets/ui/main menu/gradients/cloud_twilight_gradient.tres" id="8_0hdvj"]
+[ext_resource type="Texture2D" uid="uid://cv2djn0206w2s" path="res://assets/ui/main menu/base images/moon.png" id="8_gowy0"]
 [ext_resource type="Texture2D" uid="uid://b146ox7oemdoq" path="res://assets/ui/main menu/gradients/clouds_sunset_gradient.tres" id="10_c0bdy"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_sjquj"]
@@ -111,6 +113,30 @@ grow_vertical = 2
 scale = Vector2(0.5, 0.5)
 pivot_offset = Vector2(1920, 1080)
 texture = ExtResource("4_wlasd")
+
+[node name="Stars" type="TextureRect" parent="." unique_id=1256897839]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_xaufn")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="Moon" type="TextureRect" parent="." unique_id=1347688462]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_gowy0")
+expand_mode = 5
+stretch_mode = 4
 
 [node name="Clouds" type="TextureRect" parent="." unique_id=1379269482]
 texture_repeat = 2

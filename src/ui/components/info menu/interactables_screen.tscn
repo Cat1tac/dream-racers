@@ -2,8 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info menu/info_screen.tscn" id="1_u84w1"]
 [ext_resource type="Script" uid="uid://0slblp5o7cup" path="res://src/ui/scripts/info menu/interactables_screen.gd" id="2_k30g8"]
-[ext_resource type="PackedScene" uid="uid://bf2dqsb4a133k" path="res://assets/models/objects/dreamcatcher.glb" id="3_45rlc"]
-[ext_resource type="PackedScene" uid="uid://8h6aoscgguog" path="res://src/gameplay/objects/items/mini_energy.tscn" id="4_6nahv"]
+[ext_resource type="Script" uid="uid://c1ogsetnayq6" path="res://src/ui/scripts/info menu/interactable_media.gd" id="3_45rlc"]
+[ext_resource type="PackedScene" uid="uid://bf2dqsb4a133k" path="res://assets/models/objects/dreamcatcher.glb" id="4_6nahv"]
+[ext_resource type="PackedScene" uid="uid://8h6aoscgguog" path="res://src/gameplay/objects/items/mini_energy.tscn" id="5_7t2bd"]
+[ext_resource type="PackedScene" uid="uid://b23kaovaeco1e" path="res://src/gameplay/objects/items/big_energy.tscn" id="6_2bfpp"]
+[ext_resource type="PackedScene" uid="uid://d3hgqbv7npk6k" path="res://src/gameplay/objects/obstacles/shortcutblock.tscn" id="7_tpmjr"]
 
 [node name="InteractablesScreen" unique_id=1631472116 instance=ExtResource("1_u84w1")]
 script = ExtResource("2_k30g8")
@@ -35,30 +38,49 @@ layout_mode = 2
 theme_type_variation = &"SmallButton"
 text = "Bigcatcher"
 
-[node name="SubViewportContainer" type="SubViewportContainer" parent="VBoxContainer/MediaPanel" parent_id_path=PackedInt32Array(1792334399) index="0" unique_id=1905017978]
+[node name="MediaPanel" parent="VBoxContainer" parent_id_path=PackedInt32Array(787430363) index="0" unique_id=1792334399]
+script = ExtResource("3_45rlc")
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="VBoxContainer/MediaPanel" index="0" unique_id=1905017978]
 layout_mode = 2
 mouse_target = true
 
 [node name="SubViewport" type="SubViewport" parent="VBoxContainer/MediaPanel/SubViewportContainer" index="0" unique_id=889395521]
 transparent_bg = true
+handle_input_locally = false
 size = Vector2i(960, 630)
+render_target_update_mode = 4
 
 [node name="Camera3D" type="Camera3D" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport" index="0" unique_id=1374545111]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09029275, 0.30365723, 0.96658254)
 
 [node name="ItemRoot" type="Node3D" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport" index="1" unique_id=989204677]
+unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.052175105, -0.72325325)
 
-[node name="Dreamcatcher" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport/ItemRoot" index="0" unique_id=1949491489 instance=ExtResource("3_45rlc")]
+[node name="dreamcatcher" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport/ItemRoot" index="0" unique_id=1949491489 groups=["interactables"] instance=ExtResource("4_6nahv")]
+unique_name_in_owner = true
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
 visible = false
 
-[node name="Mini Energy" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport/ItemRoot" index="1" unique_id=2021759024 instance=ExtResource("4_6nahv")]
+[node name="Mini Energy" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport/ItemRoot" index="1" unique_id=2021759024 groups=["interactables"] instance=ExtResource("5_7t2bd")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.30786765, -0.8113675)
+visible = false
+
+[node name="Big Energy" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport/ItemRoot" index="2" unique_id=304012354 groups=["interactables"] instance=ExtResource("6_2bfpp")]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1809138, -0.8185103)
+
+[node name="Shortcutblock" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport/ItemRoot" index="3" unique_id=238529897 groups=["interactables"] instance=ExtResource("7_tpmjr")]
+unique_name_in_owner = true
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.3725326, -1.033575)
+visible = false
 
 [node name="SpotLight3D" type="SpotLight3D" parent="VBoxContainer/MediaPanel/SubViewportContainer/SubViewport" index="2" unique_id=1572901611]
 transform = Transform3D(1, 0, 0, 0, 0.5304781, 0.8476986, 0, -0.8476986, 0.5304781, 0, 4, 2.8047528)
 light_energy = 16.0
-spot_range = 6.125
+spot_range = 10.257887
 spot_attenuation = 0.8
 spot_angle = 46.488148
 
