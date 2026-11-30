@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cwkwov7useclc"]
 
-[ext_resource type="Script" uid="uid://c8lq64rwluv5l" path="res://src/ui/scripts/menu/next_button.gd" id="1_265bg"]
+[ext_resource type="Script" uid="uid://c8lq64rwluv5l" path="res://src/ui/scripts/main menu/next_button.gd" id="1_265bg"]
 [ext_resource type="Texture2D" uid="uid://kcreow7p478r" path="res://assets/ui/main menu/READY.png" id="1_bj8b5"]
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="3_gfyeu"]
 

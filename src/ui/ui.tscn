@@ -1,26 +1,26 @@
 [gd_scene format=3 uid="uid://dt5xamoe48268"]
 
 [ext_resource type="Theme" uid="uid://0fbvbawx3yln" path="res://src/ui/themes/mainmenu_theme.tres" id="1_jlntk"]
-[ext_resource type="Script" uid="uid://b14rojhjw7t7j" path="res://src/ui/scripts/menu/ui_manager.gd" id="1_qemve"]
+[ext_resource type="Script" uid="uid://b14rojhjw7t7j" path="res://src/ui/scripts/main menu/ui_manager.gd" id="1_qemve"]
+[ext_resource type="Script" uid="uid://wubgk1563xmj" path="res://src/ui/scripts/title_screen.gd" id="2_7nkoj"]
 [ext_resource type="Script" uid="uid://cp1d4g0ts4gle" path="res://src/ui/scripts/main_menu.gd" id="2_8wxmc"]
 [ext_resource type="Texture2D" uid="uid://dfnx0uwraggs8" path="res://assets/ui/logos/logo1.png" id="3_d1hbf"]
 [ext_resource type="Script" uid="uid://cvt0e2rfrgy70" path="res://src/ui/scripts/character_select.gd" id="4_7abqo"]
 [ext_resource type="PackedScene" uid="uid://b7iut7u3n03vi" path="res://src/gameplay/player/character/seraphim.tscn" id="5_1kq2p"]
-[ext_resource type="Texture2D" uid="uid://bbwy1243tnie6" path="res://assets/ui/main menu/base images/IMG_3464.PNG" id="5_oqd2e"]
-[ext_resource type="PackedScene" uid="uid://boc2lxjb0h4fk" path="res://src/ui/components/menu/character_button.tscn" id="6_1kq2p"]
-[ext_resource type="PackedScene" uid="uid://dmgpxiaj15x20" path="res://src/ui/components/menu/back_button.tscn" id="6_2auc3"]
+[ext_resource type="PackedScene" uid="uid://boc2lxjb0h4fk" path="res://src/ui/components/main menu/character_button.tscn" id="6_1kq2p"]
+[ext_resource type="PackedScene" uid="uid://dmgpxiaj15x20" path="res://src/ui/components/main menu/back_button.tscn" id="6_2auc3"]
 [ext_resource type="Script" uid="uid://bbq3mvswtwiv3" path="res://src/ui/scripts/track_select.gd" id="6_gucsq"]
 [ext_resource type="PackedScene" uid="uid://c7hrqc4lwuvyo" path="res://src/ui/MenuBackgrounds.tscn" id="7_gucsq"]
 [ext_resource type="PackedScene" uid="uid://bxn0ntd0iqflh" path="res://src/gameplay/player/character/nyx.tscn" id="8_5kva4"]
 [ext_resource type="Texture2D" uid="uid://cd0x1a6rf01se" path="res://assets/models/characters/Seraphim/seraphim_icon.png" id="8_5m051"]
 [ext_resource type="Shader" uid="uid://cmy3tvafck7h0" path="res://src/shaders/changeGradientColor.gdshader" id="8_6s7ef"]
-[ext_resource type="Script" uid="uid://du4i8k5okij7w" path="res://src/ui/scripts/menu/character_view.gd" id="9_5kva4"]
+[ext_resource type="Script" uid="uid://du4i8k5okij7w" path="res://src/ui/scripts/main menu/character_view.gd" id="9_5kva4"]
 [ext_resource type="Texture2D" uid="uid://b5terhl54jqyw" path="res://assets/ui/main menu/gradients/night_gradient.tres" id="9_yo02o"]
-[ext_resource type="PackedScene" uid="uid://cwkwov7useclc" path="res://src/ui/components/menu/next_button.tscn" id="10_ba7qp"]
+[ext_resource type="PackedScene" uid="uid://cwkwov7useclc" path="res://src/ui/components/main menu/next_button.tscn" id="10_ba7qp"]
 [ext_resource type="Texture2D" uid="uid://dwr06xauwjiie" path="res://assets/ui/main menu/gradients/twilight_gradient.tres" id="10_eofyr"]
 [ext_resource type="Texture2D" uid="uid://bksmi6psrdomo" path="res://assets/models/characters/Nyx/batQueenIconFullSize.png" id="10_lp5l8"]
 [ext_resource type="Texture2D" uid="uid://bhxa25h4gc0p0" path="res://assets/ui/main menu/gradients/bg_noise_tex.tres" id="11_1kq2p"]
-[ext_resource type="PackedScene" uid="uid://dkisc0g5e2d7t" path="res://src/ui/components/menu/track_button.tscn" id="11_gq7f2"]
+[ext_resource type="PackedScene" uid="uid://dkisc0g5e2d7t" path="res://src/ui/components/main menu/track_button.tscn" id="11_gq7f2"]
 [ext_resource type="Texture2D" uid="uid://5c7g1b2beiti" path="res://assets/ui/main menu/gradients/sunset_gradient.tres" id="12_5kva4"]
 [ext_resource type="PackedScene" uid="uid://b4jxtlyw5rb8o" path="res://src/gameplay/player/character/chambo.tscn" id="12_f2dn1"]
 [ext_resource type="Texture2D" uid="uid://cwx2m4gn17vf5" path="res://assets/ui/main menu/gradients/clouds_night_gradient.tres" id="13_2auc3"]
@@ -32,14 +32,292 @@
 [ext_resource type="Texture2D" uid="uid://mj7eptgccswt" path="res://assets/models/tracks/Baa Baa Battleship/Counting_Sheep_(8026481405).jpg" id="17_v0hue"]
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="18_2x7qr"]
 [ext_resource type="AudioStream" uid="uid://cgkxsqk1u43dq" path="res://assets/audio/music/general/Menu_Theme_V1_3.ogg" id="21_ba7qp"]
-[ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/UIAudio.tscn" id="29_v0hue"]
+[ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/components/UIAudio.tscn" id="29_v0hue"]
+
+[sub_resource type="Animation" id="Animation_7nkoj"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:offset_transform_enabled")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:offset_transform_position_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("UILayer/TitleScreen/VBoxContainer/PromptMargin/PromptLabel:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("UILayer/TitleScreen/VBoxContainer/PromptMargin/PromptLabel:offset_transform_position_ratio")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_5l5n7"]
+resource_name = "enter_left"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:offset_transform_position_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6666667),
+"transitions": PackedFloat32Array(0.35355338, 1),
+"update": 0,
+"values": [Vector2(-1, 0), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.53333336),
+"transitions": PackedFloat32Array(0.37892914, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:offset_transform_enabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("UILayer/TitleScreen/VBoxContainer/PromptMargin/PromptLabel:offset_transform_position_ratio")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-3, 0), Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("UILayer/TitleScreen/VBoxContainer/PromptMargin/PromptLabel:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.43333328, 0.96666664),
+"transitions": PackedFloat32Array(0.5000002, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_2x7qr"]
+resource_name = "enter_right"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:offset_transform_position_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6666667),
+"transitions": PackedFloat32Array(0.35355338, 1),
+"update": 0,
+"values": [Vector2(1, 0), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.53333336),
+"transitions": PackedFloat32Array(0.37892914, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:offset_transform_enabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("UILayer/TitleScreen/VBoxContainer/PromptMargin/PromptLabel:offset_transform_position_ratio")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(3, 0), Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("UILayer/TitleScreen/VBoxContainer/PromptMargin/PromptLabel:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.43333328, 0.96666664),
+"transitions": PackedFloat32Array(0.5000002, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_8c4hj"]
+resource_name = "exit_left"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:offset_transform_position_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.73333335),
+"transitions": PackedFloat32Array(0.329877, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-1.4, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.46666667),
+"transitions": PackedFloat32Array(0.2679438, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("UILayer/TitleScreen/VBoxContainer/LogoMargin/Logo:offset_transform_enabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("UILayer/TitleScreen/VBoxContainer/PromptMargin/PromptLabel:offset_transform_position_ratio")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6597539, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-3, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("UILayer/TitleScreen/VBoxContainer/PromptMargin/PromptLabel:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(0.13397177, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_gfcax"]
+resource_name = "prompt_flicker"
+length = 1.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("UILayer/TitleScreen/VBoxContainer/PromptMargin/PromptLabel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.43333334),
+"transitions": PackedFloat32Array(0.1015316, 0.08246931),
+"update": 1,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gfcax"]
+_data = {
+&"RESET": SubResource("Animation_7nkoj"),
+&"enter_left": SubResource("Animation_5l5n7"),
+&"enter_right": SubResource("Animation_2x7qr"),
+&"exit_left": SubResource("Animation_8c4hj"),
+&"prompt_flicker": SubResource("Animation_gfcax")
+}
 
 [sub_resource type="Animation" id="Animation_7abqo"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:offset_transform_position_ratio")
+tracks/0/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_position_ratio")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -51,19 +329,19 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:modulate")
+tracks/1/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Color(1, 1, 1, 1)]
+"values": [Color(1, 1, 1, 0)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:offset_transform_enabled")
+tracks/2/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_enabled")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -75,7 +353,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_position_ratio")
+tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_position_ratio")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -87,19 +365,19 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:modulate")
+tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Color(1, 1, 1, 1)]
+"values": [Color(1, 1, 1, 0)]
 }
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_enabled")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -147,31 +425,31 @@ tracks/8/keys = {
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("VBoxContainer/LogoMargin:offset_transform_position_ratio")
+tracks/9/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:disabled")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(0, 0)]
+"update": 1,
+"values": [false]
 }
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("VBoxContainer/LogoMargin:modulate")
+tracks/10/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:modulate")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Color(1, 1, 1, 1)]
+"values": [Color(1, 1, 1, 0)]
 }
 tracks/11/type = "value"
 tracks/11/imported = false
 tracks/11/enabled = true
-tracks/11/path = NodePath("VBoxContainer/LogoMargin:offset_transform_enabled")
+tracks/11/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
 tracks/11/interp = 1
 tracks/11/loop_wrap = true
 tracks/11/keys = {
@@ -183,19 +461,19 @@ tracks/11/keys = {
 tracks/12/type = "value"
 tracks/12/imported = false
 tracks/12/enabled = true
-tracks/12/path = NodePath("PromptMargin/PromptLabel:offset_transform_position_ratio")
+tracks/12/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
 tracks/12/interp = 1
 tracks/12/loop_wrap = true
 tracks/12/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(0, 0)]
+"update": 1,
+"values": [false]
 }
 tracks/13/type = "value"
 tracks/13/imported = false
 tracks/13/enabled = true
-tracks/13/path = NodePath("%RaceButton:disabled")
+tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
@@ -204,6 +482,174 @@ tracks/13/keys = {
 "update": 1,
 "values": [false]
 }
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(-0.0012258952),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(-0.0012258952),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("VBoxContainer/ButtonMargin:modulate")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox:modulate")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox:offset_transform_position_ratio")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("%InfoButton:offset_transform_position_ratio")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/24/type = "value"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("%ExitButton:offset_transform_position_ratio")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("%RaceButton:offset_transform_scale")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/26/type = "value"
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/path = NodePath("%InfoButton:offset_transform_scale")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/27/type = "value"
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/path = NodePath("%ExitButton:offset_transform_scale")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_t30i7"]
 resource_name = "enter_left"
@@ -211,11 +657,11 @@ length = 1.5
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:offset_transform_position_ratio")
+tracks/0/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_position_ratio")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.33333334, 0.76666665),
+"times": PackedFloat32Array(0.26666668, 0.73333335),
 "transitions": PackedFloat32Array(0.20306323, 1),
 "update": 0,
 "values": [Vector2(-0.4, 0), Vector2(0, 0)]
@@ -223,11 +669,11 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:modulate")
+tracks/1/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0.33333334, 0.8000001),
+"times": PackedFloat32Array(0.26666668, 0.73333335),
 "transitions": PackedFloat32Array(0.2176377, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
@@ -235,7 +681,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:offset_transform_enabled")
+tracks/2/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_enabled")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -247,11 +693,11 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_position_ratio")
+tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_position_ratio")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0.6, 1.0333333),
+"times": PackedFloat32Array(0.6666667, 1.0333333),
 "transitions": PackedFloat32Array(0.20306323, 1),
 "update": 0,
 "values": [Vector2(-0.4, 0), Vector2(0, 0)]
@@ -259,11 +705,11 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:modulate")
+tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0.6, 1.0666667),
+"times": PackedFloat32Array(0.6666667, 1.0333333),
 "transitions": PackedFloat32Array(0.2176377, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
@@ -271,7 +717,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_enabled")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -283,11 +729,11 @@ tracks/5/keys = {
 tracks/6/type = "value"
 tracks/6/imported = false
 tracks/6/enabled = true
-tracks/6/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/ExitButton:offset_transform_position_ratio")
+tracks/6/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:offset_transform_position_ratio")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
-"times": PackedFloat32Array(0.76666665, 1.2),
+"times": PackedFloat32Array(0.8666666, 1.2),
 "transitions": PackedFloat32Array(0.20306323, 1),
 "update": 0,
 "values": [Vector2(-0.4, 0), Vector2(0, 0)]
@@ -295,11 +741,11 @@ tracks/6/keys = {
 tracks/7/type = "value"
 tracks/7/imported = false
 tracks/7/enabled = true
-tracks/7/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/ExitButton:modulate")
+tracks/7/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:modulate")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
-"times": PackedFloat32Array(0.8, 1.2666667),
+"times": PackedFloat32Array(0.9, 1.2666667),
 "transitions": PackedFloat32Array(0.2176377, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
@@ -307,7 +753,7 @@ tracks/7/keys = {
 tracks/8/type = "value"
 tracks/8/imported = false
 tracks/8/enabled = true
-tracks/8/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/ExitButton:offset_transform_enabled")
+tracks/8/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:offset_transform_enabled")
 tracks/8/interp = 1
 tracks/8/loop_wrap = true
 tracks/8/keys = {
@@ -355,62 +801,158 @@ tracks/11/keys = {
 tracks/12/type = "value"
 tracks/12/imported = false
 tracks/12/enabled = true
-tracks/12/path = NodePath("VBoxContainer/LogoMargin:offset_transform_position_ratio")
+tracks/12/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:disabled")
 tracks/12/interp = 1
 tracks/12/loop_wrap = true
 tracks/12/keys = {
-"times": PackedFloat32Array(0.03333333, 0.8666667),
-"transitions": PackedFloat32Array(0.3298771, 1),
-"update": 0,
-"values": [Vector2(-0.5, 0), Vector2(0, 0)]
-}
-tracks/13/type = "value"
-tracks/13/imported = false
-tracks/13/enabled = true
-tracks/13/path = NodePath("VBoxContainer/LogoMargin:modulate")
-tracks/13/interp = 1
-tracks/13/loop_wrap = true
-tracks/13/keys = {
-"times": PackedFloat32Array(0.03333333, 0.70000005),
-"transitions": PackedFloat32Array(0.3298768, 1),
-"update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
-}
-tracks/14/type = "value"
-tracks/14/imported = false
-tracks/14/enabled = true
-tracks/14/path = NodePath("VBoxContainer/LogoMargin:offset_transform_enabled")
-tracks/14/interp = 1
-tracks/14/loop_wrap = true
-tracks/14/keys = {
-"times": PackedFloat32Array(0.03333333),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
-tracks/15/type = "value"
-tracks/15/imported = false
-tracks/15/enabled = true
-tracks/15/path = NodePath("PromptMargin/PromptLabel:offset_transform_position_ratio")
-tracks/15/interp = 1
-tracks/15/loop_wrap = true
-tracks/15/keys = {
-"times": PackedFloat32Array(0, 0.43333334),
-"transitions": PackedFloat32Array(0.28717455, 1),
-"update": 0,
-"values": [Vector2(0, 1.2), Vector2(0, 0)]
-}
-tracks/16/type = "value"
-tracks/16/imported = false
-tracks/16/enabled = true
-tracks/16/path = NodePath("%RaceButton:disabled")
-tracks/16/interp = 1
-tracks/16/loop_wrap = true
-tracks/16/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [false]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.50000006, 1),
+"update": 0,
+"values": [Vector2(-1, 0), Vector2(0, 0)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 0.43333334),
+"transitions": PackedFloat32Array(3.732128, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0.5666667, 0.8666667),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(-1, 0), Vector2(0, 0)]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0.5666667, 0.8),
+"transitions": PackedFloat32Array(2.1435442, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0.8, 1.0333333),
+"transitions": PackedFloat32Array(0.4999999, 1),
+"update": 0,
+"values": [Vector2(-1, 0), Vector2(0, 0)]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0.8, 1.0333333),
+"transitions": PackedFloat32Array(2.1435456, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("%RaceButton:offset_transform_scale")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0, 0.47133175, 0.67133176),
+"transitions": PackedFloat32Array(1.5157167, 0.70710677, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.05, 1.05), Vector2(1, 1)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("%InfoButton:offset_transform_scale")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0.36200154, 0.8333333, 1.0333333),
+"transitions": PackedFloat32Array(1, 0.70710677, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.05, 1.05), Vector2(1, 1)]
+}
+tracks/24/type = "value"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("%ExitButton:offset_transform_scale")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0.59533507, 1.0666667, 1.266667),
+"transitions": PackedFloat32Array(1, 0.70710677, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.05, 1.05), Vector2(1, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_gucsq"]
@@ -419,7 +961,7 @@ length = 1.5
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:offset_transform_position_ratio")
+tracks/0/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_position_ratio")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -431,7 +973,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:modulate")
+tracks/1/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -443,7 +985,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:offset_transform_enabled")
+tracks/2/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_enabled")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -455,7 +997,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_position_ratio")
+tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_position_ratio")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -467,7 +1009,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:modulate")
+tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -479,7 +1021,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_enabled")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -491,7 +1033,7 @@ tracks/5/keys = {
 tracks/6/type = "value"
 tracks/6/imported = false
 tracks/6/enabled = true
-tracks/6/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/ExitButton:offset_transform_position_ratio")
+tracks/6/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:offset_transform_position_ratio")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
@@ -503,7 +1045,7 @@ tracks/6/keys = {
 tracks/7/type = "value"
 tracks/7/imported = false
 tracks/7/enabled = true
-tracks/7/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/ExitButton:modulate")
+tracks/7/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:modulate")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
@@ -515,7 +1057,7 @@ tracks/7/keys = {
 tracks/8/type = "value"
 tracks/8/imported = false
 tracks/8/enabled = true
-tracks/8/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/ExitButton:offset_transform_enabled")
+tracks/8/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:offset_transform_enabled")
 tracks/8/interp = 1
 tracks/8/loop_wrap = true
 tracks/8/keys = {
@@ -527,59 +1069,167 @@ tracks/8/keys = {
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("VBoxContainer/LogoMargin:offset_transform_position_ratio")
+tracks/9/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:disabled")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
-"times": PackedFloat32Array(0, 0.8333333),
-"transitions": PackedFloat32Array(0.3298771, 1),
-"update": 0,
-"values": [Vector2(0.5, 0), Vector2(0, 0)]
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
 }
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("VBoxContainer/LogoMargin:modulate")
+tracks/10/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
-"times": PackedFloat32Array(0, 0.6666667),
-"transitions": PackedFloat32Array(0.3298768, 1),
+"times": PackedFloat32Array(0, 0.53333336),
+"transitions": PackedFloat32Array(0.50000006, 1),
 "update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+"values": [Vector2(1, 0), Vector2(0, 0)]
 }
 tracks/11/type = "value"
 tracks/11/imported = false
 tracks/11/enabled = true
-tracks/11/path = NodePath("VBoxContainer/LogoMargin:offset_transform_enabled")
+tracks/11/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
 tracks/11/interp = 1
 tracks/11/loop_wrap = true
 tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(3.732128, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/12/type = "value"
-tracks/12/imported = false
-tracks/12/enabled = true
-tracks/12/path = NodePath("PromptMargin/PromptLabel:offset_transform_position_ratio")
-tracks/12/interp = 1
-tracks/12/loop_wrap = true
-tracks/12/keys = {
-"times": PackedFloat32Array(0, 0.43333334),
-"transitions": PackedFloat32Array(0.2030631, 1),
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.53333336, 0.8),
+"transitions": PackedFloat32Array(0.574349, 1),
 "update": 0,
-"values": [Vector2(0, 1.2), Vector2(0, 0)]
+"values": [Vector2(1, 0), Vector2(0, 0)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.53333336, 0.76666665),
+"transitions": PackedFloat32Array(1.9999992, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0.7666667, 1.0666667),
+"transitions": PackedFloat32Array(0.4999999, 1),
+"update": 0,
+"values": [Vector2(1, 0), Vector2(0, 0)]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0.7666667, 1.0666667),
+"transitions": PackedFloat32Array(1.8660661, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("%RaceButton:offset_transform_scale")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(-0.0046650767, 0.46666667, 0.6666667),
+"transitions": PackedFloat32Array(1.5157167, 0.70710677, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.05, 1.05), Vector2(1, 1)]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("%InfoButton:offset_transform_scale")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0.22866821, 0.7, 0.90000004),
+"transitions": PackedFloat32Array(1, 0.70710677, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.05, 1.05), Vector2(1, 1)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("%ExitButton:offset_transform_scale")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0.5, 0.97133166, 1.1713319),
+"transitions": PackedFloat32Array(1, 0.70710677, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.05, 1.05), Vector2(1, 1)]
 }
 
-[sub_resource type="Animation" id="Animation_cx7gx"]
+[sub_resource type="Animation" id="Animation_pah4f"]
 resource_name = "exit_left"
 length = 0.7
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:offset_transform_position_ratio")
+tracks/0/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_position_ratio")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -591,7 +1241,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:modulate")
+tracks/1/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -603,7 +1253,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/RaceButton:offset_transform_enabled")
+tracks/2/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_enabled")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -615,7 +1265,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_position_ratio")
+tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_position_ratio")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -627,7 +1277,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:modulate")
+tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -639,7 +1289,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_enabled")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -651,7 +1301,7 @@ tracks/5/keys = {
 tracks/6/type = "value"
 tracks/6/imported = false
 tracks/6/enabled = true
-tracks/6/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/ExitButton:offset_transform_position_ratio")
+tracks/6/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:offset_transform_position_ratio")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/keys = {
@@ -663,7 +1313,7 @@ tracks/6/keys = {
 tracks/7/type = "value"
 tracks/7/imported = false
 tracks/7/enabled = true
-tracks/7/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/ExitButton:modulate")
+tracks/7/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:modulate")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/keys = {
@@ -675,7 +1325,7 @@ tracks/7/keys = {
 tracks/8/type = "value"
 tracks/8/imported = false
 tracks/8/enabled = true
-tracks/8/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/ExitButton:offset_transform_enabled")
+tracks/8/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:offset_transform_enabled")
 tracks/8/interp = 1
 tracks/8/loop_wrap = true
 tracks/8/keys = {
@@ -687,62 +1337,431 @@ tracks/8/keys = {
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("VBoxContainer/LogoMargin:offset_transform_position_ratio")
+tracks/9/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:disabled")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
-"times": PackedFloat32Array(0, 0.56666666),
-"transitions": PackedFloat32Array(0.3298771, 1),
-"update": 0,
-"values": [Vector2(0, 0), Vector2(-1.5, 0)]
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
 }
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("VBoxContainer/LogoMargin:modulate")
+tracks/10/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
-"times": PackedFloat32Array(0, 0.43333334),
-"transitions": PackedFloat32Array(0.3298768, 1),
+"times": PackedFloat32Array(-6.2864274e-09, 0.33333337),
+"transitions": PackedFloat32Array(0.50000006, 1),
 "update": 0,
-"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+"values": [Vector2(0, 0), Vector2(-1.5, 0)]
 }
 tracks/11/type = "value"
 tracks/11/imported = false
 tracks/11/enabled = true
-tracks/11/path = NodePath("VBoxContainer/LogoMargin:offset_transform_enabled")
+tracks/11/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
 tracks/11/interp = 1
 tracks/11/loop_wrap = true
 tracks/11/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
+"times": PackedFloat32Array(-6.2864274e-09, 0.29877412),
+"transitions": PackedFloat32Array(0.49999923, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
 tracks/12/type = "value"
 tracks/12/imported = false
 tracks/12/enabled = true
-tracks/12/path = NodePath("PromptMargin/PromptLabel:offset_transform_position_ratio")
+tracks/12/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
 tracks/12/interp = 1
 tracks/12/loop_wrap = true
 tracks/12/keys = {
-"times": PackedFloat32Array(0, 0.43333334),
-"transitions": PackedFloat32Array(0.28717452, 1),
-"update": 0,
-"values": [Vector2(0, 0), Vector2(0, 1.2)]
+"times": PackedFloat32Array(-0.001225895),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
 }
 tracks/13/type = "value"
 tracks/13/imported = false
 tracks/13/enabled = true
-tracks/13/path = NodePath("%RaceButton:disabled")
+tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
+"times": PackedFloat32Array(0.06666667, 0.29999992),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-1.5, 0)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.06666667, 0.2666665),
+"transitions": PackedFloat32Array(0.35355315, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0.13333336, 0.33333334),
+"transitions": PackedFloat32Array(0.4999999, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-1.5, 0)]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0.13333336, 0.33333334),
+"transitions": PackedFloat32Array(0.46651652, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_cx7gx"]
+resource_name = "exit_right"
+length = 0.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_position_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.13333334, 0.5333333),
+"transitions": PackedFloat32Array(0.20306323, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.13333334, 0.46666667),
+"transitions": PackedFloat32Array(0.2176377, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:offset_transform_enabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_position_ratio")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.06666663, 0.46666658),
+"transitions": PackedFloat32Array(0.20306323, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.06666663, 0.4),
+"transitions": PackedFloat32Array(0.2176377, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/InfoButton:offset_transform_enabled")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:offset_transform_position_ratio")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.36666667),
+"transitions": PackedFloat32Array(0.20306323, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.3333333),
+"transitions": PackedFloat32Array(0.2176377, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/ExitButton:offset_transform_enabled")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("VBoxContainer/ButtonMargin/ButtonHBox/RaceButton:disabled")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.1, 0.36666667),
+"transitions": PackedFloat32Array(0.50000006, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.5, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.1, 0.33333334),
+"transitions": PackedFloat32Array(0.49999923, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.06789257, 0.3),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.5, 0)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.06789257, 0.2678924),
+"transitions": PackedFloat32Array(0.35355315, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0.001225895),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(0.4999999, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.5, 0)]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(0.46651652, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0.001225895),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_yss6y"]
+resource_name = "floating"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VBoxContainer/ButtonMargin:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox:offset_transform_position_ratio")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.6, 1.2666667, 1.8),
+"transitions": PackedFloat32Array(-2, 1, -2, -2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -0.004), Vector2(0, 0), Vector2(0, -0.002)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("%RaceButton:offset_transform_position_ratio")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(-2, 1, -2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0.05), Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("%InfoButton:offset_transform_position_ratio")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(-2, 1, -2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -0.06), Vector2(0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("%ExitButton:offset_transform_position_ratio")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.2, 1, 1.8666667),
+"transitions": PackedFloat32Array(-2, 1, -2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0.03), Vector2(0, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_cx7gx"]
@@ -750,7 +1769,9 @@ _data = {
 &"RESET": SubResource("Animation_7abqo"),
 &"enter_left": SubResource("Animation_t30i7"),
 &"enter_right": SubResource("Animation_gucsq"),
-&"exit_left": SubResource("Animation_cx7gx")
+&"exit_left": SubResource("Animation_pah4f"),
+&"exit_right": SubResource("Animation_cx7gx"),
+&"floating": SubResource("Animation_yss6y")
 }
 
 [sub_resource type="Animation" id="Animation_1mh4k"]
@@ -923,6 +1944,18 @@ tracks/13/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 0)]
 }
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_scale")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_6s7ef"]
 resource_name = "enter_left"
@@ -990,79 +2023,79 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_scale")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.39999998),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_enabled")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/6/type = "value"
-tracks/6/imported = false
-tracks/6/enabled = true
-tracks/6/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_position_ratio")
-tracks/6/interp = 1
-tracks/6/loop_wrap = true
-tracks/6/keys = {
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_position_ratio")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
 "times": PackedFloat32Array(0.23333333, 0.6333333),
 "transitions": PackedFloat32Array(0.4061262, 1),
 "update": 0,
 "values": [Vector2(-1, 0), Vector2(0, 0)]
 }
-tracks/7/type = "value"
-tracks/7/imported = false
-tracks/7/enabled = true
-tracks/7/path = NodePath("VBoxContainer/CharacterViewMargin:modulate")
-tracks/7/interp = 1
-tracks/7/loop_wrap = true
-tracks/7/keys = {
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("VBoxContainer/CharacterViewMargin:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
 "times": PackedFloat32Array(0.23333333, 0.59999996),
 "transitions": PackedFloat32Array(0.4061263, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
-tracks/8/type = "value"
-tracks/8/imported = false
-tracks/8/enabled = true
-tracks/8/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_enabled")
-tracks/8/interp = 1
-tracks/8/loop_wrap = true
-tracks/8/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("BackButtonMargin/BackButton:disabled")
+tracks/9/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_enabled")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [false]
+"values": [true]
 }
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("../../BackgroundLayers/Background:material:shader_parameter/gradient_control")
+tracks/10/path = NodePath("BackButtonMargin/BackButton:disabled")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
-"times": PackedFloat32Array(0, 0.8),
-"transitions": PackedFloat32Array(1.4142134, 1),
-"update": 0,
-"values": [0.79999997976, 0.39999998988]
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
 }
 tracks/11/type = "value"
 tracks/11/imported = false
 tracks/11/enabled = true
-tracks/11/path = NodePath("../../BackgroundLayers/Sun:material:shader_parameter/gradient_control")
+tracks/11/path = NodePath("../../BackgroundLayers/Background:material:shader_parameter/gradient_control")
 tracks/11/interp = 1
 tracks/11/loop_wrap = true
 tracks/11/keys = {
@@ -1074,7 +2107,7 @@ tracks/11/keys = {
 tracks/12/type = "value"
 tracks/12/imported = false
 tracks/12/enabled = true
-tracks/12/path = NodePath("../../BackgroundLayers/Clouds:material:shader_parameter/gradient_control")
+tracks/12/path = NodePath("../../BackgroundLayers/Sun:material:shader_parameter/gradient_control")
 tracks/12/interp = 1
 tracks/12/loop_wrap = true
 tracks/12/keys = {
@@ -1086,10 +2119,22 @@ tracks/12/keys = {
 tracks/13/type = "value"
 tracks/13/imported = false
 tracks/13/enabled = true
-tracks/13/path = NodePath("PromptMargin:modulate")
+tracks/13/path = NodePath("../../BackgroundLayers/Clouds:material:shader_parameter/gradient_control")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1.4142134, 1),
+"update": 0,
+"values": [0.79999997976, 0.39999998988]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("PromptMargin:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
 "times": PackedFloat32Array(0.16666667, 0.53333336),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
@@ -1162,79 +2207,79 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_scale")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
+"times": PackedFloat32Array(0.008333325, 0.40833333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_enabled")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/6/type = "value"
-tracks/6/imported = false
-tracks/6/enabled = true
-tracks/6/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_position_ratio")
-tracks/6/interp = 1
-tracks/6/loop_wrap = true
-tracks/6/keys = {
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_position_ratio")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
 "times": PackedFloat32Array(0.23333333, 0.6333333),
 "transitions": PackedFloat32Array(0.4061262, 1),
 "update": 0,
 "values": [Vector2(1, 0), Vector2(0, 0)]
 }
-tracks/7/type = "value"
-tracks/7/imported = false
-tracks/7/enabled = true
-tracks/7/path = NodePath("VBoxContainer/CharacterViewMargin:modulate")
-tracks/7/interp = 1
-tracks/7/loop_wrap = true
-tracks/7/keys = {
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("VBoxContainer/CharacterViewMargin:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
 "times": PackedFloat32Array(0.23333333, 0.59999996),
 "transitions": PackedFloat32Array(0.4061263, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
-tracks/8/type = "value"
-tracks/8/imported = false
-tracks/8/enabled = true
-tracks/8/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_enabled")
-tracks/8/interp = 1
-tracks/8/loop_wrap = true
-tracks/8/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("BackButtonMargin/BackButton:disabled")
+tracks/9/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_enabled")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [false]
+"values": [true]
 }
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("../../BackgroundLayers/Background:material:shader_parameter/gradient_control")
+tracks/10/path = NodePath("BackButtonMargin/BackButton:disabled")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
-"times": PackedFloat32Array(0, 0.8),
-"transitions": PackedFloat32Array(1.3195072, 1),
-"update": 0,
-"values": [0.0, 0.39999998988]
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
 }
 tracks/11/type = "value"
 tracks/11/imported = false
 tracks/11/enabled = true
-tracks/11/path = NodePath("../../BackgroundLayers/Sun:material:shader_parameter/gradient_control")
+tracks/11/path = NodePath("../../BackgroundLayers/Background:material:shader_parameter/gradient_control")
 tracks/11/interp = 1
 tracks/11/loop_wrap = true
 tracks/11/keys = {
@@ -1246,7 +2291,7 @@ tracks/11/keys = {
 tracks/12/type = "value"
 tracks/12/imported = false
 tracks/12/enabled = true
-tracks/12/path = NodePath("../../BackgroundLayers/Clouds:material:shader_parameter/gradient_control")
+tracks/12/path = NodePath("../../BackgroundLayers/Sun:material:shader_parameter/gradient_control")
 tracks/12/interp = 1
 tracks/12/loop_wrap = true
 tracks/12/keys = {
@@ -1258,10 +2303,22 @@ tracks/12/keys = {
 tracks/13/type = "value"
 tracks/13/imported = false
 tracks/13/enabled = true
-tracks/13/path = NodePath("PromptMargin:modulate")
+tracks/13/path = NodePath("../../BackgroundLayers/Clouds:material:shader_parameter/gradient_control")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1.3195072, 1),
+"update": 0,
+"values": [0.0, 0.39999998988]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("PromptMargin:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
 "times": PackedFloat32Array(0.16666667, 0.56666666),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
@@ -1334,55 +2391,55 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_scale")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_enabled")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/6/type = "value"
-tracks/6/imported = false
-tracks/6/enabled = true
-tracks/6/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_position_ratio")
-tracks/6/interp = 1
-tracks/6/loop_wrap = true
-tracks/6/keys = {
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_position_ratio")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
 "times": PackedFloat32Array(0.13333334, 0.6333333),
 "transitions": PackedFloat32Array(0.4061262, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(-0.8, 0)]
 }
-tracks/7/type = "value"
-tracks/7/imported = false
-tracks/7/enabled = true
-tracks/7/path = NodePath("VBoxContainer/CharacterViewMargin:modulate")
-tracks/7/interp = 1
-tracks/7/loop_wrap = true
-tracks/7/keys = {
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("VBoxContainer/CharacterViewMargin:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
 "times": PackedFloat32Array(0.13333334, 0.76666665),
 "transitions": PackedFloat32Array(0.4061263, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
-tracks/8/type = "value"
-tracks/8/imported = false
-tracks/8/enabled = true
-tracks/8/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_enabled")
-tracks/8/interp = 1
-tracks/8/loop_wrap = true
-tracks/8/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("BackButtonMargin/BackButton:disabled")
+tracks/9/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_enabled")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
@@ -1394,10 +2451,22 @@ tracks/9/keys = {
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("PromptMargin:modulate")
+tracks/10/path = NodePath("BackButtonMargin/BackButton:disabled")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("PromptMargin:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
 "times": PackedFloat32Array(0.13333334, 0.46666667),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
@@ -1470,55 +2539,55 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_scale")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VBoxContainer/CharacterPortraitMargin:offset_transform_enabled")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/6/type = "value"
-tracks/6/imported = false
-tracks/6/enabled = true
-tracks/6/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_position_ratio")
-tracks/6/interp = 1
-tracks/6/loop_wrap = true
-tracks/6/keys = {
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_position_ratio")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
 "times": PackedFloat32Array(0.13333334, 0.6333333),
 "transitions": PackedFloat32Array(0.4061262, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(0.8, 0)]
 }
-tracks/7/type = "value"
-tracks/7/imported = false
-tracks/7/enabled = true
-tracks/7/path = NodePath("VBoxContainer/CharacterViewMargin:modulate")
-tracks/7/interp = 1
-tracks/7/loop_wrap = true
-tracks/7/keys = {
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("VBoxContainer/CharacterViewMargin:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
 "times": PackedFloat32Array(0.13333334, 0.76666665),
 "transitions": PackedFloat32Array(0.4061263, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
-tracks/8/type = "value"
-tracks/8/imported = false
-tracks/8/enabled = true
-tracks/8/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_enabled")
-tracks/8/interp = 1
-tracks/8/loop_wrap = true
-tracks/8/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("BackButtonMargin/BackButton:disabled")
+tracks/9/path = NodePath("VBoxContainer/CharacterViewMargin:offset_transform_enabled")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
@@ -1530,10 +2599,22 @@ tracks/9/keys = {
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("PromptMargin:modulate")
+tracks/10/path = NodePath("BackButtonMargin/BackButton:disabled")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("PromptMargin:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
 "times": PackedFloat32Array(0.06666667, 0.46666667),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
@@ -1785,6 +2866,162 @@ tracks/17/keys = {
 "update": 1,
 "values": [false]
 }
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("VBoxContainer/SelectedTrackView:offset_transform_scale")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_scale")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_scale")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_scale")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_scale")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("%BackgroundLayers/Moon:visible")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/24/type = "value"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("%BackgroundLayers/Sun:visible")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("%BackgroundLayers/Sun:offset_transform_position_ratio")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/26/type = "value"
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/path = NodePath("%BackgroundLayers/Moon:offset_transform_position_ratio")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/27/type = "value"
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/path = NodePath("%BackgroundLayers/Stars:modulate")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.7058824)]
+}
+tracks/28/type = "value"
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/path = NodePath("%BackgroundLayers/Stars:offset_transform_scale")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/29/type = "value"
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/path = NodePath("%BackgroundLayers/Stars:visible")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/30/type = "value"
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/path = NodePath("%BackgroundLayers/Stars:offset_transform_position_ratio")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_ri2wq"]
 resource_name = "enter_right"
@@ -1852,155 +3089,155 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/SelectedTrackView:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/SelectedTrackView:offset_transform_scale")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
+"times": PackedFloat32Array(0.023325354, 0.39186612),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VBoxContainer/SelectedTrackView:offset_transform_enabled")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/6/type = "value"
-tracks/6/imported = false
-tracks/6/enabled = true
-tracks/6/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_position_ratio")
-tracks/6/interp = 1
-tracks/6/loop_wrap = true
-tracks/6/keys = {
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_position_ratio")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
 "times": PackedFloat32Array(0.26666668, 0.5333333),
 "transitions": PackedFloat32Array(0.8122544, 1),
 "update": 0,
 "values": [Vector2(6, 0), Vector2(0, 0)]
 }
-tracks/7/type = "value"
-tracks/7/imported = false
-tracks/7/enabled = true
-tracks/7/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:modulate")
-tracks/7/interp = 1
-tracks/7/loop_wrap = true
-tracks/7/keys = {
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
 "times": PackedFloat32Array(0.26666668, 0.5),
 "transitions": PackedFloat32Array(0.53588665, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
-tracks/8/type = "value"
-tracks/8/imported = false
-tracks/8/enabled = true
-tracks/8/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_enabled")
-tracks/8/interp = 1
-tracks/8/loop_wrap = true
-tracks/8/keys = {
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_enabled")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/9/type = "value"
-tracks/9/imported = false
-tracks/9/enabled = true
-tracks/9/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_position_ratio")
-tracks/9/interp = 1
-tracks/9/loop_wrap = true
-tracks/9/keys = {
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_position_ratio")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
 "times": PackedFloat32Array(0.4, 0.59999996),
 "transitions": PackedFloat32Array(0.61557215, 1),
 "update": 0,
 "values": [Vector2(6, 0), Vector2(0, 0)]
 }
-tracks/10/type = "value"
-tracks/10/imported = false
-tracks/10/enabled = true
-tracks/10/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:modulate")
-tracks/10/interp = 1
-tracks/10/loop_wrap = true
-tracks/10/keys = {
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
 "times": PackedFloat32Array(0.4, 0.56666666),
 "transitions": PackedFloat32Array(0.53588665, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
-tracks/11/type = "value"
-tracks/11/imported = false
-tracks/11/enabled = true
-tracks/11/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_enabled")
-tracks/11/interp = 1
-tracks/11/loop_wrap = true
-tracks/11/keys = {
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_scale")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.23333333, 0.4666667, 0.56666666),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.2, 1.2), Vector2(1, 1)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_enabled")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/12/type = "value"
-tracks/12/imported = false
-tracks/12/enabled = true
-tracks/12/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_position_ratio")
-tracks/12/interp = 1
-tracks/12/loop_wrap = true
-tracks/12/keys = {
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_position_ratio")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
 "times": PackedFloat32Array(0.46666667, 0.6666666),
 "transitions": PackedFloat32Array(0.61557215, 1),
 "update": 0,
 "values": [Vector2(6, 0), Vector2(0, 0)]
 }
-tracks/13/type = "value"
-tracks/13/imported = false
-tracks/13/enabled = true
-tracks/13/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:modulate")
-tracks/13/interp = 1
-tracks/13/loop_wrap = true
-tracks/13/keys = {
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:modulate")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
 "times": PackedFloat32Array(0.46666667, 0.6333333),
 "transitions": PackedFloat32Array(0.53588665, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
-tracks/14/type = "value"
-tracks/14/imported = false
-tracks/14/enabled = true
-tracks/14/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_enabled")
-tracks/14/interp = 1
-tracks/14/loop_wrap = true
-tracks/14/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
-tracks/15/type = "value"
-tracks/15/imported = false
-tracks/15/enabled = true
-tracks/15/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_position_ratio")
-tracks/15/interp = 1
-tracks/15/loop_wrap = true
-tracks/15/keys = {
-"times": PackedFloat32Array(0.5, 0.6999999),
-"transitions": PackedFloat32Array(0.61557215, 1),
-"update": 0,
-"values": [Vector2(6, 0), Vector2(0, 0)]
-}
 tracks/16/type = "value"
 tracks/16/imported = false
 tracks/16/enabled = true
-tracks/16/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:modulate")
+tracks/16/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_scale")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = {
-"times": PackedFloat32Array(0.5, 0.6666666),
-"transitions": PackedFloat32Array(0.53588665, 1),
+"times": PackedFloat32Array(0.3333333, 0.56666666, 0.6666666),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+"values": [Vector2(1, 1), Vector2(1.2, 1.2), Vector2(1, 1)]
 }
 tracks/17/type = "value"
 tracks/17/imported = false
 tracks/17/enabled = true
-tracks/17/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_enabled")
+tracks/17/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_enabled")
 tracks/17/interp = 1
 tracks/17/loop_wrap = true
 tracks/17/keys = {
-"times": PackedFloat32Array(0.03333336),
+"times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
@@ -2008,38 +3245,182 @@ tracks/17/keys = {
 tracks/18/type = "value"
 tracks/18/imported = false
 tracks/18/enabled = true
-tracks/18/path = NodePath("../../BackgroundLayers/Background:material:shader_parameter/gradient_control")
+tracks/18/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_position_ratio")
 tracks/18/interp = 1
 tracks/18/loop_wrap = true
 tracks/18/keys = {
-"times": PackedFloat32Array(0, 0.8),
-"transitions": PackedFloat32Array(1.4142134, 1),
+"times": PackedFloat32Array(0.5, 0.6999999),
+"transitions": PackedFloat32Array(0.61557215, 1),
 "update": 0,
-"values": [0.39999998988, 0.9999999747]
+"values": [Vector2(6, 0), Vector2(0, 0)]
 }
 tracks/19/type = "value"
 tracks/19/imported = false
 tracks/19/enabled = true
-tracks/19/path = NodePath("../../BackgroundLayers/Sun:material:shader_parameter/gradient_control")
+tracks/19/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:modulate")
 tracks/19/interp = 1
 tracks/19/loop_wrap = true
 tracks/19/keys = {
+"times": PackedFloat32Array(0.5, 0.6666666),
+"transitions": PackedFloat32Array(0.53588665, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_scale")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0.33333334, 0.56666666, 0.6666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.2, 1.2), Vector2(1, 1)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_enabled")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0.03333336),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("../../BackgroundLayers/Background:material:shader_parameter/gradient_control")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
 "times": PackedFloat32Array(0, 0.8),
 "transitions": PackedFloat32Array(1.4142134, 1),
 "update": 0,
 "values": [0.39999998988, 0.9999999747]
 }
-tracks/20/type = "value"
-tracks/20/imported = false
-tracks/20/enabled = true
-tracks/20/path = NodePath("../../BackgroundLayers/Clouds:material:shader_parameter/gradient_control")
-tracks/20/interp = 1
-tracks/20/loop_wrap = true
-tracks/20/keys = {
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("../../BackgroundLayers/Sun:material:shader_parameter/gradient_control")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1.4142134, 1),
+"update": 0,
+"values": [0.39999998988, 0.9999999747]
+}
+tracks/24/type = "value"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("../../BackgroundLayers/Clouds:material:shader_parameter/gradient_control")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
 "times": PackedFloat32Array(0, 0.8),
 "transitions": PackedFloat32Array(1.4142134, 1),
 "update": 0,
 "values": [0.39999998988, 0.79999997976]
+}
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_scale")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0.16666667, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.2, 1.2), Vector2(1, 1)]
+}
+tracks/26/type = "value"
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/path = NodePath("%BackgroundLayers/Moon:offset_transform_position_ratio")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(0.4061261, -2),
+"update": 0,
+"values": [Vector2(0, 0.4), Vector2(0, -0.2)]
+}
+tracks/27/type = "value"
+tracks/27/imported = false
+tracks/27/enabled = true
+tracks/27/path = NodePath("%BackgroundLayers/Moon:visible")
+tracks/27/interp = 1
+tracks/27/loop_wrap = true
+tracks/27/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/28/type = "value"
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/path = NodePath("%BackgroundLayers/Sun:visible")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/keys = {
+"times": PackedFloat32Array(0.033333335, 0.6666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/29/type = "value"
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/path = NodePath("%BackgroundLayers/Sun:offset_transform_position_ratio")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(2.6390157, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0.4)]
+}
+tracks/30/type = "value"
+tracks/30/imported = false
+tracks/30/enabled = true
+tracks/30/path = NodePath("%BackgroundLayers/Stars:modulate")
+tracks/30/interp = 1
+tracks/30/loop_wrap = true
+tracks/30/keys = {
+"times": PackedFloat32Array(-0.008333334, 0.7916667),
+"transitions": PackedFloat32Array(1.4142139, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.7058824)]
+}
+tracks/31/type = "value"
+tracks/31/imported = false
+tracks/31/enabled = true
+tracks/31/path = NodePath("%BackgroundLayers/Stars:offset_transform_scale")
+tracks/31/interp = 1
+tracks/31/loop_wrap = true
+tracks/31/keys = {
+"times": PackedFloat32Array(-0.008333334, 0.8),
+"transitions": PackedFloat32Array(0.24999996, 1),
+"update": 0,
+"values": [Vector2(3, 3), Vector2(1, 1)]
+}
+tracks/32/type = "value"
+tracks/32/imported = false
+tracks/32/enabled = true
+tracks/32/path = NodePath("%BackgroundLayers/Stars:visible")
+tracks/32/interp = 1
+tracks/32/loop_wrap = true
+tracks/32/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
 }
 
 [sub_resource type="Animation" id="Animation_idipi"]
@@ -2107,155 +3488,292 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/SelectedTrackView:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/SelectedTrackView:offset_transform_scale")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
+"times": PackedFloat32Array(0.15861247, 0.44784698),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VBoxContainer/SelectedTrackView:offset_transform_enabled")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/6/type = "value"
-tracks/6/imported = false
-tracks/6/enabled = true
-tracks/6/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_position_ratio")
-tracks/6/interp = 1
-tracks/6/loop_wrap = true
-tracks/6/keys = {
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_position_ratio")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
 "times": PackedFloat32Array(0.22862507, 0.46195838),
 "transitions": PackedFloat32Array(0.5000012, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(6, 0)]
 }
-tracks/7/type = "value"
-tracks/7/imported = false
-tracks/7/enabled = true
-tracks/7/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:modulate")
-tracks/7/interp = 1
-tracks/7/loop_wrap = true
-tracks/7/keys = {
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
 "times": PackedFloat32Array(0.22862507, 0.43333334),
 "transitions": PackedFloat32Array(0.4061261, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
-tracks/8/type = "value"
-tracks/8/imported = false
-tracks/8/enabled = true
-tracks/8/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_enabled")
-tracks/8/interp = 1
-tracks/8/loop_wrap = true
-tracks/8/keys = {
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1:offset_transform_enabled")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/9/type = "value"
-tracks/9/imported = false
-tracks/9/enabled = true
-tracks/9/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_position_ratio")
-tracks/9/interp = 1
-tracks/9/loop_wrap = true
-tracks/9/keys = {
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_position_ratio")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
 "times": PackedFloat32Array(0.16666667, 0.4666667),
 "transitions": PackedFloat32Array(0.61557215, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(6, 0)]
 }
-tracks/10/type = "value"
-tracks/10/imported = false
-tracks/10/enabled = true
-tracks/10/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:modulate")
-tracks/10/interp = 1
-tracks/10/loop_wrap = true
-tracks/10/keys = {
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
 "times": PackedFloat32Array(0.16666667, 0.4333334),
 "transitions": PackedFloat32Array(0.4061261, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
-tracks/11/type = "value"
-tracks/11/imported = false
-tracks/11/enabled = true
-tracks/11/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_enabled")
-tracks/11/interp = 1
-tracks/11/loop_wrap = true
-tracks/11/keys = {
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2:offset_transform_enabled")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/12/type = "value"
-tracks/12/imported = false
-tracks/12/enabled = true
-tracks/12/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_position_ratio")
-tracks/12/interp = 1
-tracks/12/loop_wrap = true
-tracks/12/keys = {
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_position_ratio")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
 "times": PackedFloat32Array(0.13333334, 0.4333334),
 "transitions": PackedFloat32Array(0.61557215, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(6, 0)]
 }
-tracks/13/type = "value"
-tracks/13/imported = false
-tracks/13/enabled = true
-tracks/13/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:modulate")
-tracks/13/interp = 1
-tracks/13/loop_wrap = true
-tracks/13/keys = {
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:modulate")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
 "times": PackedFloat32Array(0.13333334, 0.4000001),
 "transitions": PackedFloat32Array(0.4061261, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
-tracks/14/type = "value"
-tracks/14/imported = false
-tracks/14/enabled = true
-tracks/14/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_enabled")
-tracks/14/interp = 1
-tracks/14/loop_wrap = true
-tracks/14/keys = {
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3:offset_transform_enabled")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
 }
-tracks/15/type = "value"
-tracks/15/imported = false
-tracks/15/enabled = true
-tracks/15/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_position_ratio")
-tracks/15/interp = 1
-tracks/15/loop_wrap = true
-tracks/15/keys = {
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_position_ratio")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
 "times": PackedFloat32Array(0.1, 0.39999992),
 "transitions": PackedFloat32Array(0.61557215, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(6, 0)]
 }
-tracks/16/type = "value"
-tracks/16/imported = false
-tracks/16/enabled = true
-tracks/16/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:modulate")
-tracks/16/interp = 1
-tracks/16/loop_wrap = true
-tracks/16/keys = {
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:modulate")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
 "times": PackedFloat32Array(0.1, 0.36666662),
 "transitions": PackedFloat32Array(0.4061261, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
-tracks/17/type = "value"
-tracks/17/imported = false
-tracks/17/enabled = true
-tracks/17/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_enabled")
-tracks/17/interp = 1
-tracks/17/loop_wrap = true
-tracks/17/keys = {
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4:offset_transform_enabled")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
 "times": PackedFloat32Array(0.03333336),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("%BackgroundLayers/Sun:visible")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("%BackgroundLayers/Sun:offset_transform_position_ratio")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0.04, 1),
+"transitions": PackedFloat32Array(0.23325822, 1),
+"update": 0,
+"values": [Vector2(0, 0.4), Vector2(0, 0)]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("%BackgroundLayers/Stars:modulate")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(0.26794338, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.7058824), Color(1, 1, 1, 0)]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("%BackgroundLayers/Stars:offset_transform_scale")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0, 0.80833334),
+"transitions": PackedFloat32Array(0.35355338, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(3, 3)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("%BackgroundLayers/Stars:visible")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/24/type = "value"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("%BackgroundLayers/Moon:visible")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0.13, 1.01),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("%BackgroundLayers/Moon:offset_transform_position_ratio")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.21763767, 1),
+"update": 0,
+"values": [Vector2(0, -0.2), Vector2(0, 0.4)]
+}
+
+[sub_resource type="Animation" id="Animation_3hone"]
+resource_name = "star_breathe"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("%BackgroundLayers/Stars:offset_transform_position_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(-0.5, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -0.001)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("%BackgroundLayers/Stars:offset_transform_scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5, 1.2666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.005, 1.005)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%BackgroundLayers/Stars:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
@@ -2265,7 +3783,8 @@ tracks/17/keys = {
 _data = {
 &"RESET": SubResource("Animation_wwjrv"),
 &"enter_right": SubResource("Animation_ri2wq"),
-&"exit_right": SubResource("Animation_idipi")
+&"exit_right": SubResource("Animation_idipi"),
+&"star_breathe": SubResource("Animation_3hone")
 }
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qemve"]
@@ -2347,8 +3866,71 @@ script = ExtResource("1_qemve")
 
 [node name="UILayer" type="CanvasLayer" parent="." unique_id=515055114]
 
-[node name="MainMenu" type="Control" parent="UILayer" unique_id=426220796 node_paths=PackedStringArray("ui_root", "transition_animations", "next_state")]
+[node name="TitleScreen" type="Control" parent="UILayer" unique_id=1577539374 node_paths=PackedStringArray("ui_root", "transition_animations", "next_state")]
 unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_7nkoj")
+ui_root = NodePath("../..")
+transition_animations = NodePath("TitleScreenAnimations")
+next_state = NodePath("../MainMenu")
+
+[node name="TitleScreenAnimations" type="AnimationPlayer" parent="UILayer/TitleScreen" unique_id=649962124]
+root_node = NodePath("../../..")
+libraries/ = SubResource("AnimationLibrary_gfcax")
+autoplay = &"enter_right"
+next/enter_left = &"prompt_flicker"
+next/enter_right = &"prompt_flicker"
+next/prompt_flicker = &"prompt_flicker"
+blend_times = [&"enter_right", &"prompt_flicker", 0.005]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UILayer/TitleScreen" unique_id=173218276]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LogoMargin" type="MarginContainer" parent="UILayer/TitleScreen/VBoxContainer" unique_id=1189883576]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/margin_right = 90
+theme_override_constants/margin_bottom = 40
+
+[node name="Logo" type="TextureRect" parent="UILayer/TitleScreen/VBoxContainer/LogoMargin" unique_id=1292611992]
+custom_maximum_size = Vector2(1100, 800)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_d1hbf")
+
+[node name="PromptMargin" type="MarginContainer" parent="UILayer/TitleScreen/VBoxContainer" unique_id=286286693]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/margin_bottom = 10
+
+[node name="PromptLabel" type="Label" parent="UILayer/TitleScreen/VBoxContainer/PromptMargin" unique_id=610520974]
+layout_mode = 2
+offset_transform_enabled = true
+theme = ExtResource("1_jlntk")
+theme_override_colors/font_color = Color(1, 0.9805, 0.97, 1)
+theme_override_colors/font_shadow_color = Color(0.94, 0.5734, 0.6589399, 0.46666667)
+theme_override_colors/font_outline_color = Color(0.88235295, 0.3764706, 0.33333334, 1)
+theme_override_constants/outline_size = 12
+theme_override_constants/shadow_outline_size = 20
+theme_override_font_sizes/font_size = 50
+text = "Press START/SPACE"
+
+[node name="MainMenu" type="Control" parent="UILayer" unique_id=426220796 node_paths=PackedStringArray("ui_root", "transition_animations", "next_state", "previous_state")]
+unique_name_in_owner = true
+visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -2359,11 +3941,13 @@ script = ExtResource("2_8wxmc")
 ui_root = NodePath("../..")
 transition_animations = NodePath("MainMenuAnimations")
 next_state = NodePath("../CharacterSelect")
+previous_state = NodePath("../TitleScreen")
 metadata/_edit_lock_ = true
 
 [node name="MainMenuAnimations" type="AnimationPlayer" parent="UILayer/MainMenu" unique_id=1562646535]
 libraries/ = SubResource("AnimationLibrary_cx7gx")
-autoplay = &"enter_right"
+next/enter_left = &"floating"
+next/enter_right = &"floating"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="UILayer/MainMenu" unique_id=1042798536]
 layout_mode = 1
@@ -2375,37 +3959,26 @@ grow_vertical = 2
 metadata/_edit_lock_ = true
 metadata/_edit_use_anchors_ = true
 
-[node name="LogoMargin" type="MarginContainer" parent="UILayer/MainMenu/VBoxContainer" unique_id=625631409]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 3
-theme_override_constants/margin_top = -30
-theme_override_constants/margin_right = 90
-theme_override_constants/margin_bottom = 40
-
-[node name="Logo" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/LogoMargin" unique_id=1925233634]
-custom_maximum_size = Vector2(800, 600)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture = ExtResource("3_d1hbf")
-
 [node name="ButtonMargin" type="MarginContainer" parent="UILayer/MainMenu/VBoxContainer" unique_id=1874748348]
 layout_mode = 2
-size_flags_vertical = 3
-theme_override_constants/margin_left = 700
-theme_override_constants/margin_right = 700
-theme_override_constants/margin_bottom = 95
+size_flags_vertical = 10
+offset_transform_enabled = true
+offset_transform_position_ratio = Vector2(0, -0.0070479214)
+theme_override_constants/margin_bottom = 50
 
-[node name="ButtonVBox" type="VBoxContainer" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin" unique_id=307193461]
+[node name="ButtonHBox" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin" unique_id=423159487]
 layout_mode = 2
-size_flags_vertical = 4
-theme_override_constants/separation = 20
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/separation = 30
 
-[node name="RaceButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonVBox" unique_id=933511100]
+[node name="RaceButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonHBox" unique_id=933511100]
 unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 3
+offset_transform_rotation = -0.0021615261
 focus_neighbor_top = NodePath("../ExitButton")
 focus_neighbor_bottom = NodePath("../InfoButton")
 focus_next = NodePath("../InfoButton")
@@ -2414,9 +3987,11 @@ theme_override_font_sizes/font_size = 70
 button_mask = 5
 text = "Race"
 
-[node name="InfoButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonVBox" unique_id=294773205]
+[node name="InfoButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonHBox" unique_id=294773205]
 unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 3
 focus_neighbor_top = NodePath("../RaceButton")
 focus_neighbor_bottom = NodePath("../ExitButton")
@@ -2426,9 +4001,11 @@ theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
 text = "Info"
 
-[node name="ExitButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonVBox" unique_id=699455541]
+[node name="ExitButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonHBox" unique_id=699455541]
 unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 3
 offset_transform_enabled = true
 focus_neighbor_top = NodePath("../InfoButton")
@@ -2437,63 +4014,40 @@ theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
 text = "Exit"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin" unique_id=1581525196]
-visible = false
+[node name="MarginContainer" type="MarginContainer" parent="UILayer/MainMenu/VBoxContainer" unique_id=1372258437]
+layout_mode = 2
+theme_override_constants/margin_bottom = -25
+
+[node name="CharacterHBox" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/MarginContainer" unique_id=788673309]
 layout_mode = 2
 offset_transform_enabled = true
-offset_transform_scale = Vector2(0.62, 0.88)
-theme_override_constants/separation = 49
+theme_override_constants/separation = 175
 alignment = 1
 
-[node name="NinePatchRect" type="NinePatchRect" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/HBoxContainer" unique_id=1510842757]
+[node name="RaceChar" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/MarginContainer/CharacterHBox" unique_id=615010311]
+modulate = Color(1, 1, 1, 0)
+custom_maximum_size = Vector2(400, 400)
 layout_mode = 2
-texture = ExtResource("5_oqd2e")
-region_rect = Rect2(44.619934, 113.402084, 1403.0208, 824.5515)
-patch_margin_left = 529
-patch_margin_right = 445
+size_flags_horizontal = 3
+texture = ExtResource("8_5m051")
 
-[node name="NinePatchRect2" type="NinePatchRect" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/HBoxContainer" unique_id=1949377779]
+[node name="InfoChar" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/MarginContainer/CharacterHBox" unique_id=1851281049]
+modulate = Color(1, 1, 1, 0)
+custom_maximum_size = Vector2(400, 400)
 layout_mode = 2
-texture = ExtResource("5_oqd2e")
-region_rect = Rect2(44.619934, 113.402084, 1403.0208, 824.5515)
-patch_margin_left = 529
-patch_margin_right = 445
+size_flags_horizontal = 3
+texture = ExtResource("10_lp5l8")
 
-[node name="NinePatchRect3" type="NinePatchRect" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/HBoxContainer" unique_id=1306857058]
+[node name="ExitChar" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/MarginContainer/CharacterHBox" unique_id=1683863058]
+modulate = Color(1, 1, 1, 0)
+custom_maximum_size = Vector2(400, 400)
 layout_mode = 2
-texture = ExtResource("5_oqd2e")
-region_rect = Rect2(44.619934, 113.402084, 1403.0208, 824.5515)
-patch_margin_left = 529
-patch_margin_right = 445
-
-[node name="PromptMargin" type="MarginContainer" parent="UILayer/MainMenu" unique_id=562759607]
-layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -40.0
-offset_top = -40.0
-grow_horizontal = 0
-grow_vertical = 0
-theme_override_constants/margin_right = 20
-theme_override_constants/margin_bottom = 10
-
-[node name="PromptLabel" type="Label" parent="UILayer/MainMenu/PromptMargin" unique_id=1420591284]
-layout_mode = 2
-offset_transform_enabled = true
-theme = ExtResource("1_jlntk")
-theme_override_colors/font_color = Color(0.99999934, 0.9382012, 0.76930594, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.2901961)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 0
-theme_override_constants/shadow_outline_size = 9
-theme_override_font_sizes/font_size = 30
-text = "Press START/SPACE to Join"
+size_flags_horizontal = 3
+texture = ExtResource("13_oqd2e")
 
 [node name="CharacterSelect" type="Control" parent="UILayer" unique_id=1462250579 node_paths=PackedStringArray("character_buttons", "character_views", "ui_root", "transition_animations", "next_state", "previous_state")]
 unique_name_in_owner = true
+visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -2537,6 +4091,7 @@ modulate = Color(1, 1, 1, 0)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
+theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 60
 text = "Character Select"
 horizontal_alignment = 1
@@ -2652,7 +4207,7 @@ layout_mode = 2
 [node name="SubViewport" type="SubViewport" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP1/SubViewportContainer" unique_id=528571801]
 transparent_bg = true
 handle_input_locally = false
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="Camera3D" type="Camera3D" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP1/SubViewportContainer/SubViewport" unique_id=330135955]
 transform = Transform3D(0.9987037, 0.018525904, -0.047410764, -0.009998562, 0.9846695, 0.1741438, 0.04991011, -0.17344402, 0.98357826, -0.5876154, 0.849, 1.055)
@@ -2790,7 +4345,7 @@ layout_mode = 2
 [node name="SubViewport" type="SubViewport" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP2/SubViewportContainer" unique_id=1737335371]
 transparent_bg = true
 handle_input_locally = false
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="Camera3D" type="Camera3D" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP2/SubViewportContainer/SubViewport" unique_id=2119217028]
 transform = Transform3D(0.9987037, 0.018525904, -0.047410764, -0.009998562, 0.9846695, 0.1741438, 0.04991011, -0.17344402, 0.98357826, -3.8998504, 0.849, 1.055)
@@ -2929,7 +4484,7 @@ layout_mode = 2
 [node name="SubViewport" type="SubViewport" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP3/SubViewportContainer" unique_id=420985607]
 transparent_bg = true
 handle_input_locally = false
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="Camera3D" type="Camera3D" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP3/SubViewportContainer/SubViewport" unique_id=1095231269]
 transform = Transform3D(0.9987037, 0.018525904, -0.047410764, -0.009998562, 0.9846695, 0.1741438, 0.04991011, -0.17344402, 0.98357826, -7.212, 0.849, 1.055)
@@ -3074,7 +4629,7 @@ layout_mode = 2
 [node name="SubViewport" type="SubViewport" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP4/SubViewportContainer" unique_id=1231962504]
 transparent_bg = true
 handle_input_locally = false
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="Camera3D" type="Camera3D" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP4/SubViewportContainer/SubViewport" unique_id=1719388882]
 transform = Transform3D(0.9987037, 0.018525904, -0.047410764, -0.009998562, 0.9846695, 0.1741438, 0.04991011, -0.17344402, 0.98357826, -10.524, 0.849, 1.055)
@@ -3263,6 +4818,7 @@ grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 mouse_filter = 2
+theme = ExtResource("1_jlntk")
 script = ExtResource("6_gucsq")
 track_names = Array[String](["dreamy yggdrasil", "baa baa battleship", "NA", "NA"])
 ui_root = NodePath("../..")
@@ -3272,6 +4828,7 @@ metadata/_edit_lock_ = true
 
 [node name="TrackSelectAnimations" type="AnimationPlayer" parent="UILayer/TrackSelect" unique_id=84300470]
 libraries/ = SubResource("AnimationLibrary_idipi")
+next/enter_right = &"star_breathe"
 
 [node name="BackButtonMargin" type="MarginContainer" parent="UILayer/TrackSelect" unique_id=1238307643]
 layout_mode = 1
@@ -3419,9 +4976,17 @@ metadata/_edit_lock_ = true
 
 [node name="Sun" parent="BackgroundLayers" index="1" unique_id=533300918]
 material = SubResource("ShaderMaterial_5m051")
+offset_transform_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="Clouds" parent="BackgroundLayers" index="2" unique_id=1379269482]
+[node name="Stars" parent="BackgroundLayers" index="2" unique_id=1256897839]
+modulate = Color(1, 1, 1, 0.7058824)
+offset_transform_enabled = true
+
+[node name="Moon" parent="BackgroundLayers" index="3" unique_id=1347688462]
+offset_transform_enabled = true
+
+[node name="Clouds" parent="BackgroundLayers" index="4" unique_id=1379269482]
 material = SubResource("ShaderMaterial_lp5l8")
 layout_mode = 1
 anchors_preset = -1
@@ -3438,7 +5003,7 @@ bus = &"Music"
 [node name="SFX" parent="." unique_id=2048488839 instance=ExtResource("29_v0hue")]
 unique_name_in_owner = true
 
-[connection signal="pressed" from="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonVBox/RaceButton" to="." method="_race_button_pressed"]
+[connection signal="pressed" from="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonHBox/RaceButton" to="." method="_race_button_pressed"]
 [connection signal="hidden" from="UILayer/CharacterSelect" to="UILayer/CharacterSelect" method="_on_hidden"]
 [connection signal="visibility_changed" from="UILayer/CharacterSelect" to="UILayer/CharacterSelect" method="_on_visibility_changed"]
 [connection signal="pressed" from="UILayer/CharacterSelect/BackButtonMargin/BackButton" to="." method="_char_back_button_pressed"]

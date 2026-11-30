@@ -33,7 +33,7 @@ func toggle_stats() -> void:
 	stats_page.visible = !stats_page.visible
 	
 func set_stats(character_stats : Stats) -> void:
-	var durration:float = 0.1
+	var duration:float = 0.1
 	var new_stats = [(character_stats.speed + 1)/2,
 				(character_stats.acceleration + 1)/2,
 				((character_stats.max_steering_angle_fast + character_stats.max_steering_angle_slow)/2 + 1)/2,
@@ -47,7 +47,7 @@ func set_stats(character_stats : Stats) -> void:
 		stats_tweener.set_parallel(true)
 		
 		for i in range(5):
-			stats_tweener.tween_property(stat_bars[i],"value",new_stats[i],durration)
+			stats_tweener.tween_property(stat_bars[i],"value",new_stats[i],duration)
 		
 		
 	

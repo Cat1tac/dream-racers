@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://co2fqii1ymis7"]
+
+[ext_resource type="Script" uid="uid://bfm6tj4hwohuu" path="res://src/ui/scripts/info menu/techniques_screen.gd" id="1_076ci"]
+[ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info menu/info_screen.tscn" id="1_dxevr"]
+
+[node name="TechniquesScreen" unique_id=1631472116 instance=ExtResource("1_dxevr")]
+script = ExtResource("1_076ci")
+
+[node name="HeaderLabel" parent="MainPanel/MainVBox/HeaderMargin" parent_id_path=PackedInt32Array(379201641) index="0" unique_id=1602451314]
+text = "Techniques"
+
+[node name="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="0" unique_id=731847935]
+text = "Start Boost"
+
+[node name="GearButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="1" unique_id=496990659]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Gear"
+
+[node name="DriftButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="2" unique_id=1919768270]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Drift"
+
+[node name="SpinButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="3" unique_id=2018502889]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Spin"
+
+[node name="TrickButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="4" unique_id=294056216]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Trick
+"

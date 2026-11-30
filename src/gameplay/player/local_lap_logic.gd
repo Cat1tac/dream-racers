@@ -143,7 +143,7 @@ func get_progress_to_next_key_checkpoint(kart : Kart_Sphere) -> float:
 	else:
 		current_player_distance = key_checkpoints[0].global_position.distance_to(kart.global_position)
 	
-	progress_result = clampf(inverse_lerp(segment_length, 0.0, current_player_distance), 0.0, 0.999)
+	progress_result = inverse_lerp(segment_length, 0.0, current_player_distance)
 	return progress_result
 
 func get_current_checkpoint_index() -> int:
@@ -151,7 +151,10 @@ func get_current_checkpoint_index() -> int:
 	if key_checkpoints_passed.size() == 0:
 		return 0
 	
-	return clampi(key_checkpoints_passed.size(), 0, key_checkpoints.size() - 1)
+	if key_checkpoints_passed.size() == key_checkpoints.size():
+		return key_checkpoints_passed.size() - 1
+	
+	return key_checkpoints_passed.size()
 
 func get_next_checkpoint_index() -> int:
 	# if within the normal amount of key checkpoints
@@ -164,7 +167,7 @@ func get_next_checkpoint_index() -> int:
 
 ## laps * amount of checkpoints + current checkpoint + current progress
 func _calculate_score() -> float:
-	return self.laps_done * key_checkpoints.size() + get_current_checkpoint_index() + get_progress_to_next_key_checkpoint(self.player_controller)
+	return self.laps_done * key_checkpoints.size() * 100 + get_current_checkpoint_index() * 10 + get_progress_to_next_key_checkpoint(self.player_controller)
 
 func set_start_line_position(position: Vector3) -> void:
 	start_line_position = position

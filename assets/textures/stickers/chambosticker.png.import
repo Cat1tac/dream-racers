@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbwy1243tnie6"
-path="res://.godot/imported/IMG_3464.PNG-9acad1ebb7f2f3ff7695d06739cbf351.ctex"
+uid="uid://1ui7tyo1x08h"
+path="res://.godot/imported/chambosticker.png-0eacf7b15eb0c5d4db10370e0fbc4444.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ui/main menu/base images/IMG_3464.PNG"
-dest_files=["res://.godot/imported/IMG_3464.PNG-9acad1ebb7f2f3ff7695d06739cbf351.ctex"]
+source_file="res://assets/textures/stickers/chambosticker.png"
+dest_files=["res://.godot/imported/chambosticker.png-0eacf7b15eb0c5d4db10370e0fbc4444.ctex"]
 
 [params]
 

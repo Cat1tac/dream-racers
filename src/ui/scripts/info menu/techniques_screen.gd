@@ -1,7 +1,7 @@
 extends InfoScreen
 # buttons
-@onready var start_boost_button: Button = %StartBoostButton
 @onready var button: Button = %Button
+@onready var gear_button: Button = %GearButton
 @onready var drift_button: Button = %DriftButton
 @onready var spin_button: Button = %SpinButton
 @onready var trick_button: Button = %TrickButton
@@ -12,9 +12,9 @@ extends InfoScreen
 
 func _process(_delta: float) -> void:
 	match get_viewport().gui_get_focus_owner():
-		start_boost_button:
-			_set_start_boost_text()
 		button:
+			_set_start_boost_text()
+		gear_button:
 			_set_gear_text()
 		drift_button:
 			_set_drift_text()

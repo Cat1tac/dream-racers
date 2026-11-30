@@ -1,7 +1,8 @@
 extends Control
 @onready var controls_button : Button = %ControlsButton
-@onready var driving_button : Button = %DrivingButton
+@onready var techniques_button : Button = %DrivingButton
 @onready var interactables_button : Button = %InteractablesButton
+@onready var credits_button: Button = %CreditsButton
 @onready var main_menu_uid : String = "uid://dt5xamoe48268"
 @onready var sfx: Node = $"../SFX"
 
@@ -13,8 +14,9 @@ var last_focus : Control
 @onready var root: Node = $".."
 # SCREENS
 @onready var controls_screen : PackedScene = preload("uid://buqdt7lch34oc")
-@onready var techinques_screen : PackedScene = preload("uid://bqcc6f4vpylx0")
+@onready var techniques_screen : PackedScene = preload("uid://co2fqii1ymis7")
 @onready var interactables_screen : PackedScene = preload("uid://cregn2by6jp8h")
+@onready var credits_screen : PackedScene = preload("uid://cmbvotuw1fwyx")
 
 func _ready() -> void:
 	controls_button.grab_focus()
@@ -31,12 +33,15 @@ func _input(event: InputEvent) -> void:
 				controls_button:
 					_instantiate_screen(controls_screen)
 					last_focus = controls_button
-				driving_button:
-					_instantiate_screen(techinques_screen)
-					last_focus = driving_button
+				techniques_button:
+					_instantiate_screen(techniques_screen)
+					last_focus = techniques_button
 				interactables_button:
 					_instantiate_screen(interactables_screen)
 					last_focus = interactables_button
+				credits_button:
+					_instantiate_screen(credits_screen)
+					last_focus = credits_button
 		elif Input.is_action_just_pressed(player.controls.actions["backwards"]):
 			sfx.play_ui_back()
 			GameManager.load_into_path(main_menu_uid, 1)

@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://cmbvotuw1fwyx"]
+
+[ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info menu/info_screen.tscn" id="1_5c167"]
+[ext_resource type="Script" uid="uid://bmidx2isvjefl" path="res://src/ui/scripts/info menu/credits_screen.gd" id="2_f0gwr"]
+[ext_resource type="Texture2D" uid="uid://b5xn5ko8g82ag" path="res://assets/textures/stickers/seraphimsticker.png" id="3_am317"]
+
+[node name="CreditsScreen" unique_id=1631472116 instance=ExtResource("1_5c167")]
+script = ExtResource("2_f0gwr")
+
+[node name="StickerMargin" type="MarginContainer" parent="MainPanel" parent_id_path=PackedInt32Array(491725127) index="0" unique_id=1395896340]
+layout_mode = 2
+theme_override_constants/margin_left = -30
+theme_override_constants/margin_bottom = -12
+
+[node name="SeraphimSticker" type="TextureRect" parent="MainPanel/StickerMargin" index="0" unique_id=462199589]
+modulate = Color(1, 1, 1, 0.7058824)
+custom_minimum_size = Vector2(650, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+texture = ExtResource("3_am317")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="HeaderLabel" parent="MainPanel/MainVBox/HeaderMargin" parent_id_path=PackedInt32Array(379201641) index="0" unique_id=1602451314]
+text = "Credits"
+
+[node name="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="0" unique_id=731847935]
+size_flags_horizontal = 8
+text = "Overview"
+
+[node name="ProgrammingButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="1" unique_id=289486061]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+theme_type_variation = &"SmallButton"
+text = "Programming"
+
+[node name="ArtButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="2" unique_id=1728818326]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+theme_type_variation = &"SmallButton"
+text = "Art"
+
+[node name="SoundButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="3" unique_id=1698976553]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+theme_type_variation = &"SmallButton"
+text = "Sound"
+
+[node name="MediaPanel" parent="VBoxContainer" parent_id_path=PackedInt32Array(787430363) index="0" unique_id=1792334399]
+visible = false
+
+[node name="DescriptionPanel" parent="VBoxContainer" parent_id_path=PackedInt32Array(787430363) index="1" unique_id=1031682619]
+custom_minimum_size = Vector2(960, 1080)
+
+[node name="DescriptionVBox" parent="VBoxContainer/DescriptionPanel/DescriptionMargin" parent_id_path=PackedInt32Array(1127100113) index="0" unique_id=724515666]
+theme_override_constants/separation = 15
+
+[node name="DescriptionHeader" parent="VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox" index="0" unique_id=1118737400]
+theme_override_font_sizes/font_size = 60
+
+[node name="DescriptionBody" parent="VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox" index="1" unique_id=2074995379]
+theme_override_font_sizes/font_size = 36
+horizontal_alignment = 1

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cq1s6le7mmo58"]
 
 [ext_resource type="Script" uid="uid://cs37fytxppart" path="res://src/ui/scripts/hud/hud.gd" id="1_eqvli"]
-[ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/UIAudio.tscn" id="2_sbhy0"]
+[ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/components/UIAudio.tscn" id="2_sbhy0"]
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="2_xh83b"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_x2l1u"]
