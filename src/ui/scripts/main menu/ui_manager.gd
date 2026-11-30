@@ -101,6 +101,7 @@ func _track_back_button_pressed() -> void:
 	if is_transitioning:
 		return
 	track_select.transition_to_state(character_select)
+	GameManager.reset_selections()
 	
 	is_transitioning = true
 	await track_select.transition_finished
