@@ -22,6 +22,9 @@ func _ready() -> void:
 	pass
 
 func transition_to_state(newState: UIState) -> void:
+	if ui_root.is_transitioning:
+		return
+	
 	## exit old state
 	if newState == next_state: # going forward a state
 		transition_animations.play("exit_left")

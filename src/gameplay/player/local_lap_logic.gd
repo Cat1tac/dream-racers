@@ -45,7 +45,8 @@ func complete_lap() -> void:
 		Events.players_finished_race.emit()
 		print("LocalLapLogic: Three laps have been completed! This player is out of the race!")
 		player_controller.currentState = player_controller.STATES.RACE_END
-		GameManager.player_list[parent.playerId].score + 100
+		GameManager.player_list[parent.playerId].finished_race = true
+		GameManager.player_list[parent.playerId].score += 1000
 		Events.on_player_finished.emit(parent.playerId)
 		print("LocalLapLogic: Finish Time: " + str(snapped(race_timer, 0.001)))
 
@@ -107,9 +108,9 @@ func _process(delta: float) -> void:
 		Events.on_get_time.emit(snapped(race_timer, 0.001))
 		## use playerId to set score individually
 		GameManager.player_list[parent.playerId].score = _calculate_score()
-		var forward = -player_controller.center.global_basis.z
-		var backward = player_controller.center.global_basis.z
-		var reverse_vector = forward.direction_to(key_checkpoints[get_current_checkpoint_index() -1].global_position)
+		#var forward = -player_controller.center.global_basis.z
+		#var backward = player_controller.center.global_basis.z
+		#var reverse_vector = forward.direction_to(key_checkpoints[get_current_checkpoint_index() -1].global_position)
 		#print(reverse_vector.dot(forward))
 	#print("LalLogic: " + str(self.global_rotation_degrees))
 

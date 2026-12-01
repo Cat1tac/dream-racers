@@ -12,4 +12,5 @@ var is_cpu : bool = false
 
 ## Score determined by current lap * total checkpoints + current checkpoint index
 var score : float = 0.0
+var finished_race : bool = false
 var completion_time : float = 999.99

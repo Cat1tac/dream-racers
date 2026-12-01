@@ -2,9 +2,15 @@
 
 [ext_resource type="Script" uid="uid://bfm6tj4hwohuu" path="res://src/ui/scripts/info menu/techniques_screen.gd" id="1_076ci"]
 [ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info menu/info_screen.tscn" id="1_dxevr"]
+[ext_resource type="VideoStream" uid="uid://ehvmxaauh6c5" path="res://assets/videos/startboost.ogv" id="3_8s658"]
+[ext_resource type="VideoStream" uid="uid://cnyiw4cd7rmo4" path="res://assets/videos/drift.ogv" id="4_0j7n0"]
+[ext_resource type="VideoStream" uid="uid://dimcv8gcouvha" path="res://assets/videos/gear.ogv" id="5_xhx1o"]
+[ext_resource type="VideoStream" uid="uid://bbrvihig4c1s4" path="res://assets/videos/spin.ogv" id="6_6wauv"]
+[ext_resource type="VideoStream" uid="uid://dddcqp7lyg8dd" path="res://assets/videos/trick.ogv" id="7_rf5k0"]
 
 [node name="TechniquesScreen" unique_id=1631472116 instance=ExtResource("1_dxevr")]
 script = ExtResource("1_076ci")
+technique_videos = Array[VideoStreamTheora]([ExtResource("3_8s658"), ExtResource("4_0j7n0"), ExtResource("5_xhx1o"), ExtResource("6_6wauv"), ExtResource("7_rf5k0")])
 
 [node name="HeaderLabel" parent="MainPanel/MainVBox/HeaderMargin" parent_id_path=PackedInt32Array(379201641) index="0" unique_id=1602451314]
 text = "Techniques"
@@ -12,17 +18,17 @@ text = "Techniques"
 [node name="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="0" unique_id=731847935]
 text = "Start Boost"
 
-[node name="GearButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="1" unique_id=496990659]
-unique_name_in_owner = true
-layout_mode = 2
-theme_type_variation = &"SmallButton"
-text = "Gear"
-
-[node name="DriftButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="2" unique_id=1919768270]
+[node name="DriftButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="1" unique_id=1919768270]
 unique_name_in_owner = true
 layout_mode = 2
 theme_type_variation = &"SmallButton"
 text = "Drift"
+
+[node name="GearButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="2" unique_id=496990659]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "Gear"
 
 [node name="SpinButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="3" unique_id=2018502889]
 unique_name_in_owner = true
@@ -36,3 +42,30 @@ layout_mode = 2
 theme_type_variation = &"SmallButton"
 text = "Trick
 "
+
+[node name="VBoxContainer" parent="." index="1" unique_id=787430363]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.0
+offset_left = 0.0
+offset_top = 0.0
+metadata/_edit_use_anchors_ = true
+
+[node name="MediaPanel" parent="VBoxContainer" index="0" unique_id=1792334399]
+custom_minimum_size = Vector2(0, 0)
+size_flags_vertical = 3
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="VBoxContainer/MediaPanel" index="0" unique_id=1512901594]
+layout_mode = 2
+ratio = 1.7778
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="VBoxContainer/MediaPanel/AspectRatioContainer" index="0" unique_id=2128499837]
+unique_name_in_owner = true
+layout_mode = 2
+autoplay = true
+expand = true
+loop = true
+
+[node name="DescriptionPanel" parent="VBoxContainer" index="1" unique_id=1031682619]
+custom_minimum_size = Vector2(0, 0)
+size_flags_vertical = 3

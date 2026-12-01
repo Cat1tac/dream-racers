@@ -38,7 +38,7 @@ func _input(event: InputEvent) -> void:
 			sfx.play_ui_down()
 			update_nametag(-1)
 		
-		if event.is_action_pressed(player.controls.actions["forward"]):
+		elif event.is_action_pressed(player.controls.actions["forward"]):
 			sfx.play_ui_select()
 			match get_viewport().gui_get_focus_owner():
 				track_button_1:
@@ -49,11 +49,12 @@ func _input(event: InputEvent) -> void:
 					next_button.pressed.emit()
 		
 		# next button pressed
-		if event.is_action_pressed(player.controls.actions["start"]):
+		elif event.is_action_pressed(player.controls.actions["start"]):
+			
 			next_button.pressed.emit()
 		
 		# deselect goes back
-		if event.is_action_pressed(player.controls.actions["backwards"]):
+		elif event.is_action_pressed(player.controls.actions["backwards"]):
 			sfx.play_ui_back()
 			back_button.pressed.emit()
 			back_button.hide()

@@ -52,16 +52,17 @@ func _input(event: InputEvent) -> void:
 			await main_menu.transition_finished
 			is_transitioning = false 
 			
-			current_state = State.TITLE_SCREEN
+			_validate_ui_state()
 
 #region forward transitions
 func _race_button_pressed() -> void:
+	main_menu.accept_event()
 	main_menu.transition_to_state(character_select)
 	is_transitioning = true
 	await main_menu.transition_finished
 	is_transitioning = false
 	
-	current_state = State.CHAR_SELECT
+	_validate_ui_state()
 	switch_music_stage(2)
 
 func _character_next_button_pressed() -> void:
@@ -116,6 +117,11 @@ func _track_back_button_pressed() -> void:
 
 # tracks time within sections to transition seamlessly
 func _process(delta: float) -> void:
+	if is_transitioning:
+		set_process_input(false)
+	else:
+		set_process_input(true)
+	
 	music_time += delta
 	if main_music.get_playback_position() >= music_stage_end:
 		print("Audio: Loop End Passed")
@@ -140,6 +146,13 @@ func switch_music_stage(state: int) -> void:
 	main_music.play(music_stage_start + music_time)
 
 #endregion
+
+# fixes multiple inputs when going forward and back on main menu
+func _validate_ui_state() -> void:
+	if title_screen.visible:
+		current_state = State.TITLE_SCREEN
+	elif character_select.visible:
+		current_state = State.CHAR_SELECT
 
 # supposed to consolidate transition flag logic but doesn't work rn
 func transition_flag(state: UIState) -> void:

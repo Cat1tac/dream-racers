@@ -23,33 +23,74 @@ func _process(_delta: float) -> void:
 #region Descriptions
 func _set_overview_text() -> void:
 	header.text = "The Dream Racers Team!"
-	body.text = "∘₊✦--- Team Lead ---✦₊∘
-				Wayne Powell\n
+	body.text = "∘₊✦--- Creator & Team Lead ---✦₊∘
+				Wayne Powell
+				
 				✦--- Producer ---✦
-				Jason Do\n
+				Jason Do
+				
 				</> Programmers </>
-				Wayne Powell, Jason Do, Robyn, Liam\n
+				Wayne Powell, Jason Do, Robyn Mwakamui,
+				Liam M
+				
 				•┈••✦ Artists ✦••┈•
-				Kumar, Clark, Krystal, Steven, Steve, Jason Rosen, Vi\n
+				Kumar, Clark, Krystal, Steven, Steve, Jason Rosen, Vi
+				& Wayne
+				
 				♫♪* Sound *♪♬
-				Gaston, Hunter, Emily, Nevin, Cole, Adam
+				Gaston, Adam Mesbahi, Hunter, Nevin, Cole, Steve, Emily
 				"
 
 func _set_programming_text() -> void:
 	header.text = "Programming Team"
 	body.text = "Wayne Powell – Lead Programmer
+				(John Programmer)
 				
 				Jason Do – UI Programmer
 				(Main Menu, Placement System, Info Menus)
+				
+				Robyn Mwakamui - Systems/CPU Programmer
+				(CPUs, Obstacles, Checkpoints)
+				
+				Liam M - Programmer
+				(Stats Menu, Additional Speeds)
 				"
 
 func _set_art_text() -> void:
 	header.text = "Art Team"
-	body.text = "Collect this item to instantly gain Gear 3 or gain a lot of Gear Time. 
+	body.text = "Kumar - 2D Artist & 3D Modeler
+				(Character Textures & Models)
+				
+				Clark - 2D Artist
+				(Concept Art, Icons, Key Art, Stickers) 
+				
+				Krystal - 2D UI Artist
+				(Logo, HUD, Menu UI, Stickers)
+				
+				Steven - Background Artist
+				
+				Steve
 				"
 
 func _set_sound_text() -> void:
 	header.text = "Sound Team"
-	body.text = "While in Gear 4, spin into Bigcatchers to access an exclusive shortcut!
+	body.text = "--- Composers ---
+				Gaston - Composer
+				(Main Menu Theme)
+				
+				Adam Mesbahi - Composer
+				(Dreamy Yggdrasil)
+				
+				Hunter - Composer
+				(Baa Baa Battleship)
+				
+				--- SFX ---
+				Nevin - In-Game Sound Designer
+				
+				Cole - UI Sound Designer
+				
+				Steve - UI Sound Designer
+				
+				Emily - SFX
 				"
 #endregion
