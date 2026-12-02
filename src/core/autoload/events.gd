@@ -16,6 +16,7 @@ signal on_countdown_finished
 signal on_placement_update
 signal on_final_placement
 signal on_going_reverse
+signal cpu_check_passed(path: CPUArea)
 
 ## Used to signal a player has joined the game
 signal on_player_added
@@ -23,6 +24,7 @@ signal on_player_added
 ## track signals
 signal on_checkpoints_list_filled
 signal on_send_checkpoints
+signal on_send_cpu_positions
 signal on_starting_respawn
 signal players_finished_race
 signal on_race_over

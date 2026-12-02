@@ -6,8 +6,8 @@ signal player_respawned(id: int)
 
 var key_checkpoints_passed: Array[Checkpoint] ## Updating array of key checkpoints player has gone past
 var respawn_checkpoints_passed : Dictionary[Checkpoint, int] ## Updating array of respawn checkpoints player has gone past
-var respawn_checkpoints : Array[Checkpoint] ##Array of checkpoint player can respawn at (currently all checkpoints)
-var key_checkpoints: Array[Checkpoint] ## Array of all key checkpoints
+var respawn_checkpoints : Array ##Array of checkpoint player can respawn at (currently all checkpoints)
+var key_checkpoints: Array ## Array of all key checkpoints (progress checkpoints)
 var laps_done: int ## number of laps completed
 
 var race_timer: float = 0.0
@@ -53,12 +53,11 @@ func complete_lap() -> void:
 func add_checkpoint(checkpoint: Checkpoint) -> void:
 	if !checkpoint.is_key_checkpoint:
 		return
-		
+	
 	if len(key_checkpoints) == len(key_checkpoints_passed):
 		return
 	
 	var _next_key_checkpoint : Checkpoint = key_checkpoints[key_checkpoints_passed.size()] # This is the value that we are looking for
-	check_passed.emit(key_checkpoints.find(checkpoint))
 	
 	print("Comparing recieved ID: " + str(checkpoint) + "to the required ID: " + str(_next_key_checkpoint))
 	if checkpoint == _next_key_checkpoint:
@@ -66,6 +65,9 @@ func add_checkpoint(checkpoint: Checkpoint) -> void:
 		print("LocalLapLogic: Checkpoint #" + str(key_checkpoints_passed.size()) + " was crossed.")
 	else:
 		print("LocalLapLogic: Checkpoint ID: " + str(checkpoint) + " is not a valid checkpoint.")
+
+func add_cpu_zone(zone: CPUArea) -> void:
+	check_passed.emit(zone, parent.playerId)
 
 ## Updates respawn point if it comes after the previous respawn point passed
 func update_respawn_point(new_respawn_point : Checkpoint) -> void:

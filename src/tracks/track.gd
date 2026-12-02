@@ -7,8 +7,7 @@ class_name Track extends BaseLevel
 
 const MAIN_MENU : String = "uid://dt5xamoe48268"
 var checkpoints: Array[Checkpoint]
-var checkpoint_positions: Array #is this being used?
-var checkpoint_rotations: Array
+var cpu_checks: Array[CPUArea]
 
 var num_players_finished : int
 var delay : int = 10 # frames
@@ -16,7 +15,9 @@ var delay : int = 10 # frames
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	checkpoints = lap_logic.get_checkpoints() 
+	cpu_checks = lap_logic.get_cpu_checks()
 	Events.on_send_checkpoints.emit(checkpoints)
+	Events.on_send_cpu_positions.emit(cpu_checks)
 	Events.on_get_total_laps.emit(lap_count)
 	Events.on_starting_respawn.emit(lap_logic.respawn_point)
 	Events.players_finished_race.connect(race_over)
@@ -36,7 +37,7 @@ func race_over() -> void:
 		GameManager.reset_selections()
 		GameManager.toggle_in_match()
 		GameManager.remove_all_cpus()
-		GameManager.load_into_path(MAIN_MENU)
+		GameManager.load_into_path(MAIN_MENU, 0)
 
 # NOTE DEBUG
 #func _process(_delta: float) -> void:

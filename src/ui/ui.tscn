@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://dfnx0uwraggs8" path="res://assets/ui/logos/logo1.png" id="3_d1hbf"]
 [ext_resource type="Script" uid="uid://cvt0e2rfrgy70" path="res://src/ui/scripts/character_select.gd" id="4_7abqo"]
 [ext_resource type="PackedScene" uid="uid://b7iut7u3n03vi" path="res://src/gameplay/player/character/seraphim.tscn" id="5_1kq2p"]
+[ext_resource type="Texture2D" uid="uid://bbwy1243tnie6" path="res://assets/ui/main menu/base images/IMG_3464.PNG" id="5_oqd2e"]
 [ext_resource type="PackedScene" uid="uid://boc2lxjb0h4fk" path="res://src/ui/components/menu/character_button.tscn" id="6_1kq2p"]
 [ext_resource type="PackedScene" uid="uid://dmgpxiaj15x20" path="res://src/ui/components/menu/back_button.tscn" id="6_2auc3"]
 [ext_resource type="Script" uid="uid://bbq3mvswtwiv3" path="res://src/ui/scripts/track_select.gd" id="6_gucsq"]
@@ -76,7 +77,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:offset_transform_position_ratio")
+tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_position_ratio")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -88,7 +89,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:modulate")
+tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -100,7 +101,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_enabled")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -248,7 +249,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:offset_transform_position_ratio")
+tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_position_ratio")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -260,7 +261,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:modulate")
+tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -272,7 +273,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_enabled")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -456,7 +457,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:offset_transform_position_ratio")
+tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_position_ratio")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -468,7 +469,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:modulate")
+tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -480,7 +481,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_enabled")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -616,7 +617,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:offset_transform_position_ratio")
+tracks/3/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_position_ratio")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -628,7 +629,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:modulate")
+tracks/4/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -640,7 +641,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/HowToPlayButton:offset_transform_enabled")
+tracks/5/path = NodePath("VBoxContainer/ButtonMargin/ButtonVBox/InfoButton:offset_transform_enabled")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -912,6 +913,18 @@ tracks/12/keys = {
 "update": 0,
 "values": [0.0]
 }
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("PromptMargin:modulate")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.0009999999),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_6s7ef"]
 resource_name = "enter_left"
@@ -1071,6 +1084,18 @@ tracks/12/keys = {
 "transitions": PackedFloat32Array(1.4142134, 1),
 "update": 0,
 "values": [0.79999997976, 0.39999998988]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("PromptMargin:modulate")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.16666667, 0.53333336),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_l5owu"]
@@ -1232,6 +1257,18 @@ tracks/12/keys = {
 "update": 0,
 "values": [0.0, 0.39999998988]
 }
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("PromptMargin:modulate")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.16666667, 0.56666666),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_yo02o"]
 resource_name = "exit_left"
@@ -1356,6 +1393,18 @@ tracks/9/keys = {
 "update": 1,
 "values": [true]
 }
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("PromptMargin:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.13333334, 0.46666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_j4riv"]
 resource_name = "exit_right"
@@ -1479,6 +1528,18 @@ tracks/9/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("PromptMargin:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.06666667, 0.46666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_j4riv"]
@@ -2350,14 +2411,14 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 focus_neighbor_top = NodePath("../ExitButton")
-focus_neighbor_bottom = NodePath("../HowToPlayButton")
-focus_next = NodePath("../HowToPlayButton")
+focus_neighbor_bottom = NodePath("../InfoButton")
+focus_next = NodePath("../InfoButton")
 theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
 button_mask = 5
 text = "Race"
 
-[node name="HowToPlayButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonVBox" unique_id=294773205]
+[node name="InfoButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonVBox" unique_id=294773205]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
@@ -2367,18 +2428,47 @@ focus_next = NodePath("../ExitButton")
 focus_previous = NodePath("../RaceButton")
 theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
-text = "How to Play"
+text = "Info"
 
 [node name="ExitButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonVBox" unique_id=699455541]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
-focus_neighbor_top = NodePath("../HowToPlayButton")
+focus_neighbor_top = NodePath("../InfoButton")
 focus_neighbor_bottom = NodePath("../RaceButton")
 theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
 text = "Exit"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin" unique_id=1581525196]
+visible = false
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.62, 0.88)
+theme_override_constants/separation = 49
+alignment = 1
+
+[node name="NinePatchRect" type="NinePatchRect" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/HBoxContainer" unique_id=1510842757]
+layout_mode = 2
+texture = ExtResource("5_oqd2e")
+region_rect = Rect2(44.619934, 113.402084, 1403.0208, 824.5515)
+patch_margin_left = 529
+patch_margin_right = 445
+
+[node name="NinePatchRect2" type="NinePatchRect" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/HBoxContainer" unique_id=1949377779]
+layout_mode = 2
+texture = ExtResource("5_oqd2e")
+region_rect = Rect2(44.619934, 113.402084, 1403.0208, 824.5515)
+patch_margin_left = 529
+patch_margin_right = 445
+
+[node name="NinePatchRect3" type="NinePatchRect" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/HBoxContainer" unique_id=1306857058]
+layout_mode = 2
+texture = ExtResource("5_oqd2e")
+region_rect = Rect2(44.619934, 113.402084, 1403.0208, 824.5515)
+patch_margin_left = 529
+patch_margin_right = 445
 
 [node name="PromptMargin" type="MarginContainer" parent="UILayer/MainMenu" unique_id=562759607]
 layout_mode = 1
@@ -3118,24 +3208,28 @@ max_value = 1.0
 
 [node name="NextButtonMargin" type="MarginContainer" parent="UILayer/CharacterSelect" unique_id=1005794077]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.9447917
-anchor_top = 0.44814816
-anchor_right = 1.0
-anchor_bottom = 0.55185187
-offset_left = 43.0
-offset_top = 35.0
-offset_bottom = -35.0
-grow_horizontal = 0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -282.0
+offset_top = -191.5
+offset_right = 282.0
+offset_bottom = 191.5
+grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_right = 875
-metadata/_edit_use_anchors_ = true
+theme_override_constants/margin_right = 0
 
 [node name="NextButton" parent="UILayer/CharacterSelect/NextButtonMargin" unique_id=1711733650 instance=ExtResource("10_ba7qp")]
 layout_mode = 2
-offscreen_vector_ratio = Vector2(7, 0)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+stretch_mode = 5
+offscreen_vector_ratio = Vector2(3, 0)
 
 [node name="PromptMargin" type="MarginContainer" parent="UILayer/CharacterSelect" unique_id=149968529]
+modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -3302,15 +3396,18 @@ offset_transform_enabled = false
 
 [node name="NextButtonMargin" type="MarginContainer" parent="UILayer/TrackSelect" unique_id=1112518091]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.9479167
-anchor_top = 0.4537037
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
 anchor_right = 1.0
-anchor_bottom = 0.5462963
+anchor_bottom = 0.5
+offset_left = -566.0
+offset_top = -126.0
+offset_right = -2.0
+offset_bottom = 257.0
 grow_horizontal = 0
 grow_vertical = 2
-theme_override_constants/margin_right = 125
-metadata/_edit_use_anchors_ = true
+theme_override_constants/margin_right = 130
 
 [node name="SpeedButton" type="Button" parent="UILayer/TrackSelect/NextButtonMargin" unique_id=204602147]
 process_mode = 3
@@ -3372,12 +3469,15 @@ color = Color(1, 1, 1, 0.7411765)
 
 [node name="BackgroundLayers" parent="." unique_id=1665049764 instance=ExtResource("7_gucsq")]
 unique_name_in_owner = true
+metadata/_edit_lock_ = true
 
 [node name="Background" parent="BackgroundLayers" index="0" unique_id=1876432076]
 material = SubResource("ShaderMaterial_g1bnb")
+metadata/_edit_lock_ = true
 
 [node name="Sun" parent="BackgroundLayers" index="1" unique_id=533300918]
 material = SubResource("ShaderMaterial_5m051")
+metadata/_edit_lock_ = true
 
 [node name="Clouds" parent="BackgroundLayers" index="2" unique_id=1379269482]
 material = SubResource("ShaderMaterial_lp5l8")
@@ -3387,7 +3487,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0185186
 offset_right = 1920.0
 offset_bottom = 1100.0
-metadata/_edit_use_anchors_ = true
+metadata/_edit_lock_ = true
 
 [node name="MainMusic" type="AudioStreamPlayer" parent="." unique_id=156168761]
 stream = ExtResource("21_ba7qp")

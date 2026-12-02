@@ -64,6 +64,5 @@ func _process(delta : float) -> void:
 func _on_area_entered(area: Area3D) -> void:
 	if area is SpinHurtBox:
 		var kart : Kart_Sphere = area.kart_sphere
-		kart.apply_slowdown_force(slowdown)
-		kart.current_boost_level = kart.BOOST_LEVEL.ZERO
+		kart.do_hit_effect(kart.HIT_BY.BURNER)
 		

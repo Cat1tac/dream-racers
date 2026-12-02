@@ -115,13 +115,22 @@ func add_player(controls : PlayerControls) -> void:
 
 ## Fills the rest of the player list with CPUs
 func fill_cpus(max_players: int) -> void:
+	# ADJUST THE NUMBER AFTER randi() FOR EACH CHARACTER THAT EXISTS
+	# AND MAKE SURE TO GIVE THEM A MATCH CASE 
 	for i in range(max_players - players_connected):
+		var _char_id : int = randi_range(0,2)
 		var new_cpu : PlayerDefinition = PlayerDefinition.new()
 		new_cpu.id = i + 1
-		if new_cpu.id % 2 == 1:
-			new_cpu.selected_character = SelectedCharacter.NYX
-		else:
-			new_cpu.selected_character = SelectedCharacter.SERAPHIM
+		match _char_id: # Randomize cpu characters
+			0:
+				new_cpu.selected_character = SelectedCharacter.SERAPHIM
+			1:
+				new_cpu.selected_character = SelectedCharacter.NYX
+			2:
+				new_cpu.selected_character = SelectedCharacter.CHAMBO
+			_:
+				print("ERROR: CPU Character index " + str(_char_id) + " does not exist. Defaulting to Nyx.")
+				new_cpu.selected_character = SelectedCharacter.NYX
 		new_cpu.is_cpu = true
 		player_list.append(new_cpu)
 		cpu_count += 1
@@ -195,18 +204,20 @@ func reset_scoring() -> void:
 #endregion
 
 #region loading functions
-func load_into_path(path: NodePath) -> void:
+## loads into the given path with a set loading screen
+func load_into_path(path : NodePath, screen_type : int) -> void:
 	is_loading = true
 	set_path_to_load(path)
 	
-	var new_loading_screen = loading_layer.instantiate()
-	add_child(new_loading_screen)
+	var new_loading_layer = loading_layer.instantiate()
+	var loading_screen : Control = new_loading_layer.get_child(0)
+	loading_screen.set_loading_screen_type(screen_type)
+	add_child(new_loading_layer)
 	
-	# TODO find prettier way to access first child: new_loading_screen.get_child(0) 
-	load_finished.connect(new_loading_screen.get_child(0).on_loading_finished)
+	load_finished.connect(loading_screen.on_loading_finished)
 	
 	# when loading screen is fully in position, we can start the load request
-	await new_loading_screen.get_child(0).loading_screen_ready
+	await loading_screen.loading_screen_ready
 	start_load(path)
 
 func set_path_to_load(path: NodePath) -> void:
