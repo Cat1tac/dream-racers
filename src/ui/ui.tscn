@@ -26,13 +26,13 @@
 [ext_resource type="Texture2D" uid="uid://cwx2m4gn17vf5" path="res://assets/ui/main menu/gradients/clouds_night_gradient.tres" id="13_2auc3"]
 [ext_resource type="Texture2D" uid="uid://dibqk6plesj4a" path="res://assets/models/characters/Chambo/mouseIconNoBG.png" id="13_oqd2e"]
 [ext_resource type="Texture2D" uid="uid://d4fc7uh24338m" path="res://assets/ui/main menu/gradients/cloud_twilight_gradient.tres" id="14_ba7qp"]
-[ext_resource type="Texture2D" uid="uid://ioi5i16gvoi3" path="res://assets/models/tracks/Dreamy Yggdrasil/world_tree.png" id="15_lp5l8"]
 [ext_resource type="Texture2D" uid="uid://07uowprv713g" path="res://assets/ui/main menu/gradients/cloud_noise_tex.tres" id="15_tlfe1"]
 [ext_resource type="Texture2D" uid="uid://b146ox7oemdoq" path="res://assets/ui/main menu/gradients/clouds_sunset_gradient.tres" id="16_gq7f2"]
-[ext_resource type="Texture2D" uid="uid://mj7eptgccswt" path="res://assets/models/tracks/Baa Baa Battleship/Counting_Sheep_(8026481405).jpg" id="17_v0hue"]
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="18_2x7qr"]
 [ext_resource type="Texture2D" uid="uid://c2pph0nhhlxbe" path="res://assets/screenshot/yggdrasil.png" id="19_7nkoj"]
+[ext_resource type="Texture2D" uid="uid://c5qkcb5hqtvn2" path="res://assets/ui/main menu/Track Select/dreamy_yggdrasil_icon.webp" id="21_7nkoj"]
 [ext_resource type="AudioStream" uid="uid://cgkxsqk1u43dq" path="res://assets/audio/music/general/Menu_Theme_V1_3.ogg" id="21_ba7qp"]
+[ext_resource type="Texture2D" uid="uid://c5w1bf4342i0w" path="res://assets/ui/main menu/Track Select/Baa_baa_battleship_icon.webp" id="22_2x7qr"]
 [ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/UIAudio.tscn" id="29_v0hue"]
 
 [sub_resource type="Animation" id="Animation_7abqo"]
@@ -3415,7 +3415,7 @@ offset_right = 102.47
 offset_bottom = 102.20999
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("15_lp5l8")
+texture = ExtResource("21_7nkoj")
 
 [node name="TrackIcon2" parent="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox" unique_id=1694138367 instance=ExtResource("11_gq7f2")]
 modulate = Color(1, 1, 1, 0)
@@ -3436,7 +3436,7 @@ offset_right = 104.095
 offset_bottom = 104.134995
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("17_v0hue")
+texture = ExtResource("22_2x7qr")
 
 [node name="TrackIcon3" parent="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox" unique_id=314372748 instance=ExtResource("11_gq7f2")]
 modulate = Color(1, 1, 1, 0)
@@ -3535,8 +3535,8 @@ unique_name_in_owner = true
 [connection signal="pressed" from="UILayer/TrackSelect/BackButtonMargin/BackButton" to="UILayer/TrackSelect" method="_back_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1/TrackButton" to="UILayer/TrackSelect" method="_track_1_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2/TrackButton" to="UILayer/TrackSelect" method="_track_2_button_pressed"]
-[connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_track_3_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_on_track_button_pressed"]
+[connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_track_3_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4/TrackButton" to="UILayer/TrackSelect" method="_track_4_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/NextButtonMargin/NextButton" to="." method="_track_next_button_pressed"]
 
