@@ -36,6 +36,7 @@ var drift_direction : float
 @export var brake_resistance := 15 ## How much resistance there is to forward movement when pressing in the opposite direction of the velocity
 @export var ground_resistance := 5 ## How mcuh resistance there is to forward movement when coasting
 @export var air_resistance := 5.0 ## How fast you lose speed in the air 
+var top_speed_gross : float
 
 @export_group("Steering")
 @export_custom(PROPERTY_HINT_NONE, "suffix:degrees") var max_steering_angle_slow := 6.5 # will be stat adjustable
@@ -772,7 +773,11 @@ func set_up_kart_stats() -> void:
 	drift_multiplier_upper += kartStats.drift_multiplier
 	drift_multiplier_lower += kartStats.drift_multiplier
 	air_resistance += kartStats.air_resistance
-	top_speed *= GameManager.speed_multipliers[GameManager.current_speed]
+	#speed adjustment stuff
+	top_speed_gross = top_speed
+	var speed_mode_multiplier:float = GameManager.speed_multipliers[GameManager.current_speed]
+	top_speed *= speed_mode_multiplier
+	
 	boost_top_speed += kartStats.boost_top_speed
 	#drift_charge_speed (in the drift_boost_control function)
 	boost_time_adjust += kartStats.boost_time
@@ -1064,7 +1069,7 @@ func _apply_steering(delta : float) -> void:
 			var wall_turn_speed := 7 * (1 + dot_between_wall_and_player)
 			angular_speed = wall_turn_speed * tan(deg_to_rad(steering_angle)) / wheel_base
 		else:
-			angular_speed = ((top_speed - kartStats.speed) * tan(deg_to_rad(steering_angle))) / wheel_base
+			angular_speed = ((top_speed_gross - kartStats.speed) * tan(deg_to_rad(steering_angle))) / wheel_base
 		ground_y_rotation = y_kart_rotation
 		
 	else: # in air
