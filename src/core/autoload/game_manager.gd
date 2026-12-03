@@ -237,3 +237,6 @@ func _finish_loading() -> void:
 	get_tree().current_scene.queue_free()
 	get_tree().current_scene = new_scene
 #endregion
+
+func change_current_speed(ammount:int):
+	current_speed = wrapi(current_speed + ammount, 0, len(speeds))

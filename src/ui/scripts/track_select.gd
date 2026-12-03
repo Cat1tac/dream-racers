@@ -1,8 +1,8 @@
 extends UIState
 
 @onready var back_button: NavButton = $BackButtonMargin/BackButton
-@onready var next_button: NavButton = $NextButtonMargin/SpeedButton
-@onready var track_nametag: Label = $VBoxContainer/SelectedTrackView/Track_Nametag
+@onready var next_button: NavButton = $NextButtonMargin/NextButton
+@onready var track_nametag: Label = $VBoxContainer/SelectedTrackView/VBoxContainer/Track_Nametag
 @export var track_names: Array[String]
 
 # buttons
@@ -10,6 +10,11 @@ extends UIState
 @onready var track_button_2: TextureButton = $VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2/TrackButton
 @onready var track_button_3: TextureButton = $VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton
 @onready var track_button_4: TextureButton = $VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4/TrackButton
+
+#speed selection
+@onready var speed_nametag: Label = $VBoxContainer/SelectedTrackView/VBoxContainer/Speed_Nametag
+@export var speed_names: Array[String]
+@export var speed_colors: Array[Color]
 
 @onready var sfx: Node = %SFX
 
@@ -22,6 +27,10 @@ func _ready() -> void:
 	
 	for button in find_children("TrackButton", "Button"):
 		button.focus_entered.connect(sfx.play_ui_up)
+		
+	#set up speed nametag
+	speed_nametag.text = speed_names[GameManager.current_speed]
+	speed_nametag.add_theme_color_override("font_color",speed_colors[GameManager.current_speed])
 
 
 func _input(event: InputEvent) -> void:
@@ -34,6 +43,7 @@ func _input(event: InputEvent) -> void:
 		if event.is_action_pressed(player.controls.actions["right"]):
 			sfx.play_ui_up()
 			update_nametag(1)
+			
 		elif event.is_action_pressed(player.controls.actions["left"]):
 			sfx.play_ui_down()
 			update_nametag(-1)
@@ -47,6 +57,16 @@ func _input(event: InputEvent) -> void:
 					track_button_2.pressed.emit()
 				next_button:
 					next_button.pressed.emit()
+					
+		#speed contols
+		if event.is_action_pressed(player.controls.actions["up"]):
+			GameManager.change_current_speed(1)
+			speed_nametag.text = speed_names[GameManager.current_speed]
+			speed_nametag.add_theme_color_override("font_color",speed_colors[GameManager.current_speed])
+		if event.is_action_pressed((player.controls.actions["down"])):
+			GameManager.change_current_speed(-1)
+			speed_nametag.text = speed_names[GameManager.current_speed]
+			speed_nametag.add_theme_color_override("font_color",speed_colors[GameManager.current_speed])
 		
 		# next button pressed
 		if event.is_action_pressed(player.controls.actions["start"]):

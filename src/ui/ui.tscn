@@ -31,9 +31,7 @@
 [ext_resource type="Texture2D" uid="uid://b146ox7oemdoq" path="res://assets/ui/main menu/gradients/clouds_sunset_gradient.tres" id="16_gq7f2"]
 [ext_resource type="Texture2D" uid="uid://mj7eptgccswt" path="res://assets/models/tracks/Baa Baa Battleship/Counting_Sheep_(8026481405).jpg" id="17_v0hue"]
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="18_2x7qr"]
-[ext_resource type="StyleBox" uid="uid://dwok4ji1eku43" path="res://speed_button_style_box_flat.tres" id="21_7nkoj"]
 [ext_resource type="AudioStream" uid="uid://cgkxsqk1u43dq" path="res://assets/audio/music/general/Menu_Theme_V1_3.ogg" id="21_ba7qp"]
-[ext_resource type="Script" uid="uid://b48i05plwpg7h" path="res://src/ui/speed_button.gd" id="21_yss6y"]
 [ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/UIAudio.tscn" id="29_v0hue"]
 
 [sub_resource type="Animation" id="Animation_7abqo"]
@@ -1092,7 +1090,7 @@ tracks/13/path = NodePath("PromptMargin:modulate")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
-"times": PackedFloat32Array(0.16666667, 0.53333336),
+"times": PackedFloat32Array(0.16666667, 0.5333),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
@@ -1787,6 +1785,18 @@ tracks/17/keys = {
 "update": 1,
 "values": [false]
 }
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("PromptMargin:modulate")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_ri2wq"]
 resource_name = "enter_right"
@@ -2043,6 +2053,18 @@ tracks/20/keys = {
 "update": 0,
 "values": [0.39999998988, 0.79999997976]
 }
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("PromptMargin:modulate")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0.167, 0.5333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_idipi"]
 resource_name = "exit_right"
@@ -2262,6 +2284,18 @@ tracks/17/keys = {
 "update": 1,
 "values": [true]
 }
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("PromptMargin:modulate")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0.167, 0.533),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_idipi"]
 _data = {
@@ -2281,8 +2315,6 @@ corner_radius_top_left = 15
 corner_radius_top_right = 15
 corner_radius_bottom_right = 15
 corner_radius_bottom_left = 15
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_praj7"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_g1bnb"]
 shader = ExtResource("8_6s7ef")
@@ -2498,6 +2530,7 @@ text = "Press START/SPACE to Join"
 
 [node name="CharacterSelect" type="Control" parent="UILayer" unique_id=1462250579 node_paths=PackedStringArray("character_buttons", "character_views", "ui_root", "transition_animations", "next_state", "previous_state")]
 unique_name_in_owner = true
+visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -2656,7 +2689,7 @@ layout_mode = 2
 [node name="SubViewport" type="SubViewport" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP1/SubViewportContainer" unique_id=528571801]
 transparent_bg = true
 handle_input_locally = false
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="Camera3D" type="Camera3D" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP1/SubViewportContainer/SubViewport" unique_id=330135955]
 transform = Transform3D(0.9987037, 0.018525904, -0.047410764, -0.009998562, 0.9846695, 0.1741438, 0.04991011, -0.17344402, 0.98357826, -0.5876154, 0.849, 1.055)
@@ -2794,7 +2827,7 @@ layout_mode = 2
 [node name="SubViewport" type="SubViewport" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP2/SubViewportContainer" unique_id=1737335371]
 transparent_bg = true
 handle_input_locally = false
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="Camera3D" type="Camera3D" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP2/SubViewportContainer/SubViewport" unique_id=2119217028]
 transform = Transform3D(0.9987037, 0.018525904, -0.047410764, -0.009998562, 0.9846695, 0.1741438, 0.04991011, -0.17344402, 0.98357826, -3.8998504, 0.849, 1.055)
@@ -2933,7 +2966,7 @@ layout_mode = 2
 [node name="SubViewport" type="SubViewport" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP3/SubViewportContainer" unique_id=420985607]
 transparent_bg = true
 handle_input_locally = false
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="Camera3D" type="Camera3D" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP3/SubViewportContainer/SubViewport" unique_id=1095231269]
 transform = Transform3D(0.9987037, 0.018525904, -0.047410764, -0.009998562, 0.9846695, 0.1741438, 0.04991011, -0.17344402, 0.98357826, -7.212, 0.849, 1.055)
@@ -3078,7 +3111,7 @@ layout_mode = 2
 [node name="SubViewport" type="SubViewport" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP4/SubViewportContainer" unique_id=1231962504]
 transparent_bg = true
 handle_input_locally = false
-render_target_update_mode = 4
+render_target_update_mode = 0
 
 [node name="Camera3D" type="Camera3D" parent="UILayer/CharacterSelect/VBoxContainer/CharacterViewMargin/CharacterViewHBox/CharacterViewP4/SubViewportContainer/SubViewport" unique_id=1719388882]
 transform = Transform3D(0.9987037, 0.018525904, -0.047410764, -0.009998562, 0.9846695, 0.1741438, 0.04991011, -0.17344402, 0.98357826, -10.524, 0.849, 1.055)
@@ -3269,6 +3302,8 @@ size_flags_vertical = 3
 mouse_filter = 2
 script = ExtResource("6_gucsq")
 track_names = Array[String](["dreamy yggdrasil", "baa baa battleship", "NA", "NA"])
+speed_names = Array[String](["Sleepwalk", "Dreamstride", "Night Chase"])
+speed_colors = Array[Color]([Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 1)])
 ui_root = NodePath("../..")
 transition_animations = NodePath("TrackSelectAnimations")
 previous_state = NodePath("../CharacterSelect")
@@ -3321,7 +3356,12 @@ size_flags_horizontal = 4
 size_flags_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_qemve")
 
-[node name="Track_Nametag" type="Label" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView" unique_id=1979751309]
+[node name="VBoxContainer" type="VBoxContainer" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView" unique_id=1551409498]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="Track_Nametag" type="Label" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView/VBoxContainer" unique_id=1979751309]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 8
@@ -3329,6 +3369,16 @@ theme = ExtResource("1_jlntk")
 theme_type_variation = &"HeaderLarge"
 theme_override_fonts/font = ExtResource("18_2x7qr")
 text = "Track_Nametag"
+horizontal_alignment = 1
+
+[node name="Speed_Nametag" type="Label" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView/VBoxContainer" unique_id=136159820]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme = ExtResource("1_jlntk")
+theme_type_variation = &"HeaderLarge"
+theme_override_fonts/font = ExtResource("18_2x7qr")
+text = "Speed_Nametag"
 horizontal_alignment = 1
 
 [node name="TrackViewMargin" type="MarginContainer" parent="UILayer/TrackSelect/VBoxContainer" unique_id=1889994990]
@@ -3409,63 +3459,39 @@ grow_horizontal = 0
 grow_vertical = 2
 theme_override_constants/margin_right = 130
 
-[node name="SpeedButton" type="Button" parent="UILayer/TrackSelect/NextButtonMargin" unique_id=204602147]
-process_mode = 3
-z_index = 4
-custom_minimum_size = Vector2(150, 100)
+[node name="NextButton" parent="UILayer/TrackSelect/NextButtonMargin" unique_id=120271842 instance=ExtResource("10_ba7qp")]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-offset_transform_enabled = true
-focus_neighbor_left = NodePath(".")
-focus_neighbor_bottom = NodePath(".")
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_constants/outline_size = 8
-theme_override_font_sizes/font_size = 60
-theme_override_styles/normal = ExtResource("21_7nkoj")
-theme_override_styles/pressed = ExtResource("21_7nkoj")
-theme_override_styles/hover = ExtResource("21_7nkoj")
-theme_override_styles/focus = SubResource("StyleBoxEmpty_praj7")
-text = "Ready"
-script = ExtResource("21_yss6y")
-slow_color = Color(0.5008382, 0.5480847, 1, 1)
-normal_color = Color(0.99607843, 0.3019608, 0.5254902, 1)
-fast_color = Color(0.9563164, 0.41173765, 0, 1)
+size_flags_horizontal = 1
+size_flags_vertical = 1
+stretch_mode = 5
 offscreen_vector_ratio = Vector2(3, 0)
 
-[node name="PressStartLabel" type="Label" parent="UILayer/TrackSelect/NextButtonMargin/SpeedButton" unique_id=772242078]
+[node name="PromptMargin" type="MarginContainer" parent="UILayer/TrackSelect" unique_id=750966226]
+modulate = Color(1, 1, 1, 0)
 layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
+anchors_preset = 3
+anchor_left = 1.0
 anchor_top = 1.0
-anchor_right = 0.5
+anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -94.5
-offset_top = -26.0
-offset_right = 50.5
-offset_bottom = 8.0
-grow_horizontal = 2
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
 grow_vertical = 0
-scale = Vector2(0.99859715, 1)
-pivot_offset_ratio = Vector2(0.5, 0.5)
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_constants/shadow_offset_y = 2
-theme_override_constants/outline_size = 4
-theme_override_constants/shadow_outline_size = 6
-theme_override_font_sizes/font_size = 24
-text = "Press Start"
-horizontal_alignment = 1
-vertical_alignment = 1
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 10
 
-[node name="Line" type="ColorRect" parent="UILayer/TrackSelect/NextButtonMargin/SpeedButton" unique_id=233202992]
-z_index = -2
-layout_mode = 0
-offset_left = 100.0
-offset_top = 55.0
-offset_right = 101.0
-offset_bottom = 64.99998
+[node name="PromptLabel" type="Label" parent="UILayer/TrackSelect/PromptMargin" unique_id=131436575]
+layout_mode = 2
 offset_transform_enabled = true
-color = Color(1, 1, 1, 0.7411765)
+theme = ExtResource("1_jlntk")
+theme_override_colors/font_color = Color(0.99999934, 0.9382012, 0.76930594, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.2901961)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 9
+theme_override_font_sizes/font_size = 30
+text = "Press Up/Down to change speed"
 
 [node name="BackgroundLayers" parent="." unique_id=1665049764 instance=ExtResource("7_gucsq")]
 unique_name_in_owner = true
@@ -3505,11 +3531,10 @@ unique_name_in_owner = true
 [connection signal="pressed" from="UILayer/TrackSelect/BackButtonMargin/BackButton" to="UILayer/TrackSelect" method="_back_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1/TrackButton" to="UILayer/TrackSelect" method="_track_1_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2/TrackButton" to="UILayer/TrackSelect" method="_track_2_button_pressed"]
-[connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_on_track_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_track_3_button_pressed"]
+[connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_on_track_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4/TrackButton" to="UILayer/TrackSelect" method="_track_4_button_pressed"]
-[connection signal="pressed" from="UILayer/TrackSelect/NextButtonMargin/SpeedButton" to="." method="_track_next_button_pressed"]
-[connection signal="pressed" from="UILayer/TrackSelect/NextButtonMargin/SpeedButton" to="UILayer/TrackSelect" method="_next_button_pressed"]
+[connection signal="pressed" from="UILayer/TrackSelect/NextButtonMargin/NextButton" to="." method="_track_next_button_pressed"]
 
 [editable path="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1"]
 [editable path="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2"]
