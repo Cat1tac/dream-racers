@@ -31,6 +31,7 @@
 [ext_resource type="Texture2D" uid="uid://b146ox7oemdoq" path="res://assets/ui/main menu/gradients/clouds_sunset_gradient.tres" id="16_gq7f2"]
 [ext_resource type="Texture2D" uid="uid://mj7eptgccswt" path="res://assets/models/tracks/Baa Baa Battleship/Counting_Sheep_(8026481405).jpg" id="17_v0hue"]
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="18_2x7qr"]
+[ext_resource type="Texture2D" uid="uid://c2pph0nhhlxbe" path="res://assets/screenshot/yggdrasil.png" id="19_7nkoj"]
 [ext_resource type="AudioStream" uid="uid://cgkxsqk1u43dq" path="res://assets/audio/music/general/Menu_Theme_V1_3.ogg" id="21_ba7qp"]
 [ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/UIAudio.tscn" id="29_v0hue"]
 
@@ -2306,10 +2307,6 @@ _data = {
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qemve"]
 bg_color = Color(0.20690504, 0.14299715, 0.30210724, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
 border_color = Color(0.14038464, 0.090506844, 0.21065769, 1)
 corner_radius_top_left = 15
 corner_radius_top_right = 15
@@ -3302,6 +3299,7 @@ size_flags_vertical = 3
 mouse_filter = 2
 script = ExtResource("6_gucsq")
 track_names = Array[String](["dreamy yggdrasil", "baa baa battleship", "NA", "NA"])
+track_images = Array[Texture]([ExtResource("19_7nkoj"), null, null, null])
 speed_names = Array[String](["Sleepwalk", "Dreamstride", "Night Chase"])
 speed_colors = Array[Color]([Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 1)])
 ui_root = NodePath("../..")
@@ -3350,11 +3348,17 @@ horizontal_alignment = 1
 
 [node name="SelectedTrackView" type="PanelContainer" parent="UILayer/TrackSelect/VBoxContainer" unique_id=1643635451]
 modulate = Color(1, 1, 1, 0)
+clip_children = 2
 custom_minimum_size = Vector2(700, 450)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_qemve")
+
+[node name="Track_screenshot" type="TextureRect" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView" unique_id=808681185]
+layout_mode = 2
+texture = ExtResource("19_7nkoj")
+expand_mode = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView" unique_id=1551409498]
 propagate_maximum_size = false
