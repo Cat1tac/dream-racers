@@ -85,6 +85,9 @@ var top_speed_gross : float
 	6:{"dftSpdFactor" : 2, "dftTimeFactor" : 2, "spinSpdFactor" : 1.0, "spinTimeFactor" : 1.0}}
 var boost_time_adjust : float # will be state adjustable
 
+const FOV_DAMPING = 0.5 #how much speed mode affects fov change when the player boosts
+						# 1 = all speed modes uniform, 0 = no damping
+
 @export var boost_level_speed_time : Dictionary[BOOST_LEVEL, Dictionary] = {
 	BOOST_LEVEL.ZERO : {
 		"spd_multiplier" : 0,
@@ -532,7 +535,8 @@ func _drift_boost_control(delta : float) -> void:
 		for particles in boostParticles:
 			particles.fade(current_boost_level - 1, boost_timer, boost_level_speed_time[current_boost_level]["timeMax"])
 		if on_ground():
-			player.increase_fov(player.base_fov + ((player.base_fov * pow(1.12, boost_actual_speed - kartStats.speed)) / player.base_fov), delta)
+			var fov_adjustment_factor:float = 1/(1+((GameManager.speed_multipliers[GameManager.current_speed]-1)*FOV_DAMPING))
+			player.increase_fov(player.base_fov + ((player.base_fov * pow(1.12, (boost_actual_speed - kartStats.speed)*fov_adjustment_factor)) / player.base_fov), delta)
 		else:
 			player.reset_fov(delta)
 	else:
@@ -694,7 +698,8 @@ func _do_spin(delta : float) -> void:
 	if dreamcatcher_boost_timer > 0:
 		dreamcatcher_boost_timer -= delta
 		if on_ground():
-			player.increase_fov(player.base_fov + ((player.base_fov * pow(1.2, dreamcatcher_boost)) / player.base_fov), delta)
+			var fov_adjustment_factor:float = 1/(1+((GameManager.speed_multipliers[GameManager.current_speed]-1)*FOV_DAMPING))
+			player.increase_fov(player.base_fov + ((player.base_fov * pow(1.2, dreamcatcher_boost*fov_adjustment_factor)) / player.base_fov), delta)
 		else:
 			player.reset_fov(delta)
 	else:
