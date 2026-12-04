@@ -30,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://b146ox7oemdoq" path="res://assets/ui/main menu/gradients/clouds_sunset_gradient.tres" id="16_gq7f2"]
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="18_2x7qr"]
 [ext_resource type="Texture2D" uid="uid://c2pph0nhhlxbe" path="res://assets/screenshot/yggdrasil.png" id="19_7nkoj"]
+[ext_resource type="Texture2D" uid="uid://b8o0h1ng25wpl" path="res://assets/screenshot/battleship.png" id="20_2x7qr"]
 [ext_resource type="Texture2D" uid="uid://c5qkcb5hqtvn2" path="res://assets/ui/main menu/Track Select/dreamy_yggdrasil_icon.webp" id="21_7nkoj"]
 [ext_resource type="AudioStream" uid="uid://cgkxsqk1u43dq" path="res://assets/audio/music/general/Menu_Theme_V1_3.ogg" id="21_ba7qp"]
 [ext_resource type="Texture2D" uid="uid://c5w1bf4342i0w" path="res://assets/ui/main menu/Track Select/Baa_baa_battleship_icon.webp" id="22_2x7qr"]
@@ -4818,7 +4819,7 @@ mouse_filter = 2
 theme = ExtResource("1_jlntk")
 script = ExtResource("6_gucsq")
 track_names = Array[String](["dreamy yggdrasil", "baa baa battleship", "NA", "NA"])
-track_images = Array[Texture]([ExtResource("19_7nkoj"), null, null, null])
+track_images = Array[Texture]([ExtResource("19_7nkoj"), ExtResource("20_2x7qr"), null, null])
 speed_names = Array[String](["Sleepwalk", "Night Chase"])
 speed_colors = Array[Color]([Color(0.23934636, 0.62674135, 0.9124947, 1), Color(0.3373212, 0.11971719, 0.41812482, 1)])
 ui_root = NodePath("../..")
