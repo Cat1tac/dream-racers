@@ -57,28 +57,32 @@ func _input(event: InputEvent) -> void:
 
 #region Dream Panels
 func show_race_dream() -> void:
-	_reset_tween()
-	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)
-	tween.tween_property(race_dream_panel, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.3)
+	_tween_dream(race_dream_panel)
 	
-	info_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
-	exit_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+	_reset_dream_panel(info_dream_panel)
+	_reset_dream_panel(exit_dream_panel)
 
 func show_info_dream() -> void:
-	_reset_tween()
-	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)
-	tween.tween_property(info_dream_panel, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.3)
+	_tween_dream(info_dream_panel)
 	
-	race_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
-	exit_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+	_reset_dream_panel(race_dream_panel)
+	_reset_dream_panel(exit_dream_panel)
 
 func show_exit_dream() -> void:
-	_reset_tween()
-	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)
-	tween.tween_property(exit_dream_panel, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.3)
+	_tween_dream(exit_dream_panel)
 	
-	info_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
-	race_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+	_reset_dream_panel(race_dream_panel)
+	_reset_dream_panel(info_dream_panel)
+
+func _tween_dream(panel : Panel) -> void:
+	_reset_tween()
+	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD).set_parallel()
+	tween.tween_property(panel, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.2)
+	tween.tween_property(panel, "offset_transform_scale", Vector2(1.05, 1.05), 0.2)
+
+func _reset_dream_panel(panel : Panel) -> void:
+	panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+	panel.offset_transform_scale = Vector2.ONE
 
 #endregion
 

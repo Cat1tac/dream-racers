@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjykkvwgaxsc"
-path="res://.godot/imported/nyxsticker.png-f6110afb13b70f069cb653c7c478284d.ctex"
+uid="uid://br6v374sbyq6b"
+path="res://.godot/imported/chambo_sleep.PNG-1519532a3bbafc0ffac2d4f9122b7051.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/stickers/nyxsticker.png"
-dest_files=["res://.godot/imported/nyxsticker.png-f6110afb13b70f069cb653c7c478284d.ctex"]
+source_file="res://assets/ui/stickers/chambo_sleep.PNG"
+dest_files=["res://.godot/imported/chambo_sleep.PNG-1519532a3bbafc0ffac2d4f9122b7051.ctex"]
 
 [params]
 

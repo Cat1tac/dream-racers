@@ -11,6 +11,14 @@ expand_margin_top = 75.0
 expand_margin_bottom = 75.0
 region_rect = Rect2(48, 113, 1404, 822)
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qbpdq"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("1_f55i1")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_tqyv2"]
 load_path = "res://.godot/imported/cloudbutton.PNG-d48553055c05cbd614c5c44d1f331597.ctex"
 
@@ -66,12 +74,11 @@ expand_margin_bottom = 100.0
 [resource]
 default_font = ExtResource("1_43w85")
 Button/colors/font_color = Color(1, 1, 1, 1)
-Button/colors/font_focus_color = Color(1, 0.62237287, 0.76113325, 1)
 Button/colors/font_outline_color = Color(0.7316425, 9.62615e-08, 0.4086803, 1)
 Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
 Button/constants/outline_size = 12
 Button/styles/disabled = SubResource("StyleBoxTexture_chrih")
-Button/styles/focus = SubResource("StyleBoxTexture_chrih")
+Button/styles/focus = SubResource("StyleBoxTexture_qbpdq")
 Button/styles/hover = SubResource("StyleBoxTexture_chrih")
 Button/styles/normal = SubResource("StyleBoxTexture_chrih")
 Button/styles/pressed = SubResource("StyleBoxTexture_chrih")

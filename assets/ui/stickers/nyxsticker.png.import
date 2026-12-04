@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5xn5ko8g82ag"
-path="res://.godot/imported/seraphimsticker.png-163c46eab6e7d5d0494058e2643abb98.ctex"
+uid="uid://bjykkvwgaxsc"
+path="res://.godot/imported/nyxsticker.png-4fc1951354218b640d71aebf735ce699.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/stickers/seraphimsticker.png"
-dest_files=["res://.godot/imported/seraphimsticker.png-163c46eab6e7d5d0494058e2643abb98.ctex"]
+source_file="res://assets/ui/stickers/nyxsticker.png"
+dest_files=["res://.godot/imported/nyxsticker.png-4fc1951354218b640d71aebf735ce699.ctex"]
 
 [params]
 

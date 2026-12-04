@@ -7,38 +7,64 @@
 [ext_resource type="VideoStream" uid="uid://dimcv8gcouvha" path="res://assets/videos/gear.ogv" id="5_xhx1o"]
 [ext_resource type="VideoStream" uid="uid://bbrvihig4c1s4" path="res://assets/videos/spin.ogv" id="6_6wauv"]
 [ext_resource type="VideoStream" uid="uid://dddcqp7lyg8dd" path="res://assets/videos/trick.ogv" id="7_rf5k0"]
+[ext_resource type="Texture2D" uid="uid://1ui7tyo1x08h" path="res://assets/ui/stickers/chambosticker.png" id="8_rf5k0"]
 
 [node name="TechniquesScreen" unique_id=1631472116 instance=ExtResource("1_dxevr")]
 script = ExtResource("1_076ci")
-technique_videos = Array[VideoStreamTheora]([ExtResource("3_8s658"), ExtResource("4_0j7n0"), ExtResource("5_xhx1o"), ExtResource("6_6wauv"), ExtResource("7_rf5k0")])
+technique_videos = Array[VideoStream]([ExtResource("3_8s658"), ExtResource("4_0j7n0"), ExtResource("5_xhx1o"), ExtResource("6_6wauv"), ExtResource("7_rf5k0")])
+
+[node name="StickerMargin" type="MarginContainer" parent="MainPanel" parent_id_path=PackedInt32Array(491725127) index="0" unique_id=2049929346]
+layout_mode = 2
+theme_override_constants/margin_left = -30
+theme_override_constants/margin_bottom = -12
+
+[node name="ChamboSticker" type="TextureRect" parent="MainPanel/StickerMargin" index="0" unique_id=558500737]
+modulate = Color(1, 1, 1, 0.7058824)
+custom_minimum_size = Vector2(650, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+texture = ExtResource("8_rf5k0")
+expand_mode = 5
+stretch_mode = 4
 
 [node name="HeaderLabel" parent="MainPanel/MainVBox/HeaderMargin" parent_id_path=PackedInt32Array(379201641) index="0" unique_id=1602451314]
 text = "Techniques"
 
 [node name="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="0" unique_id=731847935]
+custom_minimum_size = Vector2(500, 0)
+size_flags_horizontal = 8
 text = "Start Boost"
 
 [node name="DriftButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="1" unique_id=1919768270]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(350, 0)
 layout_mode = 2
+size_flags_horizontal = 8
 theme_type_variation = &"SmallButton"
 text = "Drift"
 
 [node name="GearButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="2" unique_id=496990659]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
+size_flags_horizontal = 8
 theme_type_variation = &"SmallButton"
 text = "Gear"
 
 [node name="SpinButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="3" unique_id=2018502889]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
+size_flags_horizontal = 8
 theme_type_variation = &"SmallButton"
 text = "Spin"
 
 [node name="TrickButton" type="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="4" unique_id=294056216]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
+size_flags_horizontal = 8
 theme_type_variation = &"SmallButton"
 text = "Trick
 "
@@ -58,6 +84,7 @@ size_flags_vertical = 3
 [node name="AspectRatioContainer" type="AspectRatioContainer" parent="VBoxContainer/MediaPanel" index="0" unique_id=1512901594]
 layout_mode = 2
 ratio = 1.7778
+stretch_mode = 1
 
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="VBoxContainer/MediaPanel/AspectRatioContainer" index="0" unique_id=2128499837]
 unique_name_in_owner = true
@@ -69,3 +96,7 @@ loop = true
 [node name="DescriptionPanel" parent="VBoxContainer" index="1" unique_id=1031682619]
 custom_minimum_size = Vector2(0, 0)
 size_flags_vertical = 3
+
+[node name="DescriptionMargin" parent="VBoxContainer/DescriptionPanel" index="0" unique_id=1127100113]
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 10

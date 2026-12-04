@@ -1891,13 +1891,67 @@ load_path = "res://.godot/imported/cloudbutton.PNG-d48553055c05cbd614c5c44d1f331
 texture = SubResource("CompressedTexture2D_tqyv2")
 expand_margin_left = 95.0
 expand_margin_right = 95.0
-modulate_color = Color(0.7586093, 0.64237624, 1, 1)
+modulate_color = Color(0.75686276, 0.6431373, 1, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_d3cge"]
 texture = SubResource("CompressedTexture2D_tqyv2")
 expand_margin_left = 95.0
 expand_margin_right = 95.0
-modulate_color = Color(1, 0.8975035, 0.6754515, 1)
+modulate_color = Color(1, 0.8980392, 0.6745098, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tqyv2"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(1, 0.61960787, 0.8509804, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ajs64"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(1, 0.61960787, 0.8509804, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xrw5m"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(0.75686276, 0.6431373, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6t5bi"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(0.75686276, 0.6431373, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3yad8"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(1, 0.8980392, 0.6745098, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3nvdw"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(1, 0.8980392, 0.6745098, 1)
 
 [sub_resource type="Animation" id="Animation_1mh4k"]
 length = 0.001
@@ -4084,6 +4138,8 @@ metadata/_edit_use_anchors_ = true
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
 offset_transform_enabled = true
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_right = 30
 theme_override_constants/margin_bottom = 70
 
 [node name="DreamHBox" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/DreamMargin" unique_id=862648159]
@@ -4093,10 +4149,11 @@ theme_override_constants/separation = 60
 
 [node name="RaceDreamPanel" type="Panel" parent="UILayer/MainMenu/VBoxContainer/DreamMargin/DreamHBox" unique_id=1340538882]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(550, 550)
+custom_minimum_size = Vector2(525, 550)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+offset_transform_enabled = true
 theme = ExtResource("1_jlntk")
 theme_override_styles/panel = SubResource("StyleBoxTexture_u6qfl")
 
@@ -4122,8 +4179,9 @@ stretch_mode = 4
 
 [node name="InfoDreamPanel" type="Panel" parent="UILayer/MainMenu/VBoxContainer/DreamMargin/DreamHBox" unique_id=2071876391]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(550, 550)
+custom_minimum_size = Vector2(525, 550)
 layout_mode = 2
+offset_transform_enabled = true
 theme = ExtResource("1_jlntk")
 theme_override_styles/panel = SubResource("StyleBoxTexture_5esps")
 
@@ -4148,8 +4206,9 @@ stretch_mode = 4
 
 [node name="ExitDreamPanel" type="Panel" parent="UILayer/MainMenu/VBoxContainer/DreamMargin/DreamHBox" unique_id=1928694527]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(550, 550)
+custom_minimum_size = Vector2(525, 550)
 layout_mode = 2
+offset_transform_enabled = true
 theme = ExtResource("1_jlntk")
 theme_override_styles/panel = SubResource("StyleBoxTexture_d3cge")
 
@@ -4196,6 +4255,8 @@ focus_neighbor_bottom = NodePath("../InfoButton")
 focus_next = NodePath("../InfoButton")
 theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
+theme_override_styles/hover = SubResource("StyleBoxTexture_tqyv2")
+theme_override_styles/focus = SubResource("StyleBoxTexture_ajs64")
 button_mask = 5
 text = "Race"
 
@@ -4211,6 +4272,8 @@ focus_next = NodePath("../ExitButton")
 focus_previous = NodePath("../RaceButton")
 theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
+theme_override_styles/hover = SubResource("StyleBoxTexture_xrw5m")
+theme_override_styles/focus = SubResource("StyleBoxTexture_6t5bi")
 text = "Info"
 
 [node name="ExitButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonHBox" unique_id=699455541]
@@ -4224,6 +4287,8 @@ focus_neighbor_top = NodePath("../InfoButton")
 focus_neighbor_bottom = NodePath("../RaceButton")
 theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
+theme_override_styles/hover = SubResource("StyleBoxTexture_3yad8")
+theme_override_styles/focus = SubResource("StyleBoxTexture_3nvdw")
 text = "Exit"
 
 [node name="CharacterMargin" type="MarginContainer" parent="UILayer/MainMenu/VBoxContainer" unique_id=1372258437]
