@@ -697,44 +697,44 @@ transform = Transform3D(-3.4767578, 0, -0.5500508, 0, 3.52, 0, 0.5500508, 0, -3.
 [node name="Arrow2" parent="Objects" unique_id=1826455058 instance=ExtResource("7_on71r")]
 transform = Transform3D(1.971086, 0.67125845, -2.3033144, -0.8650795, 2.97931, 0.1279638, 2.2377403, 0.5604906, 2.078315, 114.0841, 44.161167, 2.0620995)
 
-[node name="Arrow" parent="Objects/Arrow2" index="0" unique_id=1772390452]
+[node name="Arrow" parent="Objects/Arrow2" index="0" unique_id=1146367805]
 transform = Transform3D(0.9966793, -0.07036513, -0.040979266, 0.06639898, 0.9936163, -0.09120381, 0.047135085, 0.088179916, 0.99498904, 0, 0, 0)
 surface_material_override/0 = SubResource("StandardMaterial3D_lsb3b")
 
 [node name="DreamyYggdrasil (with Leaves)2" parent="." unique_id=1475172835 instance=ExtResource("10_5tsv1")]
 
-[node name="BG_Clouds_001" parent="DreamyYggdrasil (with Leaves)2" index="1" unique_id=617784384]
+[node name="BG_Clouds_001" parent="DreamyYggdrasil (with Leaves)2" index="1" unique_id=1799979922]
 gi_mode = 2
 surface_material_override/0 = SubResource("ShaderMaterial_exbpp")
 
-[node name="Branches" parent="DreamyYggdrasil (with Leaves)2" index="2" unique_id=1339168550]
+[node name="Branches" parent="DreamyYggdrasil (with Leaves)2" index="2" unique_id=458383001]
 cast_shadow = 0
 
-[node name="Canopy" parent="DreamyYggdrasil (with Leaves)2" index="3" unique_id=491802818]
+[node name="Canopy" parent="DreamyYggdrasil (with Leaves)2" index="3" unique_id=1691252459]
 material_override = SubResource("ShaderMaterial_6mee2")
 cast_shadow = 0
 
-[node name="Bottom_Canopy_1" parent="DreamyYggdrasil (with Leaves)2" index="4" unique_id=2129400497]
+[node name="Bottom_Canopy_1" parent="DreamyYggdrasil (with Leaves)2" index="4" unique_id=1145102307]
 material_override = SubResource("ShaderMaterial_6mee2")
 cast_shadow = 0
 
-[node name="Bottom_Canopy_2" parent="DreamyYggdrasil (with Leaves)2" index="5" unique_id=940591812]
+[node name="Bottom_Canopy_2" parent="DreamyYggdrasil (with Leaves)2" index="5" unique_id=1127497625]
 material_override = SubResource("ShaderMaterial_6mee2")
 cast_shadow = 0
 
-[node name="Road" parent="DreamyYggdrasil (with Leaves)2" index="7" unique_id=229323793]
+[node name="Road" parent="DreamyYggdrasil (with Leaves)2" index="7" unique_id=1302196222]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010043144, 0, -0.02722168)
 
-[node name="Trunk_col" parent="DreamyYggdrasil (with Leaves)2" index="9" unique_id=706488749]
+[node name="Trunk_col" parent="DreamyYggdrasil (with Leaves)2" index="9" unique_id=1208723609]
 collision_layer = 4
 
-[node name="Walls_col" parent="DreamyYggdrasil (with Leaves)2" index="10" unique_id=956837014]
+[node name="Walls_col" parent="DreamyYggdrasil (with Leaves)2" index="10" unique_id=1489685768]
 collision_layer = 4
 
-[node name="Road_col" parent="DreamyYggdrasil (with Leaves)2" index="11" unique_id=320722398]
+[node name="Road_col" parent="DreamyYggdrasil (with Leaves)2" index="11" unique_id=833746646]
 collision_layer = 2
 
-[node name="invisible_Walls" parent="DreamyYggdrasil (with Leaves)2" index="12" unique_id=479277554]
+[node name="invisible_Walls" parent="DreamyYggdrasil (with Leaves)2" index="12" unique_id=747979533]
 collision_layer = 4
 
 [node name="Canopy2" type="MeshInstance3D" parent="DreamyYggdrasil (with Leaves)2" unique_id=1747846791]
@@ -826,6 +826,7 @@ transform = Transform3D(0.0078042746, 0, 0.99996954, 0, 1, 0, -0.99996954, 0, 0.
 
 [node name="Checkpoint6" parent="LapLogic/Checkpoints" unique_id=423129681 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.06806581, 0, 0.9976808, 0, 1, 0, -0.9976808, 0, -0.06806581, 11.44433, 34.092804, -88.56868)
+is_key_checkpoint = true
 
 [node name="RespawnPoint" parent="LapLogic/Checkpoints/Checkpoint6" index="1" unique_id=446360075]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 3.2654762, 0)
@@ -837,7 +838,7 @@ transform = Transform3D(0.6850221, 0, 0.7285222, 0, 1, 0, -0.7285222, 0, 0.68502
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 1.3646317, 0)
 
 [node name="Checkpoint8" parent="LapLogic/Checkpoints" unique_id=1623675684 instance=ExtResource("10_d1fgb")]
-transform = Transform3D(0.8733315, 0, -0.4871265, 0, 1, 0, 0.4871265, 0, 0.8733315, 71.76734, 34.092804, -142.12465)
+transform = Transform3D(0.8733314, 0, -0.48712644, 0, 1, 0, 0.48712644, 0, 0.8733314, 71.76734, 34.092804, -142.12465)
 is_key_checkpoint = true
 
 [node name="RespawnPoint" parent="LapLogic/Checkpoints/Checkpoint8" index="1" unique_id=446360075]
@@ -879,6 +880,7 @@ transform = Transform3D(-0.9999965, 0, -0.0026715547, 0, 1, 0, 0.0026715547, 0, 
 
 [node name="Checkpoint15" parent="LapLogic/Checkpoints" unique_id=1160213319 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.68700564, 0, -0.7266522, 0, 1, 0, 0.7266522, 0, -0.68700564, -21.076315, 55.496105, -26.245607)
+is_key_checkpoint = true
 is_split_path = true
 
 [node name="Checkpoint16" parent="LapLogic/Checkpoints" unique_id=1408930818 instance=ExtResource("10_d1fgb")]
@@ -908,6 +910,7 @@ is_key_checkpoint = true
 
 [node name="Checkpoint23" parent="LapLogic/Checkpoints" unique_id=849845828 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.9900726, 0, 0.14055723, 0, 1, 0, -0.14055723, 0, -0.9900726, -0.21574402, 18.363443, 86.758446)
+is_key_checkpoint = true
 
 [node name="Checkpoint24" parent="LapLogic/Checkpoints" unique_id=211558361 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.33169943, 0, 0.94338506, 0, 1, 0, -0.94338506, 0, -0.33169943, -29.475035, 10.373869, 59.647804)
@@ -917,6 +920,7 @@ transform = Transform3D(-0.07236476, 0, 0.99737823, 0, 1, 0, -0.99737823, 0, -0.
 
 [node name="Checkpoint26" parent="LapLogic/Checkpoints" unique_id=58346546 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(0.433416, 0, 0.9011939, 0, 1, 0, -0.9011939, 0, 0.433416, -20.119701, -18.80819, -22.801825)
+is_key_checkpoint = true
 
 [node name="CollisionShape3D" parent="LapLogic/Checkpoints/Checkpoint26" index="0" unique_id=445533381]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0.48999977, 0)
@@ -929,24 +933,28 @@ transform = Transform3D(0.80135524, 0, -0.5981887, 0, 1, 0, 0.5981887, 0, 0.8013
 
 [node name="Checkpoint29" parent="LapLogic/Checkpoints" unique_id=897551370 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.36111528, 0, -0.9325211, 0, 1, 0, 0.9325211, 0, -0.36111528, 36.26673, -31.61008, 0.7572708)
+is_key_checkpoint = true
 
 [node name="Checkpoint30" parent="LapLogic/Checkpoints" unique_id=58116065 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.99998415, 0, -0.0056427717, 0, 1, 0, 0.0056427717, 0, -0.99998415, -4.1572304, -31.61008, 29.023014)
 
 [node name="Checkpoint31" parent="LapLogic/Checkpoints" unique_id=1748269348 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.99998415, 0, -0.0056427717, 0, 1, 0, 0.0056427717, 0, -0.99998415, -65.94171, -22.602661, 29.023014)
+is_key_checkpoint = true
 
 [node name="Checkpoint32" parent="LapLogic/Checkpoints" unique_id=2111139092 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.9954159, 0, 0.09564142, 0, 1, 0, -0.09564142, 0, -0.9954159, -131.10672, -4.442793, 28.718967)
 
 [node name="Checkpoint33" parent="LapLogic/Checkpoints" unique_id=107256046 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.8865633, 0, 0.46260747, 0, 1, 0, -0.46260747, 0, -0.8865633, -167.14307, -0.67492104, 20.493248)
+is_key_checkpoint = true
 
 [node name="RespawnPoint" parent="LapLogic/Checkpoints/Checkpoint33" index="1" unique_id=446360075]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 2.8273115, 0)
 
 [node name="Checkpoint34" parent="LapLogic/Checkpoints" unique_id=1525935181 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(0.46210083, 0, 0.88682747, 0, 1, 0, -0.88682747, 0, 0.46210083, -176.71889, -0.67492104, -12.930422)
+is_key_checkpoint = true
 
 [node name="RespawnPoint" parent="LapLogic/Checkpoints/Checkpoint34" index="1" unique_id=446360075]
 transform = Transform3D(-2.9802322e-08, 0, -1, 0, 1, 0, 1, 0, -2.9802322e-08, 0, 3.098795, 0)

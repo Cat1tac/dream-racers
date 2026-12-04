@@ -8,6 +8,7 @@ extends UIState
 @onready var sfx: Node = %SFX
 
 var accept_input : bool = true
+var tween : Tween
 
 func _ready() -> void:
 	Events.on_how_to_play.connect(_toggle_main_menu_input)
@@ -42,9 +43,20 @@ func _input(event: InputEvent) -> void:
 		
 		if Input.is_action_just_pressed(player.controls.actions["leave"]):
 			GameManager.remove_player(player)
-		
+
+
+func _button_focus_tween(button : Button) -> void:
+	_reset_tween()
+	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_ELASTIC)
+	tween.tween_property(button, "offset_transform_scale", Vector2(1.1, 1.1), 0.5)
+
 func _toggle_main_menu_input(how_to_play_open : bool) -> void:
 	accept_input = how_to_play_open
 	race_button.disabled = !how_to_play_open
 	info_button.disabled = !how_to_play_open
 	exit_button.disabled = !how_to_play_open
+
+func _reset_tween():
+	if tween:
+		tween.kill()
+	tween = create_tween()

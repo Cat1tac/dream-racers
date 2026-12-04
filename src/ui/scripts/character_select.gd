@@ -102,7 +102,6 @@ func _player_behavior_on_character_select(player : PlayerDefinition) -> void:
 			
 	# Toggling Stats Page
 	if Input.is_action_just_pressed(player.controls.actions["up"]):
-		print("attemped to toggle")
 		character_views[player.id].toggle_stats()
 		
 	# Deselecting Character
@@ -116,7 +115,6 @@ func _player_behavior_on_character_select(player : PlayerDefinition) -> void:
 			GameManager.validate_character_select()
 		
 	# Return to Main Menu if no character selected 
-	# BUG left or right and re-entering race will cause an error because the other characters don't have a model
 	elif Input.is_action_just_pressed(player.controls.actions["backwards"]) and not player.character_select_pressed:
 		sfx.play_ui_back()
 		for allplayers in GameManager.player_list:

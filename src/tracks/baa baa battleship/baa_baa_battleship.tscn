@@ -450,22 +450,22 @@ willCountdown = true
 
 [node name="battleship" parent="." unique_id=1332841673 instance=ExtResource("2_yg7te")]
 
-[node name="Ship_Body" parent="battleship" index="0" unique_id=333392513]
+[node name="Ship_Body" parent="battleship" index="0" unique_id=1133058224]
 surface_material_override/0 = SubResource("StandardMaterial3D_u5ms0")
 
-[node name="Track" parent="battleship" index="1" unique_id=1371903982]
+[node name="Track" parent="battleship" index="1" unique_id=1228288337]
 layers = 5
 
-[node name="Castle_col" parent="battleship" index="3" unique_id=1499380609]
+[node name="Castle_col" parent="battleship" index="3" unique_id=419558383]
 collision_layer = 4
 
-[node name="Ship_Body_col" parent="battleship" index="4" unique_id=260665780]
+[node name="Ship_Body_col" parent="battleship" index="4" unique_id=1780889319]
 collision_layer = 4
 
-[node name="Ship_inside_walls_col" parent="battleship" index="6" unique_id=83658644]
+[node name="Ship_inside_walls_col" parent="battleship" index="6" unique_id=979873048]
 collision_layer = 4
 
-[node name="Track_col" parent="battleship" index="7" unique_id=476340787]
+[node name="Track_col" parent="battleship" index="7" unique_id=76130494]
 collision_layer = 2
 
 [node name="Spawns" type="Node3D" parent="." unique_id=114101200]
@@ -513,12 +513,14 @@ transform = Transform3D(0.9998523, 0, -0.017187107, 0, 1, 0, 0.017187107, 0, 0.9
 
 [node name="Checkpoint53" parent="LapLogic/Checkpoints" unique_id=317127038 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.7155573, 0, 0.6985541, 0, 1, 0, -0.6985541, 0, 0.7155573, 95.4333, 9.81329, -88.92508)
+is_key_checkpoint = true
 
 [node name="Checkpoint4" parent="LapLogic/Checkpoints" unique_id=644700018 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 106.38301, 9.81329, -105.94182)
 
 [node name="Checkpoint54" parent="LapLogic/Checkpoints" unique_id=1170188502 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.8161135, 0, 0.57789165, 0, 1, 0, -0.57789165, 0, -0.8161135, 102.67597, 9.81329, -127.42254)
+is_key_checkpoint = true
 
 [node name="Checkpoint5" parent="LapLogic/Checkpoints" unique_id=1392742162 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 70.57103, 9.81329, -130.58443)
@@ -526,6 +528,7 @@ is_key_checkpoint = true
 
 [node name="Checkpoint6" parent="LapLogic/Checkpoints" unique_id=1434347481 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.3690186, 9.81329, -130.58443)
+is_key_checkpoint = true
 
 [node name="Checkpoint55" parent="LapLogic/Checkpoints" unique_id=158532277 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.74492866, 0, 0.6671442, 0, 1, 0, -0.6671442, 0, -0.74492866, -23.517982, 9.81329, -137.335)
@@ -539,6 +542,7 @@ transform = Transform3D(0.6853701, 0, 0.7281947, 0, 1, 0, -0.7281947, 0, 0.68537
 
 [node name="Checkpoint8" parent="LapLogic/Checkpoints" unique_id=1548760516 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 5.528365, 9.81329, -197.00598)
+is_key_checkpoint = true
 
 [node name="Checkpoint9" parent="LapLogic/Checkpoints" unique_id=1433833450 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 69.710014, 9.81329, -197.00598)
@@ -549,12 +553,14 @@ transform = Transform3D(0.69601434, 0, 0.7180278, 0, 1, 0, -0.7180278, 0, 0.6960
 
 [node name="Checkpoint10" parent="LapLogic/Checkpoints" unique_id=909722383 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 111.82005, 9.81329, -213.76546)
+is_key_checkpoint = true
 
 [node name="Checkpoint11" parent="LapLogic/Checkpoints" unique_id=293609271 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 111.82005, 9.81329, -263.91202)
 
 [node name="Checkpoint58" parent="LapLogic/Checkpoints" unique_id=1106703124 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.70314324, 0, 0.7110481, 0, 1, 0, -0.7110481, 0, -0.70314324, 104.90678, 9.81329, -281.41934)
+is_key_checkpoint = true
 
 [node name="Checkpoint12" parent="LapLogic/Checkpoints" unique_id=1471998661 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.9999999, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.9999999, 77.35327, 9.81329, -286.6851)
@@ -564,6 +570,7 @@ transform = Transform3D(-0.9999999, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, 
 
 [node name="Checkpoint14" parent="LapLogic/Checkpoints" unique_id=304183176 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-1.5530932, 0, 0.07698232, 0, 1.555, 0, -0.07698232, 0, -1.5530932, -10.235568, 9.81329, -284.99704)
+is_key_checkpoint = true
 
 [node name="Checkpoint17" parent="LapLogic/Checkpoints" unique_id=17563496 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-1.555, 0, -2.3479846e-07, 0, 1.555, 0, 2.3479846e-07, 0, -1.555, -92.44882, 9.81329, -284.2109)
@@ -580,6 +587,7 @@ transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -314
 
 [node name="Checkpoint21" parent="LapLogic/Checkpoints" unique_id=1798119290 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.67086375, 0, 0.7415806, 0, 1, 0, -0.7415806, 0, -0.67086375, -349.45422, 8.721801, -295.11038)
+is_key_checkpoint = true
 
 [node name="Checkpoint22" parent="LapLogic/Checkpoints" unique_id=1604365824 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.2625015, 0, 0.96493155, 0, 1, 0, -0.96493155, 0, -0.2625015, -364.39587, 10.726684, -320.93146)
@@ -589,16 +597,17 @@ transform = Transform3D(0.5989393, 0, 0.80079436, 0, 1, 0, -0.80079436, 0, 0.598
 
 [node name="Checkpoint24" parent="LapLogic/Checkpoints" unique_id=1852492207 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.94858414, 0, 0.3165251, 0, 1, 0, -0.3165251, 0, 0.94858414, -337.35815, 15.500601, -374.55026)
+is_key_checkpoint = true
 
 [node name="Checkpoint25" parent="LapLogic/Checkpoints" unique_id=1186811347 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.9701658, 0, -0.24244224, 0, 1, 0, 0.24244224, 0, 0.9701658, -301.07172, 19.551582, -378.53473)
-is_key_checkpoint = true
 
 [node name="Checkpoint60" parent="LapLogic/Checkpoints" unique_id=1853945650 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.7815093, 0, -0.6238936, 0, 1, 0, 0.6238936, 0, 0.7815093, -282.00165, 22.237942, -373.76917)
 
 [node name="Checkpoint26" parent="LapLogic/Checkpoints" unique_id=1733390779 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.36412525, 0, -0.93135, 0, 1, 0, 0.93135, 0, 0.36412525, -268.9343, 25.353287, -352.16397)
+is_key_checkpoint = true
 
 [node name="Checkpoint27" parent="LapLogic/Checkpoints" unique_id=1172474565 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.2952185, 0, -0.95542973, 0, 1, 0, 0.95542973, 0, -0.2952185, -265.3005, 27.959492, -326.68347)
@@ -608,16 +617,17 @@ transform = Transform3D(-0.87046117, 0, -0.4922369, 0, 1, 0, 0.4922369, 0, -0.87
 
 [node name="Checkpoint29" parent="LapLogic/Checkpoints" unique_id=347509467 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.98298335, 0, -0.18369438, 0, 1, 0, 0.18369438, 0, -0.98298335, -295.48907, 33.17259, -284.79666)
+is_key_checkpoint = true
 
 [node name="Checkpoint30" parent="LapLogic/Checkpoints" unique_id=1328223849 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.944166, 0, 0.32947007, 0, 1, 0, -0.32947007, 0, -0.944166, -328.22046, 36.119064, -286.03674)
 
 [node name="Checkpoint31" parent="LapLogic/Checkpoints" unique_id=1508549525 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.68632627, 0, 0.7272938, 0, 1, 0, -0.7272938, 0, -0.68632627, -352.4931, 38.63423, -300.65836)
-is_key_checkpoint = true
 
 [node name="Checkpoint32" parent="LapLogic/Checkpoints" unique_id=588073052 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(-0.38920054, 0, 0.92115295, 0, 1, 0, -0.92115295, 0, -0.38920054, -365.43173, 41.432487, -319.04755)
+is_key_checkpoint = true
 
 [node name="Checkpoint33" parent="LapLogic/Checkpoints" unique_id=1970233450 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.1885476, 0, 0.982064, 0, 1, 0, -0.982064, 0, 0.1885476, -366.70972, 43.6808, -341.61615)
@@ -627,6 +637,7 @@ transform = Transform3D(0.738179, 0, 0.6746047, 0, 1, 0, -0.6746047, 0, 0.738179
 
 [node name="Checkpoint35" parent="LapLogic/Checkpoints" unique_id=314030209 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.981595, 0, 0.19097383, 0, 1, 0, -0.19097383, 0, 0.981595, -332.32782, 48.803333, -380.1473)
+is_key_checkpoint = true
 
 [node name="Checkpoint36" parent="LapLogic/Checkpoints" unique_id=1376985443 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.9913503, 0, -0.13124107, 0, 1, 0, 0.13124107, 0, 0.9913503, -304.72876, 52.07516, -382.36667)
@@ -636,6 +647,7 @@ transform = Transform3D(0.6677717, 0, -0.74436593, 0, 1, 0, 0.74436593, 0, 0.667
 
 [node name="Checkpoint38" parent="LapLogic/Checkpoints" unique_id=450264507 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.21536773, 0, -0.9765328, 0, 1, 0, 0.9765328, 0, 0.21536773, -265.3061, 56.035465, -347.18973)
+is_key_checkpoint = true
 
 [node name="Checkpoint39" parent="LapLogic/Checkpoints" unique_id=791592638 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.0034177825, 0, -0.999994, 0, 1, 0, 0.999994, 0, 0.0034177825, -262.81958, 57.99087, -325.47498)
@@ -649,6 +661,7 @@ transform = Transform3D(0.0034177825, 0, -0.999994, 0, 1, 0, 0.999994, 0, 0.0034
 
 [node name="Checkpoint42" parent="LapLogic/Checkpoints" unique_id=506353104 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.0048532747, 0, -1.4199916, 0, 1.42, 0, 1.4199916, 0, 0.0048532747, -266.8988, 61.856365, -183.89375)
+is_key_checkpoint = true
 is_split_path = true
 
 [node name="Checkpoint43" parent="LapLogic/Checkpoints" unique_id=633105620 instance=ExtResource("5_nb2ps")]
@@ -674,6 +687,7 @@ transform = Transform3D(0.9571891, 0.28840277, -0.02475065, -0.28945658, 0.95310
 
 [node name="Checkpoint49" parent="LapLogic/Checkpoints" unique_id=551625289 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.99858814, -0.045792848, -0.02691243, 0.044640977, 0.9981218, -0.04194798, 0.028782872, 0.040687338, 0.9987572, -168.27957, 6.1494694, 141.14471)
+is_key_checkpoint = true
 
 [node name="Checkpoint50" parent="LapLogic/Checkpoints" unique_id=1725275588 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, -114.33442, 2.7048216, 137.5922)
@@ -971,7 +985,7 @@ always_on = true
 [node name="CollisionShape3D" parent="Obstacles/Burners/Burner3/FlameBox" parent_id_path=PackedInt32Array(977023878, 1759877824) index="0" unique_id=1340658995]
 transform = Transform3D(2, -5.9604645e-08, 0, 5.9604645e-08, 2, 0, 0, -3.7252903e-09, 2, -0.1335144, 0.28173828, -10.507408)
 
-[node name="Flame" parent="Obstacles/Burners/Burner3/burner" parent_id_path=PackedInt32Array(977023878, 910642151) index="1" unique_id=90975128]
+[node name="Flame" parent="Obstacles/Burners/Burner3/burner" parent_id_path=PackedInt32Array(977023878, 910642151) index="1" unique_id=666464500]
 transform = Transform3D(1, -2.9802322e-08, 0, 2.9802322e-08, 1, 0, 0, -1.8626451e-09, 1, 0, 0, 0)
 
 [node name="SpotLight3D" parent="Obstacles/Burners/Burner3" index="3" unique_id=790235135]
@@ -984,7 +998,7 @@ spot_angle = 54.88
 transform = Transform3D(0.7585542, 0.64872897, 0.06121351, 0.030709842, 0.058245502, -0.9978301, -0.6508866, 0.7587876, 0.024259984, -269.15305, 19.890285, -369.68292)
 always_on = true
 
-[node name="Flame" parent="Obstacles/Burners/Burner4/burner" parent_id_path=PackedInt32Array(1967368030, 910642151) index="1" unique_id=90975128]
+[node name="Flame" parent="Obstacles/Burners/Burner4/burner" parent_id_path=PackedInt32Array(1967368030, 910642151) index="1" unique_id=666464500]
 transform = Transform3D(1, -2.9802322e-08, 0, 2.9802322e-08, 1, 0, 0, -1.8626451e-09, 1, 0, 0, 0)
 
 [node name="SpotLight3D" parent="Obstacles/Burners/Burner4" index="3" unique_id=790235135]
@@ -997,7 +1011,7 @@ spot_angle = 54.88
 transform = Transform3D(0.7585014, 0.6513228, -0.021332394, -0.0319879, 0.004516228, -0.99947834, -0.6508866, 0.7587876, 0.024259984, -316.02948, 30.919582, -282.50034)
 always_on = true
 
-[node name="Flame" parent="Obstacles/Burners/Burner5/burner" parent_id_path=PackedInt32Array(532866762, 910642151) index="1" unique_id=90975128]
+[node name="Flame" parent="Obstacles/Burners/Burner5/burner" parent_id_path=PackedInt32Array(532866762, 910642151) index="1" unique_id=666464500]
 transform = Transform3D(1, -2.9802322e-08, 0, 2.9802322e-08, 1, 0, 0, -1.8626451e-09, 1, 0, 0, 0)
 
 [node name="SpotLight3D" parent="Obstacles/Burners/Burner5" index="3" unique_id=790235135]

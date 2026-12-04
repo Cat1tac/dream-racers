@@ -1,31 +1,15 @@
 [gd_resource type="Theme" format=3 uid="uid://0fbvbawx3yln"]
 
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="1_43w85"]
+[ext_resource type="Texture2D" uid="uid://bbwy1243tnie6" path="res://assets/ui/main menu/base images/cloudbutton.PNG" id="1_f55i1"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_788uv"]
-bg_color = Color(0.3166944, 0.14686438, 0.2636768, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.36665106, 0.3492829, 0.3240106, 1)
-border_blend = true
-corner_detail = 20
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jlntk"]
-bg_color = Color(0.9098039, 0.47843137, 0.58431375, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 7
-border_color = Color(0.3544355, 0.22322714, 0.54567975, 1)
-corner_radius_top_left = 50
-corner_radius_top_right = 50
-corner_radius_bottom_right = 50
-corner_radius_bottom_left = 50
-corner_detail = 20
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sp1ie"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_chrih"]
+content_margin_left = 200.0
+content_margin_right = 200.0
+texture = ExtResource("1_f55i1")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bblcq"]
 bg_color = Color(0, 0, 0, 0.5294118)
@@ -73,13 +57,15 @@ expand_margin_bottom = 100.0
 [resource]
 default_font = ExtResource("1_43w85")
 Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_focus_color = Color(1, 0.62237287, 0.76113325, 1)
 Button/colors/font_outline_color = Color(0.7316425, 9.62615e-08, 0.4086803, 1)
 Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
 Button/constants/outline_size = 12
-Button/styles/disabled = SubResource("StyleBoxFlat_788uv")
-Button/styles/focus = SubResource("StyleBoxFlat_jlntk")
-Button/styles/hover = SubResource("StyleBoxFlat_jlntk")
-Button/styles/normal = SubResource("StyleBoxEmpty_sp1ie")
+Button/styles/disabled = SubResource("StyleBoxTexture_chrih")
+Button/styles/focus = SubResource("StyleBoxTexture_chrih")
+Button/styles/hover = SubResource("StyleBoxTexture_chrih")
+Button/styles/normal = SubResource("StyleBoxTexture_chrih")
+Button/styles/pressed = SubResource("StyleBoxTexture_chrih")
 DescriptionBody/base_type = &"Label"
 DescriptionBody/font_sizes/font_size = 36
 DescriptionHeader/base_type = &"Label"

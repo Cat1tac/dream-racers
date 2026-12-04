@@ -45,11 +45,19 @@ enum SelectedTrack {
 	TREE, ## Dreamy Yggdrasil
 	SHIP, ## Baa Baa Battleship
 }
+
+enum speeds {
+	Sleepwalk,
+	NightChase,
+}
 #endregion
+
+var speed_multipliers := {speeds.Sleepwalk:1.0,
+							speeds.NightChase:1.3}
 
 ## updates when track is selected from track select
 var current_track: SelectedTrack = SelectedTrack.NONE
-
+var current_speed: speeds = speeds.Sleepwalk
 
 func _init() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -227,3 +235,6 @@ func _finish_loading() -> void:
 	get_tree().current_scene.queue_free()
 	get_tree().current_scene = new_scene
 #endregion
+
+func change_current_speed(ammount:int):
+	current_speed = wrapi(current_speed + ammount, 0, len(speeds))

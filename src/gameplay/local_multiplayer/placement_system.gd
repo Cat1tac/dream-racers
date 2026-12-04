@@ -10,10 +10,14 @@ func _ready() -> void:
 
 ## for dynamic placement
 func _process(_delta: float) -> void:
+	var players_finished : int
 	if not GameManager.is_in_match:
 		return
 	
 	for player in GameManager.player_list:
+		if GameManager.player_list[player.id].finished_race == true:
+			players_finished += 1
+			continue
 		player_scores[player.id] = player.score
 		scores_array.append(player.score)
 	# sorts in descending order, greater score -> higher placement
@@ -23,12 +27,15 @@ func _process(_delta: float) -> void:
 	# get placement via scores and emit with id and index
 	for player in GameManager.player_list:
 		var score : float = player_scores[player.id]
-		var placement_index : int = scores_array.find(score)
+		var placement_index : int = scores_array.find(score) + players_finished
 		Events.on_placement_update.emit(player.id, placement_index)
 	scores_array.clear()
+	#print("live placement")
 
 ## on race completion, players will be sorted by completion time
 func _sort_by_time() -> void:
+	print("sorting by time!")
+	set_process(false)
 	scores_array.clear()
 	
 	for player in GameManager.player_list:
@@ -41,6 +48,6 @@ func _sort_by_time() -> void:
 		var time : float = player_scores[player.id]
 		var placement_index : int = scores_array.find(time)
 		Events.on_final_placement.emit(player.id, placement_index)
-		print("player_id: " + str(player.id) + "at placement_index: " + str(placement_index))
+		print("player_id: " + str(player.id) + " at placement_index: " + str(placement_index))
 	
 	scores_array.clear()

@@ -9,7 +9,7 @@ const MAIN_MENU : String = "uid://dt5xamoe48268"
 var checkpoints: Array[Checkpoint]
 var cpu_checks: Array[CPUArea]
 
-var num_players_finished : int
+@export var num_players_finished : int
 var delay : int = 10 # frames
 
 # Called when the node enters the scene tree for the first time.
@@ -20,7 +20,8 @@ func _ready() -> void:
 	Events.on_send_cpu_positions.emit(cpu_checks)
 	Events.on_get_total_laps.emit(lap_count)
 	Events.on_starting_respawn.emit(lap_logic.respawn_point)
-	Events.players_finished_race.connect(race_over)
+	Events.on_race_over.connect(race_over)
+	Events.on_player_finished.connect(increment_player_finished)
 
 func countdown(time: float) -> void:
 	for n in range(time, 0, -1):
@@ -30,14 +31,16 @@ func countdown(time: float) -> void:
 	Events.on_countdown_finished.emit(delay)
 
 func race_over() -> void:
-	num_players_finished += 1
-	if num_players_finished == GameManager.players_connected:
-		Events.on_race_over.emit()
 		await get_tree().create_timer(8).timeout # delay until return to main menu
 		GameManager.reset_selections()
 		GameManager.toggle_in_match()
 		GameManager.remove_all_cpus()
 		GameManager.load_into_path(MAIN_MENU, 0)
+
+func increment_player_finished(id : int) -> void:
+	num_players_finished += 1
+	if num_players_finished == GameManager.players_connected + GameManager.cpu_count:
+		Events.on_race_over.emit()
 
 # NOTE DEBUG
 #func _process(_delta: float) -> void:

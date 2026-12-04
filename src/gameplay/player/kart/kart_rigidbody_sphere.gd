@@ -36,6 +36,7 @@ var drift_direction : float
 @export var brake_resistance := 15 ## How much resistance there is to forward movement when pressing in the opposite direction of the velocity
 @export var ground_resistance := 5 ## How mcuh resistance there is to forward movement when coasting
 @export var air_resistance := 5.0 ## How fast you lose speed in the air 
+var top_speed_gross : float
 
 @export_group("Steering")
 @export_custom(PROPERTY_HINT_NONE, "suffix:degrees") var max_steering_angle_slow := 6.5 # will be stat adjustable
@@ -83,6 +84,9 @@ var drift_direction : float
 	5:{"dftSpdFactor" : 1.5, "dftTimeFactor" : 1.5, "spinSpdFactor" : 0.8, "spinTimeFactor" : 0.8},
 	6:{"dftSpdFactor" : 2, "dftTimeFactor" : 2, "spinSpdFactor" : 1.0, "spinTimeFactor" : 1.0}}
 var boost_time_adjust : float # will be state adjustable
+
+const FOV_DAMPING = 1 #how much speed mode affects fov change when the player boosts
+						# 1 = all speed modes uniform, 0 = no damping
 
 @export var boost_level_speed_time : Dictionary[BOOST_LEVEL, Dictionary] = {
 	BOOST_LEVEL.ZERO : {
@@ -531,7 +535,8 @@ func _drift_boost_control(delta : float) -> void:
 		for particles in boostParticles:
 			particles.fade(current_boost_level - 1, boost_timer, boost_level_speed_time[current_boost_level]["timeMax"])
 		if on_ground():
-			player.increase_fov(player.base_fov + ((player.base_fov * pow(1.12, boost_actual_speed - kartStats.speed)) / player.base_fov), delta)
+			var fov_adjustment_factor:float = 1/(1+((GameManager.speed_multipliers[GameManager.current_speed]-1)*FOV_DAMPING))
+			player.increase_fov(player.base_fov + ((player.base_fov * pow(1.12, (boost_actual_speed - kartStats.speed)*fov_adjustment_factor)) / player.base_fov), delta)
 		else:
 			player.reset_fov(delta)
 	else:
@@ -693,7 +698,8 @@ func _do_spin(delta : float) -> void:
 	if dreamcatcher_boost_timer > 0:
 		dreamcatcher_boost_timer -= delta
 		if on_ground():
-			player.increase_fov(player.base_fov + ((player.base_fov * pow(1.2, dreamcatcher_boost)) / player.base_fov), delta)
+			var fov_adjustment_factor:float = 1/(1+((GameManager.speed_multipliers[GameManager.current_speed]-1)*FOV_DAMPING))
+			player.increase_fov(player.base_fov + ((player.base_fov * pow(1.2, dreamcatcher_boost*fov_adjustment_factor)) / player.base_fov), delta)
 		else:
 			player.reset_fov(delta)
 	else:
@@ -772,6 +778,10 @@ func set_up_kart_stats() -> void:
 	drift_multiplier_upper += kartStats.drift_multiplier
 	drift_multiplier_lower += kartStats.drift_multiplier
 	air_resistance += kartStats.air_resistance
+	#speed adjustment stuff
+	top_speed_gross = top_speed
+	var speed_mode_multiplier:float = GameManager.speed_multipliers[GameManager.current_speed]
+	top_speed *= speed_mode_multiplier
 	
 	boost_top_speed += kartStats.boost_top_speed
 	#drift_charge_speed (in the drift_boost_control function)
@@ -1064,7 +1074,7 @@ func _apply_steering(delta : float) -> void:
 			var wall_turn_speed := 7 * (1 + dot_between_wall_and_player)
 			angular_speed = wall_turn_speed * tan(deg_to_rad(steering_angle)) / wheel_base
 		else:
-			angular_speed = ((top_speed - kartStats.speed) * tan(deg_to_rad(steering_angle))) / wheel_base
+			angular_speed = ((top_speed_gross - kartStats.speed) * tan(deg_to_rad(steering_angle))) / wheel_base
 		ground_y_rotation = y_kart_rotation
 		
 	else: # in air
