@@ -26,12 +26,13 @@
 [ext_resource type="Texture2D" uid="uid://cwx2m4gn17vf5" path="res://assets/ui/main menu/gradients/clouds_night_gradient.tres" id="13_2auc3"]
 [ext_resource type="Texture2D" uid="uid://dibqk6plesj4a" path="res://assets/models/characters/Chambo/mouseIconNoBG.png" id="13_oqd2e"]
 [ext_resource type="Texture2D" uid="uid://d4fc7uh24338m" path="res://assets/ui/main menu/gradients/cloud_twilight_gradient.tres" id="14_ba7qp"]
-[ext_resource type="Texture2D" uid="uid://ioi5i16gvoi3" path="res://assets/models/tracks/Dreamy Yggdrasil/world_tree.png" id="15_lp5l8"]
 [ext_resource type="Texture2D" uid="uid://07uowprv713g" path="res://assets/ui/main menu/gradients/cloud_noise_tex.tres" id="15_tlfe1"]
 [ext_resource type="Texture2D" uid="uid://b146ox7oemdoq" path="res://assets/ui/main menu/gradients/clouds_sunset_gradient.tres" id="16_gq7f2"]
-[ext_resource type="Texture2D" uid="uid://mj7eptgccswt" path="res://assets/models/tracks/Baa Baa Battleship/Counting_Sheep_(8026481405).jpg" id="17_v0hue"]
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="18_2x7qr"]
+[ext_resource type="Texture2D" uid="uid://c2pph0nhhlxbe" path="res://assets/screenshot/yggdrasil.png" id="19_7nkoj"]
+[ext_resource type="Texture2D" uid="uid://c5qkcb5hqtvn2" path="res://assets/ui/main menu/Track Select/dreamy_yggdrasil_icon.webp" id="21_7nkoj"]
 [ext_resource type="AudioStream" uid="uid://cgkxsqk1u43dq" path="res://assets/audio/music/general/Menu_Theme_V1_3.ogg" id="21_ba7qp"]
+[ext_resource type="Texture2D" uid="uid://c5w1bf4342i0w" path="res://assets/ui/main menu/Track Select/Baa_baa_battleship_icon.webp" id="22_2x7qr"]
 [ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/components/UIAudio.tscn" id="29_v0hue"]
 
 [sub_resource type="Animation" id="Animation_7nkoj"]
@@ -3789,10 +3790,6 @@ _data = {
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qemve"]
 bg_color = Color(0.20690504, 0.14299715, 0.30210724, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
 border_color = Color(0.14038464, 0.090506844, 0.21065769, 1)
 corner_radius_top_left = 15
 corner_radius_top_right = 15
@@ -4821,6 +4818,9 @@ mouse_filter = 2
 theme = ExtResource("1_jlntk")
 script = ExtResource("6_gucsq")
 track_names = Array[String](["dreamy yggdrasil", "baa baa battleship", "NA", "NA"])
+track_images = Array[Texture]([ExtResource("19_7nkoj"), null, null, null])
+speed_names = Array[String](["Sleepwalk", "Dreamstride", "Night Chase"])
+speed_colors = Array[Color]([Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 1)])
 ui_root = NodePath("../..")
 transition_animations = NodePath("TrackSelectAnimations")
 previous_state = NodePath("../CharacterSelect")
@@ -4868,13 +4868,24 @@ horizontal_alignment = 1
 
 [node name="SelectedTrackView" type="PanelContainer" parent="UILayer/TrackSelect/VBoxContainer" unique_id=1643635451]
 modulate = Color(1, 1, 1, 0)
+clip_children = 2
 custom_minimum_size = Vector2(700, 450)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_qemve")
 
-[node name="Track_Nametag" type="Label" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView" unique_id=1979751309]
+[node name="Track_screenshot" type="TextureRect" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView" unique_id=808681185]
+layout_mode = 2
+texture = ExtResource("19_7nkoj")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView" unique_id=1551409498]
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="Track_Nametag" type="Label" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView/VBoxContainer" unique_id=1979751309]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 8
@@ -4882,6 +4893,16 @@ theme = ExtResource("1_jlntk")
 theme_type_variation = &"HeaderLarge"
 theme_override_fonts/font = ExtResource("18_2x7qr")
 text = "Track_Nametag"
+horizontal_alignment = 1
+
+[node name="Speed_Nametag" type="Label" parent="UILayer/TrackSelect/VBoxContainer/SelectedTrackView/VBoxContainer" unique_id=136159820]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme = ExtResource("1_jlntk")
+theme_type_variation = &"HeaderLarge"
+theme_override_fonts/font = ExtResource("18_2x7qr")
+text = "Speed_Nametag"
 horizontal_alignment = 1
 
 [node name="TrackViewMargin" type="MarginContainer" parent="UILayer/TrackSelect/VBoxContainer" unique_id=1889994990]
@@ -4914,7 +4935,7 @@ offset_right = 102.47
 offset_bottom = 102.20999
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("15_lp5l8")
+texture = ExtResource("21_7nkoj")
 
 [node name="TrackIcon2" parent="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox" unique_id=1694138367 instance=ExtResource("11_gq7f2")]
 modulate = Color(1, 1, 1, 0)
@@ -4935,7 +4956,7 @@ offset_right = 104.095
 offset_bottom = 104.134995
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("17_v0hue")
+texture = ExtResource("22_2x7qr")
 
 [node name="TrackIcon3" parent="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox" unique_id=314372748 instance=ExtResource("11_gq7f2")]
 modulate = Color(1, 1, 1, 0)
@@ -4962,9 +4983,39 @@ grow_horizontal = 0
 grow_vertical = 2
 theme_override_constants/margin_right = 130
 
-[node name="NextButton" parent="UILayer/TrackSelect/NextButtonMargin" unique_id=204602147 instance=ExtResource("10_ba7qp")]
+[node name="NextButton" parent="UILayer/TrackSelect/NextButtonMargin" unique_id=120271842 instance=ExtResource("10_ba7qp")]
 layout_mode = 2
+size_flags_horizontal = 1
+size_flags_vertical = 1
+stretch_mode = 5
 offscreen_vector_ratio = Vector2(3, 0)
+
+[node name="PromptMargin" type="MarginContainer" parent="UILayer/TrackSelect" unique_id=750966226]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 10
+
+[node name="PromptLabel" type="Label" parent="UILayer/TrackSelect/PromptMargin" unique_id=131436575]
+layout_mode = 2
+offset_transform_enabled = true
+theme = ExtResource("1_jlntk")
+theme_override_colors/font_color = Color(0.99999934, 0.9382012, 0.76930594, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.2901961)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 9
+theme_override_font_sizes/font_size = 30
+text = "Press Up/Down to change speed"
 
 [node name="BackgroundLayers" parent="." unique_id=1665049764 instance=ExtResource("7_gucsq")]
 unique_name_in_owner = true
@@ -5016,7 +5067,6 @@ unique_name_in_owner = true
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_track_3_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4/TrackButton" to="UILayer/TrackSelect" method="_track_4_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/NextButtonMargin/NextButton" to="." method="_track_next_button_pressed"]
-[connection signal="pressed" from="UILayer/TrackSelect/NextButtonMargin/NextButton" to="UILayer/TrackSelect" method="_next_button_pressed"]
 
 [editable path="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1"]
 [editable path="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2"]
