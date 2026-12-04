@@ -38,6 +38,13 @@ func _sort_by_time() -> void:
 	scores_array.clear()
 	
 	for player in GameManager.player_list:
+		player.finished_race = false
+		var chosen_rands := []
+		if scores_array.has(player.completion_time):
+			var rand_float := randf_range(0.001, 0.01)
+			while chosen_rands.has(rand_float):
+				rand_float = randf_range(0.001, 0.01)
+			player.completion_time += rand_float
 		player_scores[player.id] = player.completion_time
 		scores_array.append(player.completion_time)
 	
@@ -49,6 +56,7 @@ func _sort_by_time() -> void:
 	for player in GameManager.player_list:
 		var time : float = player_scores[player.id]
 		var placement_index : int = scores_array.find(time)
+		
 		final_placement[placement_index] = player
 		
 		print("player_id: " + str(player.id) + " at placement_index: " + str(placement_index))

@@ -38,8 +38,10 @@ func race_over() -> void:
 		GameManager.load_into_path(MAIN_MENU, 0)
 
 func increment_player_finished(id : int) -> void:
+	if GameManager.player_list[id].is_cpu:
+		return
 	num_players_finished += 1
-	if num_players_finished == GameManager.players_connected + GameManager.cpu_count:
+	if num_players_finished == GameManager.players_connected:
 		Events.on_race_over.emit()
 
 # NOTE DEBUG

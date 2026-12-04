@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://ors18lntsr0j" path="res://src/gameplay/objects/obstacles/burner.tscn" id="6_nb2ps"]
 [ext_resource type="Script" uid="uid://dyhuwsxaxhemf" path="res://src/tracks/baa baa battleship/cannon_manager.gd" id="7_on4u4"]
 [ext_resource type="PackedScene" uid="uid://6nyspco2aa5a" path="res://src/gameplay/objects/obstacles/cannon_explosion.tscn" id="8_86h7a"]
+[ext_resource type="PackedScene" uid="uid://d3hgqbv7npk6k" path="res://src/gameplay/objects/obstacles/shortcutblock.tscn" id="8_jode2"]
 [ext_resource type="PackedScene" uid="uid://63spldelsru2" path="res://src/gameplay/objects/obstacles/piston.tscn" id="9_86h7a"]
 [ext_resource type="PackedScene" uid="uid://8h6aoscgguog" path="res://src/gameplay/objects/items/mini_energy.tscn" id="10_a5x2r"]
 [ext_resource type="PackedScene" uid="uid://dlybic2qqanel" path="res://src/gameplay/objects/cloud.tscn" id="10_yg7te"]
@@ -199,25 +200,25 @@ willCountdown = true
 
 [node name="battleship" parent="." unique_id=1332841673 instance=ExtResource("2_yg7te")]
 
-[node name="Track" parent="battleship" index="0" unique_id=1151537924]
+[node name="Track" parent="battleship" index="0" unique_id=1328726178]
 layers = 5
 
-[node name="Ship_inside_walls_col" parent="battleship" index="3" unique_id=296527093]
+[node name="Ship_inside_walls_col" parent="battleship" index="3" unique_id=1303557960]
 collision_layer = 4
 
-[node name="Ship_Body" parent="battleship" index="4" unique_id=111982909]
+[node name="Ship_Body" parent="battleship" index="4" unique_id=1565735346]
 surface_material_override/0 = SubResource("StandardMaterial3D_u5ms0")
 
-[node name="FireBase" parent="battleship" index="5" unique_id=518090308]
+[node name="FireBase" parent="battleship" index="5" unique_id=1283652884]
 material_override = SubResource("ShaderMaterial_hvvfl")
 
-[node name="Castle_col" parent="battleship" index="7" unique_id=465047582]
+[node name="Castle_col" parent="battleship" index="7" unique_id=772836821]
 collision_layer = 4
 
-[node name="Ship_Body_col" parent="battleship" index="8" unique_id=812528282]
+[node name="Ship_Body_col" parent="battleship" index="8" unique_id=1865811]
 collision_layer = 4
 
-[node name="Track_col" parent="battleship" index="9" unique_id=108101512]
+[node name="Track_col" parent="battleship" index="9" unique_id=1717036760]
 collision_layer = 2
 
 [node name="Spawns" type="Node3D" parent="." unique_id=114101200]
@@ -679,6 +680,9 @@ transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, -1.19209275e-
 shape = SubResource("CylinderShape3D_f8j0t")
 
 [node name="Obstacles" type="Node" parent="." unique_id=559826282]
+
+[node name="Shortcutblock" parent="Obstacles" unique_id=238529897 instance=ExtResource("8_jode2")]
+transform = Transform3D(-3.9971657, 0, 0.1505562, 0, 4, 0, -0.1505562, 0, -3.9971657, -241.02579, 59.203636, -23.049831)
 
 [node name="Cannon Manager" type="Node3D" parent="Obstacles" unique_id=188941714 node_paths=PackedStringArray("explosions1", "explosions2", "explosionsEnd")]
 script = ExtResource("7_on4u4")
