@@ -62,11 +62,10 @@ func _display_gear() -> void:
 	
 	header.text = "Gear"
 	body.text = "There are 4 Gear Levels, as represented by the number in the speedometer (watch its bar & level increase!)\n
-				Higher Gear → Top Speed UP!\n
+				Higher Gear → Top Speed UP!
 				Gear duration will decrease over time. Perform techniques such as drift charges, tricking, spinning & collecting items to extend its duration. Play stylishly to keep your Gear Level!\n
 				Gear Level can be increased by drift charging. Your Gear Level is equal to the highest drift charge performed during your gear's duration.\n
-				Gear 0-1 → up to drift charge 2
-				Gear 2 → up to drift charge 3
+				Gear 0-1 → up to drift charge 2 | Gear 2 → up to drift charge 3 | 
 				Gear 3 → up to drift charge 4
 				"
 

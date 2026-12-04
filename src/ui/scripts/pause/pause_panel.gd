@@ -9,14 +9,19 @@ var hide_vec2: Vector2 = Vector2(1.0, 0.0)
 @onready var return_button: Button = $MarginContainer/VBoxContainer/ReturnButton
 @onready var sfx: Node = $SFX
 
+@onready var seraphim_sticker: TextureRect = $StickerMargin/SeraphimSticker
+@onready var nyx_sticker: TextureRect = $StickerMargin/NyxSticker
+@onready var chambo_sticker: TextureRect = $StickerMargin/ChamboSticker
+
 func _init() -> void:
 	GameManager.pause_game.emit()
 	offset_transform_enabled = true
 	offset_transform_scale = hide_vec2
-	
-	show_pause_panel()
 
 func _ready() -> void:
+	get_tree().call_group("stickers", "hide")
+	show_pause_panel()
+	
 	resume_button.grab_focus()
 	for button in find_children("*", "Button"):
 		button.focus_entered.connect(sfx.play_ui_up)
@@ -54,6 +59,14 @@ func _return_button_pressed() -> void:
 func show_pause_panel() -> void:
 	GameManager.game_paused = true
 	show()
+	var random_sticker : int = randi_range(0,2)
+	match random_sticker:
+		0:
+			seraphim_sticker.show()
+		1:
+			nyx_sticker.show()
+		2:
+			chambo_sticker.show()
 	_reset_tween()
 	tween.set_ease(Tween.EASE_IN_OUT).set_trans(Tween.TRANS_EXPO)
 	tween.tween_property(self, "offset_transform_scale", Vector2.ONE, 0.3)

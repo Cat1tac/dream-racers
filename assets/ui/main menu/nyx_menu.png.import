@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjykkvwgaxsc"
-path="res://.godot/imported/nyxsticker.png-f6110afb13b70f069cb653c7c478284d.ctex"
+uid="uid://cf23whe66wiee"
+path="res://.godot/imported/nyx_menu.png-0821925590f15223eb3e7246fe2ad072.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/stickers/nyxsticker.png"
-dest_files=["res://.godot/imported/nyxsticker.png-f6110afb13b70f069cb653c7c478284d.ctex"]
+source_file="res://assets/ui/main menu/nyx_menu.png"
+dest_files=["res://.godot/imported/nyx_menu.png-0821925590f15223eb3e7246fe2ad072.ctex"]
 
 [params]
 

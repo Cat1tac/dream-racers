@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info menu/info_screen.tscn" id="1_5c167"]
 [ext_resource type="Script" uid="uid://bmidx2isvjefl" path="res://src/ui/scripts/info menu/credits_screen.gd" id="2_f0gwr"]
-[ext_resource type="Texture2D" uid="uid://b5xn5ko8g82ag" path="res://assets/textures/stickers/seraphimsticker.png" id="3_am317"]
+[ext_resource type="Texture2D" uid="uid://b5xn5ko8g82ag" path="res://assets/ui/stickers/seraphimsticker.png" id="3_am317"]
 
 [node name="CreditsScreen" unique_id=1631472116 instance=ExtResource("1_5c167")]
 script = ExtResource("2_f0gwr")
@@ -26,6 +26,7 @@ stretch_mode = 4
 text = "Credits"
 
 [node name="Button" parent="MainPanel/MainVBox/ButtonMargin/ButtonVBox" parent_id_path=PackedInt32Array(1937222716) index="0" unique_id=731847935]
+custom_minimum_size = Vector2(500, 0)
 size_flags_horizontal = 8
 text = "Overview"
 
@@ -65,5 +66,5 @@ theme_override_constants/separation = 15
 theme_override_font_sizes/font_size = 60
 
 [node name="DescriptionBody" parent="VBoxContainer/DescriptionPanel/DescriptionMargin/DescriptionVBox" index="1" unique_id=2074995379]
-theme_override_font_sizes/font_size = 38
+theme_override_font_sizes/font_size = 32
 horizontal_alignment = 1

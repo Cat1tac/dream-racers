@@ -9,11 +9,18 @@
 [ext_resource type="PackedScene" uid="uid://b7iut7u3n03vi" path="res://src/gameplay/player/character/seraphim.tscn" id="5_1kq2p"]
 [ext_resource type="PackedScene" uid="uid://boc2lxjb0h4fk" path="res://src/ui/components/main menu/character_button.tscn" id="6_1kq2p"]
 [ext_resource type="PackedScene" uid="uid://dmgpxiaj15x20" path="res://src/ui/components/main menu/back_button.tscn" id="6_2auc3"]
+[ext_resource type="Texture2D" uid="uid://b6kddgbl40e0c" path="res://assets/ui/main menu/race_menu.png" id="6_3hone"]
+[ext_resource type="Texture2D" uid="uid://jb383cr4ganf" path="res://assets/ui/main menu/seraphim_menu.png" id="6_8c4hj"]
 [ext_resource type="Script" uid="uid://bbq3mvswtwiv3" path="res://src/ui/scripts/track_select.gd" id="6_gucsq"]
+[ext_resource type="Texture2D" uid="uid://bbwy1243tnie6" path="res://assets/ui/main menu/base images/cloudbutton.PNG" id="6_tqyv2"]
+[ext_resource type="Texture2D" uid="uid://cf23whe66wiee" path="res://assets/ui/main menu/nyx_menu.png" id="7_5l5n7"]
 [ext_resource type="PackedScene" uid="uid://c7hrqc4lwuvyo" path="res://src/ui/MenuBackgrounds.tscn" id="7_gucsq"]
+[ext_resource type="Texture2D" uid="uid://6jwe5nn3qfmt" path="res://assets/ui/main menu/info_menu.png" id="7_tqyv2"]
+[ext_resource type="Texture2D" uid="uid://cyrwh44fd8r5t" path="res://assets/ui/main menu/exit_menu.png" id="8_5esps"]
 [ext_resource type="PackedScene" uid="uid://bxn0ntd0iqflh" path="res://src/gameplay/player/character/nyx.tscn" id="8_5kva4"]
 [ext_resource type="Texture2D" uid="uid://cd0x1a6rf01se" path="res://assets/models/characters/Seraphim/seraphim_icon.png" id="8_5m051"]
 [ext_resource type="Shader" uid="uid://cmy3tvafck7h0" path="res://src/shaders/changeGradientColor.gdshader" id="8_6s7ef"]
+[ext_resource type="Texture2D" uid="uid://2y5mfmko4n1q" path="res://assets/ui/main menu/chambo_menu.png" id="8_pah4f"]
 [ext_resource type="Script" uid="uid://du4i8k5okij7w" path="res://src/ui/scripts/main menu/character_view.gd" id="9_5kva4"]
 [ext_resource type="Texture2D" uid="uid://b5terhl54jqyw" path="res://assets/ui/main menu/gradients/night_gradient.tres" id="9_yo02o"]
 [ext_resource type="PackedScene" uid="uid://cwkwov7useclc" path="res://src/ui/components/main menu/next_button.tscn" id="10_ba7qp"]
@@ -451,7 +458,7 @@ tracks/10/keys = {
 tracks/11/type = "value"
 tracks/11/imported = false
 tracks/11/enabled = true
-tracks/11/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
+tracks/11/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_enabled")
 tracks/11/interp = 1
 tracks/11/loop_wrap = true
 tracks/11/keys = {
@@ -463,7 +470,7 @@ tracks/11/keys = {
 tracks/12/type = "value"
 tracks/12/imported = false
 tracks/12/enabled = true
-tracks/12/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
+tracks/12/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_enabled")
 tracks/12/interp = 1
 tracks/12/loop_wrap = true
 tracks/12/keys = {
@@ -475,7 +482,7 @@ tracks/12/keys = {
 tracks/13/type = "value"
 tracks/13/imported = false
 tracks/13/enabled = true
-tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
+tracks/13/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_enabled")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
@@ -487,7 +494,7 @@ tracks/13/keys = {
 tracks/14/type = "value"
 tracks/14/imported = false
 tracks/14/enabled = true
-tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
+tracks/14/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_position_ratio")
 tracks/14/interp = 1
 tracks/14/loop_wrap = true
 tracks/14/keys = {
@@ -499,7 +506,7 @@ tracks/14/keys = {
 tracks/15/type = "value"
 tracks/15/imported = false
 tracks/15/enabled = true
-tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
+tracks/15/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:modulate")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = {
@@ -511,7 +518,7 @@ tracks/15/keys = {
 tracks/16/type = "value"
 tracks/16/imported = false
 tracks/16/enabled = true
-tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
+tracks/16/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_position_ratio")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = {
@@ -523,7 +530,7 @@ tracks/16/keys = {
 tracks/17/type = "value"
 tracks/17/imported = false
 tracks/17/enabled = true
-tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/17/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:modulate")
 tracks/17/interp = 1
 tracks/17/loop_wrap = true
 tracks/17/keys = {
@@ -535,7 +542,7 @@ tracks/17/keys = {
 tracks/18/type = "value"
 tracks/18/imported = false
 tracks/18/enabled = true
-tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/18/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_position_ratio")
 tracks/18/interp = 1
 tracks/18/loop_wrap = true
 tracks/18/keys = {
@@ -547,7 +554,7 @@ tracks/18/keys = {
 tracks/19/type = "value"
 tracks/19/imported = false
 tracks/19/enabled = true
-tracks/19/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/19/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:modulate")
 tracks/19/interp = 1
 tracks/19/loop_wrap = true
 tracks/19/keys = {
@@ -571,7 +578,7 @@ tracks/20/keys = {
 tracks/21/type = "value"
 tracks/21/imported = false
 tracks/21/enabled = true
-tracks/21/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox:modulate")
+tracks/21/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox:modulate")
 tracks/21/interp = 1
 tracks/21/loop_wrap = true
 tracks/21/keys = {
@@ -583,7 +590,7 @@ tracks/21/keys = {
 tracks/22/type = "value"
 tracks/22/imported = false
 tracks/22/enabled = true
-tracks/22/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox:offset_transform_position_ratio")
+tracks/22/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox:offset_transform_position_ratio")
 tracks/22/interp = 1
 tracks/22/loop_wrap = true
 tracks/22/keys = {
@@ -651,6 +658,30 @@ tracks/27/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Vector2(1, 1)]
+}
+tracks/28/type = "value"
+tracks/28/imported = false
+tracks/28/enabled = true
+tracks/28/path = NodePath("VBoxContainer/DreamMargin:offset_transform_position_ratio")
+tracks/28/interp = 1
+tracks/28/loop_wrap = true
+tracks/28/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/29/type = "value"
+tracks/29/imported = false
+tracks/29/enabled = true
+tracks/29/path = NodePath("VBoxContainer/DreamMargin:modulate")
+tracks/29/interp = 1
+tracks/29/loop_wrap = true
+tracks/29/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
 }
 
 [sub_resource type="Animation" id="Animation_t30i7"]
@@ -815,7 +846,7 @@ tracks/12/keys = {
 tracks/13/type = "value"
 tracks/13/imported = false
 tracks/13/enabled = true
-tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
+tracks/13/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_position_ratio")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
@@ -827,7 +858,7 @@ tracks/13/keys = {
 tracks/14/type = "value"
 tracks/14/imported = false
 tracks/14/enabled = true
-tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
+tracks/14/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:modulate")
 tracks/14/interp = 1
 tracks/14/loop_wrap = true
 tracks/14/keys = {
@@ -839,7 +870,7 @@ tracks/14/keys = {
 tracks/15/type = "value"
 tracks/15/imported = false
 tracks/15/enabled = true
-tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
+tracks/15/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_enabled")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = {
@@ -851,7 +882,7 @@ tracks/15/keys = {
 tracks/16/type = "value"
 tracks/16/imported = false
 tracks/16/enabled = true
-tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
+tracks/16/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_position_ratio")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = {
@@ -863,7 +894,7 @@ tracks/16/keys = {
 tracks/17/type = "value"
 tracks/17/imported = false
 tracks/17/enabled = true
-tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/17/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:modulate")
 tracks/17/interp = 1
 tracks/17/loop_wrap = true
 tracks/17/keys = {
@@ -875,7 +906,7 @@ tracks/17/keys = {
 tracks/18/type = "value"
 tracks/18/imported = false
 tracks/18/enabled = true
-tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
+tracks/18/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_enabled")
 tracks/18/interp = 1
 tracks/18/loop_wrap = true
 tracks/18/keys = {
@@ -887,7 +918,7 @@ tracks/18/keys = {
 tracks/19/type = "value"
 tracks/19/imported = false
 tracks/19/enabled = true
-tracks/19/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/19/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_position_ratio")
 tracks/19/interp = 1
 tracks/19/loop_wrap = true
 tracks/19/keys = {
@@ -899,7 +930,7 @@ tracks/19/keys = {
 tracks/20/type = "value"
 tracks/20/imported = false
 tracks/20/enabled = true
-tracks/20/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/20/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:modulate")
 tracks/20/interp = 1
 tracks/20/loop_wrap = true
 tracks/20/keys = {
@@ -911,7 +942,7 @@ tracks/20/keys = {
 tracks/21/type = "value"
 tracks/21/imported = false
 tracks/21/enabled = true
-tracks/21/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
+tracks/21/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_enabled")
 tracks/21/interp = 1
 tracks/21/loop_wrap = true
 tracks/21/keys = {
@@ -955,6 +986,30 @@ tracks/24/keys = {
 "transitions": PackedFloat32Array(1, 0.70710677, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(1.05, 1.05), Vector2(1, 1)]
+}
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("VBoxContainer/DreamMargin:offset_transform_position_ratio")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0.5333334, 0.8253349),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0, 0.5), Vector2(0, 0)]
+}
+tracks/26/type = "value"
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/path = NodePath("VBoxContainer/DreamMargin:modulate")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/keys = {
+"times": PackedFloat32Array(0.6, 0.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_gucsq"]
@@ -1083,7 +1138,7 @@ tracks/9/keys = {
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
+tracks/10/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_position_ratio")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
@@ -1095,7 +1150,7 @@ tracks/10/keys = {
 tracks/11/type = "value"
 tracks/11/imported = false
 tracks/11/enabled = true
-tracks/11/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
+tracks/11/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:modulate")
 tracks/11/interp = 1
 tracks/11/loop_wrap = true
 tracks/11/keys = {
@@ -1107,7 +1162,7 @@ tracks/11/keys = {
 tracks/12/type = "value"
 tracks/12/imported = false
 tracks/12/enabled = true
-tracks/12/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
+tracks/12/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_enabled")
 tracks/12/interp = 1
 tracks/12/loop_wrap = true
 tracks/12/keys = {
@@ -1119,7 +1174,7 @@ tracks/12/keys = {
 tracks/13/type = "value"
 tracks/13/imported = false
 tracks/13/enabled = true
-tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
+tracks/13/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_position_ratio")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
@@ -1131,7 +1186,7 @@ tracks/13/keys = {
 tracks/14/type = "value"
 tracks/14/imported = false
 tracks/14/enabled = true
-tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/14/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:modulate")
 tracks/14/interp = 1
 tracks/14/loop_wrap = true
 tracks/14/keys = {
@@ -1143,7 +1198,7 @@ tracks/14/keys = {
 tracks/15/type = "value"
 tracks/15/imported = false
 tracks/15/enabled = true
-tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
+tracks/15/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_enabled")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = {
@@ -1155,7 +1210,7 @@ tracks/15/keys = {
 tracks/16/type = "value"
 tracks/16/imported = false
 tracks/16/enabled = true
-tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/16/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_position_ratio")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = {
@@ -1167,7 +1222,7 @@ tracks/16/keys = {
 tracks/17/type = "value"
 tracks/17/imported = false
 tracks/17/enabled = true
-tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/17/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:modulate")
 tracks/17/interp = 1
 tracks/17/loop_wrap = true
 tracks/17/keys = {
@@ -1179,7 +1234,7 @@ tracks/17/keys = {
 tracks/18/type = "value"
 tracks/18/imported = false
 tracks/18/enabled = true
-tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
+tracks/18/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_enabled")
 tracks/18/interp = 1
 tracks/18/loop_wrap = true
 tracks/18/keys = {
@@ -1223,6 +1278,30 @@ tracks/21/keys = {
 "transitions": PackedFloat32Array(1, 0.70710677, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(1.05, 1.05), Vector2(1, 1)]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("VBoxContainer/DreamMargin:offset_transform_position_ratio")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0.49999994, 0.75866824),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0, 0.5), Vector2(0, 0)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("VBoxContainer/DreamMargin:modulate")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0.53333336, 0.8333333),
+"transitions": PackedFloat32Array(1.5157167, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_pah4f"]
@@ -1351,7 +1430,7 @@ tracks/9/keys = {
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
+tracks/10/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_position_ratio")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
@@ -1363,7 +1442,7 @@ tracks/10/keys = {
 tracks/11/type = "value"
 tracks/11/imported = false
 tracks/11/enabled = true
-tracks/11/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
+tracks/11/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:modulate")
 tracks/11/interp = 1
 tracks/11/loop_wrap = true
 tracks/11/keys = {
@@ -1375,7 +1454,7 @@ tracks/11/keys = {
 tracks/12/type = "value"
 tracks/12/imported = false
 tracks/12/enabled = true
-tracks/12/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
+tracks/12/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_enabled")
 tracks/12/interp = 1
 tracks/12/loop_wrap = true
 tracks/12/keys = {
@@ -1387,7 +1466,7 @@ tracks/12/keys = {
 tracks/13/type = "value"
 tracks/13/imported = false
 tracks/13/enabled = true
-tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
+tracks/13/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_position_ratio")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
@@ -1399,7 +1478,7 @@ tracks/13/keys = {
 tracks/14/type = "value"
 tracks/14/imported = false
 tracks/14/enabled = true
-tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/14/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:modulate")
 tracks/14/interp = 1
 tracks/14/loop_wrap = true
 tracks/14/keys = {
@@ -1411,7 +1490,7 @@ tracks/14/keys = {
 tracks/15/type = "value"
 tracks/15/imported = false
 tracks/15/enabled = true
-tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
+tracks/15/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_enabled")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = {
@@ -1423,7 +1502,7 @@ tracks/15/keys = {
 tracks/16/type = "value"
 tracks/16/imported = false
 tracks/16/enabled = true
-tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/16/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_position_ratio")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = {
@@ -1435,7 +1514,7 @@ tracks/16/keys = {
 tracks/17/type = "value"
 tracks/17/imported = false
 tracks/17/enabled = true
-tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/17/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:modulate")
 tracks/17/interp = 1
 tracks/17/loop_wrap = true
 tracks/17/keys = {
@@ -1447,7 +1526,7 @@ tracks/17/keys = {
 tracks/18/type = "value"
 tracks/18/imported = false
 tracks/18/enabled = true
-tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
+tracks/18/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_enabled")
 tracks/18/interp = 1
 tracks/18/loop_wrap = true
 tracks/18/keys = {
@@ -1455,6 +1534,18 @@ tracks/18/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("VBoxContainer/DreamMargin:modulate")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0, 0.26666668),
+"transitions": PackedFloat32Array(0.35355335, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
 
 [sub_resource type="Animation" id="Animation_cx7gx"]
@@ -1583,7 +1674,7 @@ tracks/9/keys = {
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_position_ratio")
+tracks/10/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_position_ratio")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
@@ -1595,7 +1686,7 @@ tracks/10/keys = {
 tracks/11/type = "value"
 tracks/11/imported = false
 tracks/11/enabled = true
-tracks/11/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:modulate")
+tracks/11/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:modulate")
 tracks/11/interp = 1
 tracks/11/loop_wrap = true
 tracks/11/keys = {
@@ -1607,7 +1698,7 @@ tracks/11/keys = {
 tracks/12/type = "value"
 tracks/12/imported = false
 tracks/12/enabled = true
-tracks/12/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/RaceChar:offset_transform_enabled")
+tracks/12/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/RaceChar:offset_transform_enabled")
 tracks/12/interp = 1
 tracks/12/loop_wrap = true
 tracks/12/keys = {
@@ -1619,7 +1710,7 @@ tracks/12/keys = {
 tracks/13/type = "value"
 tracks/13/imported = false
 tracks/13/enabled = true
-tracks/13/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_position_ratio")
+tracks/13/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_position_ratio")
 tracks/13/interp = 1
 tracks/13/loop_wrap = true
 tracks/13/keys = {
@@ -1631,7 +1722,7 @@ tracks/13/keys = {
 tracks/14/type = "value"
 tracks/14/imported = false
 tracks/14/enabled = true
-tracks/14/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:modulate")
+tracks/14/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:modulate")
 tracks/14/interp = 1
 tracks/14/loop_wrap = true
 tracks/14/keys = {
@@ -1643,7 +1734,7 @@ tracks/14/keys = {
 tracks/15/type = "value"
 tracks/15/imported = false
 tracks/15/enabled = true
-tracks/15/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/InfoChar:offset_transform_enabled")
+tracks/15/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/InfoChar:offset_transform_enabled")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = {
@@ -1655,7 +1746,7 @@ tracks/15/keys = {
 tracks/16/type = "value"
 tracks/16/imported = false
 tracks/16/enabled = true
-tracks/16/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_position_ratio")
+tracks/16/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_position_ratio")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = {
@@ -1667,7 +1758,7 @@ tracks/16/keys = {
 tracks/17/type = "value"
 tracks/17/imported = false
 tracks/17/enabled = true
-tracks/17/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:modulate")
+tracks/17/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:modulate")
 tracks/17/interp = 1
 tracks/17/loop_wrap = true
 tracks/17/keys = {
@@ -1679,7 +1770,7 @@ tracks/17/keys = {
 tracks/18/type = "value"
 tracks/18/imported = false
 tracks/18/enabled = true
-tracks/18/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox/ExitChar:offset_transform_enabled")
+tracks/18/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox/ExitChar:offset_transform_enabled")
 tracks/18/interp = 1
 tracks/18/loop_wrap = true
 tracks/18/keys = {
@@ -1687,6 +1778,18 @@ tracks/18/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("VBoxContainer/DreamMargin:modulate")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0, 0.26666668),
+"transitions": PackedFloat32Array(0.35355335, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
 
 [sub_resource type="Animation" id="Animation_yss6y"]
@@ -1708,7 +1811,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox:offset_transform_position_ratio")
+tracks/1/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox:offset_transform_position_ratio")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -1720,7 +1823,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("VBoxContainer/MarginContainer/CharacterHBox:modulate")
+tracks/2/path = NodePath("VBoxContainer/CharacterMargin/CharacterHBox:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -1775,6 +1878,81 @@ _data = {
 &"exit_right": SubResource("Animation_cx7gx"),
 &"floating": SubResource("Animation_yss6y")
 }
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u6qfl"]
+texture = ExtResource("6_tqyv2")
+expand_margin_left = 95.0
+expand_margin_right = 95.0
+modulate_color = Color(1, 0.6204696, 0.85218585, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_tqyv2"]
+load_path = "res://.godot/imported/cloudbutton.PNG-d48553055c05cbd614c5c44d1f331597.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5esps"]
+texture = SubResource("CompressedTexture2D_tqyv2")
+expand_margin_left = 95.0
+expand_margin_right = 95.0
+modulate_color = Color(0.75686276, 0.6431373, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_d3cge"]
+texture = SubResource("CompressedTexture2D_tqyv2")
+expand_margin_left = 95.0
+expand_margin_right = 95.0
+modulate_color = Color(1, 0.8980392, 0.6745098, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tqyv2"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(1, 0.61960787, 0.8509804, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ajs64"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(1, 0.61960787, 0.8509804, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xrw5m"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(0.75686276, 0.6431373, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6t5bi"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(0.75686276, 0.6431373, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3yad8"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(1, 0.8980392, 0.6745098, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3nvdw"]
+content_margin_left = 75.0
+content_margin_right = 75.0
+texture = ExtResource("6_tqyv2")
+expand_margin_top = 75.0
+expand_margin_bottom = 75.0
+region_rect = Rect2(48, 113, 1404, 822)
+modulate_color = Color(1, 0.8980392, 0.6745098, 1)
 
 [sub_resource type="Animation" id="Animation_1mh4k"]
 length = 0.001
@@ -3957,31 +4135,129 @@ grow_vertical = 2
 metadata/_edit_lock_ = true
 metadata/_edit_use_anchors_ = true
 
+[node name="DreamMargin" type="MarginContainer" parent="UILayer/MainMenu/VBoxContainer" unique_id=1895482091]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 70
+
+[node name="DreamHBox" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/DreamMargin" unique_id=862648159]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 60
+
+[node name="RaceDreamPanel" type="Panel" parent="UILayer/MainMenu/VBoxContainer/DreamMargin/DreamHBox" unique_id=1340538882]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(525, 550)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+theme = ExtResource("1_jlntk")
+theme_override_styles/panel = SubResource("StyleBoxTexture_u6qfl")
+
+[node name="RaceDream" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/DreamMargin/DreamHBox/RaceDreamPanel" unique_id=632011844]
+custom_minimum_size = Vector2(400, 400)
+custom_maximum_size = Vector2(450, 450)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -232.0
+offset_top = -202.0
+offset_right = 218.0
+offset_bottom = 248.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+texture = ExtResource("6_3hone")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="InfoDreamPanel" type="Panel" parent="UILayer/MainMenu/VBoxContainer/DreamMargin/DreamHBox" unique_id=2071876391]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(525, 550)
+layout_mode = 2
+offset_transform_enabled = true
+theme = ExtResource("1_jlntk")
+theme_override_styles/panel = SubResource("StyleBoxTexture_5esps")
+
+[node name="InfoDream" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/DreamMargin/DreamHBox/InfoDreamPanel" unique_id=399531526]
+custom_maximum_size = Vector2(440, 440)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -234.0
+offset_top = -209.0
+offset_right = 206.0
+offset_bottom = 231.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+texture = ExtResource("7_tqyv2")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="ExitDreamPanel" type="Panel" parent="UILayer/MainMenu/VBoxContainer/DreamMargin/DreamHBox" unique_id=1928694527]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(525, 550)
+layout_mode = 2
+offset_transform_enabled = true
+theme = ExtResource("1_jlntk")
+theme_override_styles/panel = SubResource("StyleBoxTexture_d3cge")
+
+[node name="ExitDream" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/DreamMargin/DreamHBox/ExitDreamPanel" unique_id=18500512]
+custom_minimum_size = Vector2(550, 550)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -281.0
+offset_top = -258.0
+offset_right = 269.0
+offset_bottom = 292.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+texture = ExtResource("8_5esps")
+expand_mode = 5
+stretch_mode = 4
+
 [node name="ButtonMargin" type="MarginContainer" parent="UILayer/MainMenu/VBoxContainer" unique_id=1874748348]
 layout_mode = 2
 size_flags_vertical = 10
 offset_transform_enabled = true
 offset_transform_position_ratio = Vector2(0, -0.0070479214)
-theme_override_constants/margin_bottom = 50
+theme_override_constants/margin_bottom = 80
 
 [node name="ButtonHBox" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin" unique_id=423159487]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 0
-theme_override_constants/separation = 30
+size_flags_vertical = 4
+theme_override_constants/separation = 80
 
 [node name="RaceButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonHBox" unique_id=933511100]
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 3
+size_flags_horizontal = 10
+size_flags_vertical = 6
 offset_transform_rotation = -0.0021615261
 focus_neighbor_top = NodePath("../ExitButton")
 focus_neighbor_bottom = NodePath("../InfoButton")
 focus_next = NodePath("../InfoButton")
 theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
+theme_override_styles/hover = SubResource("StyleBoxTexture_tqyv2")
+theme_override_styles/focus = SubResource("StyleBoxTexture_ajs64")
 button_mask = 5
 text = "Race"
 
@@ -3989,7 +4265,7 @@ text = "Race"
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
-size_flags_horizontal = 4
+size_flags_horizontal = 6
 size_flags_vertical = 3
 focus_neighbor_top = NodePath("../RaceButton")
 focus_neighbor_bottom = NodePath("../ExitButton")
@@ -3997,51 +4273,56 @@ focus_next = NodePath("../ExitButton")
 focus_previous = NodePath("../RaceButton")
 theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
+theme_override_styles/hover = SubResource("StyleBoxTexture_xrw5m")
+theme_override_styles/focus = SubResource("StyleBoxTexture_6t5bi")
 text = "Info"
 
 [node name="ExitButton" type="Button" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin/ButtonHBox" unique_id=699455541]
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
-size_flags_horizontal = 4
+size_flags_horizontal = 2
 size_flags_vertical = 3
 offset_transform_enabled = true
 focus_neighbor_top = NodePath("../InfoButton")
 focus_neighbor_bottom = NodePath("../RaceButton")
 theme = ExtResource("1_jlntk")
 theme_override_font_sizes/font_size = 70
+theme_override_styles/hover = SubResource("StyleBoxTexture_3yad8")
+theme_override_styles/focus = SubResource("StyleBoxTexture_3nvdw")
 text = "Exit"
 
-[node name="MarginContainer" type="MarginContainer" parent="UILayer/MainMenu/VBoxContainer" unique_id=1372258437]
+[node name="CharacterMargin" type="MarginContainer" parent="UILayer/MainMenu/VBoxContainer" unique_id=1372258437]
 layout_mode = 2
+size_flags_vertical = 8
 theme_override_constants/margin_bottom = -25
 
-[node name="CharacterHBox" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/MarginContainer" unique_id=788673309]
+[node name="CharacterHBox" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/CharacterMargin" unique_id=788673309]
 layout_mode = 2
 offset_transform_enabled = true
-theme_override_constants/separation = 175
+theme_override_constants/separation = 221
 alignment = 1
 
-[node name="RaceChar" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/MarginContainer/CharacterHBox" unique_id=615010311]
+[node name="RaceChar" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/CharacterMargin/CharacterHBox" unique_id=615010311]
 modulate = Color(1, 1, 1, 0)
-custom_maximum_size = Vector2(400, 400)
+custom_maximum_size = Vector2(350, 350)
 layout_mode = 2
 size_flags_horizontal = 3
-texture = ExtResource("8_5m051")
+texture = ExtResource("6_8c4hj")
 
-[node name="InfoChar" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/MarginContainer/CharacterHBox" unique_id=1851281049]
+[node name="InfoChar" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/CharacterMargin/CharacterHBox" unique_id=1851281049]
 modulate = Color(1, 1, 1, 0)
-custom_maximum_size = Vector2(400, 400)
+custom_maximum_size = Vector2(350, 350)
 layout_mode = 2
 size_flags_horizontal = 3
-texture = ExtResource("10_lp5l8")
+texture = ExtResource("7_5l5n7")
 
-[node name="ExitChar" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/MarginContainer/CharacterHBox" unique_id=1683863058]
+[node name="ExitChar" type="TextureRect" parent="UILayer/MainMenu/VBoxContainer/CharacterMargin/CharacterHBox" unique_id=1683863058]
 modulate = Color(1, 1, 1, 0)
-custom_maximum_size = Vector2(400, 400)
+custom_maximum_size = Vector2(350, 350)
 layout_mode = 2
 size_flags_horizontal = 3
-texture = ExtResource("13_oqd2e")
+texture = ExtResource("8_pah4f")
 
 [node name="CharacterSelect" type="Control" parent="UILayer" unique_id=1462250579 node_paths=PackedStringArray("character_buttons", "character_views", "ui_root", "transition_animations", "next_state", "previous_state")]
 unique_name_in_owner = true
@@ -4821,7 +5102,7 @@ script = ExtResource("6_gucsq")
 track_names = Array[String](["dreamy yggdrasil", "baa baa battleship", "NA", "NA"])
 track_images = Array[Texture]([ExtResource("19_7nkoj"), ExtResource("20_2x7qr"), null, null])
 speed_names = Array[String](["Sleepwalk", "Night Chase"])
-speed_colors = Array[Color]([Color(0.23934636, 0.62674135, 0.9124947, 1), Color(0.3373212, 0.11971719, 0.41812482, 1)])
+speed_colors = Array[Color]([Color(0.23934636, 0.62674135, 0.9124947, 1), Color(0.63349044, 0.30063316, 0.7675375, 1)])
 ui_root = NodePath("../..")
 transition_animations = NodePath("TrackSelectAnimations")
 previous_state = NodePath("../CharacterSelect")
@@ -4892,6 +5173,11 @@ size_flags_horizontal = 4
 size_flags_vertical = 8
 theme = ExtResource("1_jlntk")
 theme_type_variation = &"HeaderLarge"
+theme_override_colors/font_shadow_color = Color(0.85999984, 0.39999998, 1, 0.43529412)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 8
 theme_override_fonts/font = ExtResource("18_2x7qr")
 text = "Track_Nametag"
 horizontal_alignment = 1
@@ -4902,7 +5188,11 @@ size_flags_horizontal = 4
 size_flags_vertical = 8
 theme = ExtResource("1_jlntk")
 theme_type_variation = &"HeaderLarge"
+theme_override_colors/font_shadow_color = Color(0.85999984, 0.39999998, 1, 0.43529412)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 8
 theme_override_fonts/font = ExtResource("18_2x7qr")
 text = "Speed_Nametag"
 horizontal_alignment = 1
@@ -4961,11 +5251,13 @@ grow_vertical = 2
 texture = ExtResource("22_2x7qr")
 
 [node name="TrackIcon3" parent="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox" unique_id=314372748 instance=ExtResource("11_gq7f2")]
+visible = false
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
 offset_transform_enabled = false
 
 [node name="TrackIcon4" parent="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox" unique_id=946919230 instance=ExtResource("11_gq7f2")]
+visible = false
 modulate = Color(0, 0, 0, 0)
 layout_mode = 2
 offset_transform_enabled = false
@@ -5035,9 +5327,11 @@ metadata/_edit_lock_ = true
 [node name="Stars" parent="BackgroundLayers" index="2" unique_id=1256897839]
 modulate = Color(1, 1, 1, 0.7058824)
 offset_transform_enabled = true
+metadata/_edit_lock_ = true
 
 [node name="Moon" parent="BackgroundLayers" index="3" unique_id=1347688462]
 offset_transform_enabled = true
+metadata/_edit_lock_ = true
 
 [node name="Clouds" parent="BackgroundLayers" index="4" unique_id=1379269482]
 material = SubResource("ShaderMaterial_lp5l8")

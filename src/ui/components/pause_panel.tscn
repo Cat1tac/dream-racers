@@ -2,10 +2,14 @@
 
 [ext_resource type="Theme" uid="uid://c0jrdf0qdypgl" path="res://src/ui/themes/pause_menu.tres" id="1_ih1qm"]
 [ext_resource type="Script" uid="uid://buruflints3tv" path="res://src/ui/scripts/pause/pause_panel.gd" id="2_364fx"]
+[ext_resource type="Texture2D" uid="uid://cdxg6tbrsemww" path="res://assets/ui/stickers/seraphim_sleep.PNG" id="3_fflyx"]
 [ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/components/UIAudio.tscn" id="4_qd1u7"]
+[ext_resource type="Texture2D" uid="uid://bem7kq1lcno38" path="res://assets/ui/stickers/nyx_sleep.PNG" id="4_rpwx3"]
+[ext_resource type="Texture2D" uid="uid://br6v374sbyq6b" path="res://assets/ui/stickers/chambo_sleep.PNG" id="5_pe6ba"]
 
 [node name="PausePanel" type="PanelContainer" unique_id=1989180915]
 process_mode = 3
+anchors_preset = -1
 anchor_left = 0.37760416
 anchor_top = 0.33796296
 anchor_right = 0.6223958
@@ -16,6 +20,45 @@ size_flags_horizontal = 4
 theme = ExtResource("1_ih1qm")
 script = ExtResource("2_364fx")
 metadata/_edit_use_anchors_ = true
+
+[node name="StickerMargin" type="MarginContainer" parent="." unique_id=326874694]
+layout_mode = 2
+
+[node name="SeraphimSticker" type="TextureRect" parent="StickerMargin" unique_id=1456725884]
+visible = false
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+offset_transform_enabled = true
+offset_transform_position_ratio = Vector2(0, -0.8)
+texture = ExtResource("3_fflyx")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="NyxSticker" type="TextureRect" parent="StickerMargin" unique_id=65918032]
+visible = false
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+offset_transform_enabled = true
+offset_transform_position_ratio = Vector2(0, -0.8)
+texture = ExtResource("4_rpwx3")
+expand_mode = 5
+stretch_mode = 4
+
+[node name="ChamboSticker" type="TextureRect" parent="StickerMargin" unique_id=439438753]
+visible = false
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+offset_transform_enabled = true
+offset_transform_position_ratio = Vector2(0, -0.8)
+texture = ExtResource("5_pe6ba")
+expand_mode = 5
+stretch_mode = 5
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=310083982]
 layout_mode = 2
@@ -36,7 +79,9 @@ theme_override_constants/margin_bottom = 15
 layout_mode = 2
 theme = ExtResource("1_ih1qm")
 theme_type_variation = &"HeaderLabel"
-text = "PAUSED"
+theme_override_colors/font_outline_color = Color(0.3372549, 0.22352941, 0.4392157, 1)
+theme_override_constants/outline_size = 15
+text = "-PAUSED-"
 horizontal_alignment = 1
 vertical_alignment = 1
 

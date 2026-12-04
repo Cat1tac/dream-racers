@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5xn5ko8g82ag"
-path="res://.godot/imported/seraphimsticker.png-163c46eab6e7d5d0494058e2643abb98.ctex"
+uid="uid://2y5mfmko4n1q"
+path="res://.godot/imported/chambo_menu.png-b10ad8e0e34bc5d7f9a61582c8b7a114.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/stickers/seraphimsticker.png"
-dest_files=["res://.godot/imported/seraphimsticker.png-163c46eab6e7d5d0494058e2643abb98.ctex"]
+source_file="res://assets/ui/main menu/chambo_menu.png"
+dest_files=["res://.godot/imported/chambo_menu.png-b10ad8e0e34bc5d7f9a61582c8b7a114.ctex"]
 
 [params]
 
