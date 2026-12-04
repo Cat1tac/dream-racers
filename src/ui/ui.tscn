@@ -18,27 +18,27 @@
 [ext_resource type="Texture2D" uid="uid://6jwe5nn3qfmt" path="res://assets/ui/main menu/info_menu.png" id="7_tqyv2"]
 [ext_resource type="Texture2D" uid="uid://cyrwh44fd8r5t" path="res://assets/ui/main menu/exit_menu.png" id="8_5esps"]
 [ext_resource type="PackedScene" uid="uid://bxn0ntd0iqflh" path="res://src/gameplay/player/character/nyx.tscn" id="8_5kva4"]
-[ext_resource type="Texture2D" uid="uid://cd0x1a6rf01se" path="res://assets/models/characters/Seraphim/seraphim_icon.png" id="8_5m051"]
 [ext_resource type="Shader" uid="uid://cmy3tvafck7h0" path="res://src/shaders/changeGradientColor.gdshader" id="8_6s7ef"]
 [ext_resource type="Texture2D" uid="uid://2y5mfmko4n1q" path="res://assets/ui/main menu/chambo_menu.png" id="8_pah4f"]
 [ext_resource type="Script" uid="uid://du4i8k5okij7w" path="res://src/ui/scripts/main menu/character_view.gd" id="9_5kva4"]
 [ext_resource type="Texture2D" uid="uid://b5terhl54jqyw" path="res://assets/ui/main menu/gradients/night_gradient.tres" id="9_yo02o"]
 [ext_resource type="PackedScene" uid="uid://cwkwov7useclc" path="res://src/ui/components/main menu/next_button.tscn" id="10_ba7qp"]
 [ext_resource type="Texture2D" uid="uid://dwr06xauwjiie" path="res://assets/ui/main menu/gradients/twilight_gradient.tres" id="10_eofyr"]
-[ext_resource type="Texture2D" uid="uid://bksmi6psrdomo" path="res://assets/models/characters/Nyx/batQueenIconFullSize.png" id="10_lp5l8"]
 [ext_resource type="Texture2D" uid="uid://bhxa25h4gc0p0" path="res://assets/ui/main menu/gradients/bg_noise_tex.tres" id="11_1kq2p"]
 [ext_resource type="PackedScene" uid="uid://dkisc0g5e2d7t" path="res://src/ui/components/main menu/track_button.tscn" id="11_gq7f2"]
 [ext_resource type="Texture2D" uid="uid://5c7g1b2beiti" path="res://assets/ui/main menu/gradients/sunset_gradient.tres" id="12_5kva4"]
 [ext_resource type="PackedScene" uid="uid://b4jxtlyw5rb8o" path="res://src/gameplay/player/character/chambo.tscn" id="12_f2dn1"]
 [ext_resource type="Texture2D" uid="uid://cwx2m4gn17vf5" path="res://assets/ui/main menu/gradients/clouds_night_gradient.tres" id="13_2auc3"]
-[ext_resource type="Texture2D" uid="uid://dibqk6plesj4a" path="res://assets/models/characters/Chambo/mouseIconNoBG.png" id="13_oqd2e"]
 [ext_resource type="Texture2D" uid="uid://d4fc7uh24338m" path="res://assets/ui/main menu/gradients/cloud_twilight_gradient.tres" id="14_ba7qp"]
 [ext_resource type="Texture2D" uid="uid://07uowprv713g" path="res://assets/ui/main menu/gradients/cloud_noise_tex.tres" id="15_tlfe1"]
 [ext_resource type="Texture2D" uid="uid://b146ox7oemdoq" path="res://assets/ui/main menu/gradients/clouds_sunset_gradient.tres" id="16_gq7f2"]
+[ext_resource type="Texture2D" uid="uid://bloer5m1b5amq" path="res://assets/models/characters/Seraphim/Seraphim.sticker.final.PNG" id="17_5esps"]
 [ext_resource type="FontFile" uid="uid://gifu78da0orf" path="res://assets/ui/fonts/KatahdinRound.otf" id="18_2x7qr"]
 [ext_resource type="Texture2D" uid="uid://c2pph0nhhlxbe" path="res://assets/screenshot/yggdrasil.png" id="19_7nkoj"]
+[ext_resource type="Texture2D" uid="uid://cagth6s7wvund" path="res://assets/models/characters/Nyx/Nyx.sticker.final.PNG" id="19_d3cge"]
 [ext_resource type="Texture2D" uid="uid://b8o0h1ng25wpl" path="res://assets/screenshot/battleship.png" id="20_2x7qr"]
 [ext_resource type="Texture2D" uid="uid://c5qkcb5hqtvn2" path="res://assets/ui/main menu/Track Select/dreamy_yggdrasil_icon.webp" id="21_7nkoj"]
+[ext_resource type="Texture2D" uid="uid://ce48s2g0h3f3e" path="res://assets/models/characters/Chambo/Chambo.sticker.PNG" id="21_ajs64"]
 [ext_resource type="AudioStream" uid="uid://cgkxsqk1u43dq" path="res://assets/audio/music/general/Menu_Theme_V1_3.ogg" id="21_ba7qp"]
 [ext_resource type="Texture2D" uid="uid://c5w1bf4342i0w" path="res://assets/ui/main menu/Track Select/Baa_baa_battleship_icon.webp" id="22_2x7qr"]
 [ext_resource type="PackedScene" uid="uid://casijrb5yn3uj" path="res://src/ui/components/UIAudio.tscn" id="29_v0hue"]
@@ -4411,7 +4411,7 @@ offset_bottom = 100.0
 grow_horizontal = 2
 grow_vertical = 2
 offset_transform_enabled = true
-texture = ExtResource("8_5m051")
+texture = ExtResource("17_5esps")
 
 [node name="CharFrame2" parent="UILayer/CharacterSelect/VBoxContainer/CharacterPortraitMargin/CharacterPortraitHBox" unique_id=1918381952 instance=ExtResource("6_1kq2p")]
 layout_mode = 2
@@ -4434,7 +4434,7 @@ offset_right = 100.0
 offset_bottom = 100.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("10_lp5l8")
+texture = ExtResource("19_d3cge")
 
 [node name="CharFrame3" parent="UILayer/CharacterSelect/VBoxContainer/CharacterPortraitMargin/CharacterPortraitHBox" unique_id=1116421373 instance=ExtResource("6_1kq2p")]
 layout_mode = 2
@@ -4456,7 +4456,7 @@ offset_right = 100.0
 offset_bottom = 100.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("13_oqd2e")
+texture = ExtResource("21_ajs64")
 
 [node name="CharacterViewMargin" type="MarginContainer" parent="UILayer/CharacterSelect/VBoxContainer" unique_id=2033354532]
 modulate = Color(1, 1, 1, 0)
