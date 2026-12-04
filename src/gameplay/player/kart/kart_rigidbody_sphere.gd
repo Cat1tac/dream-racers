@@ -85,7 +85,7 @@ var top_speed_gross : float
 	6:{"dftSpdFactor" : 2, "dftTimeFactor" : 2, "spinSpdFactor" : 1.0, "spinTimeFactor" : 1.0}}
 var boost_time_adjust : float # will be state adjustable
 
-const FOV_DAMPING = 0.5 #how much speed mode affects fov change when the player boosts
+const FOV_DAMPING = 1 #how much speed mode affects fov change when the player boosts
 						# 1 = all speed modes uniform, 0 = no damping
 
 @export var boost_level_speed_time : Dictionary[BOOST_LEVEL, Dictionary] = {
