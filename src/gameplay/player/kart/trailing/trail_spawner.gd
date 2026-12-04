@@ -2,7 +2,6 @@ class_name Trail_Spawner extends Node3D
 
 const TRAIL_OBJECT_SCENE : PackedScene = preload(ScenePaths.PLAYER.trail_object)
 
-
 @export var player : Player
 @export var timer_max : float = 0.2
 var timer_increment : float
