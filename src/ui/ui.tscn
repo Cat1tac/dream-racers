@@ -4106,7 +4106,6 @@ text = "Press START/SPACE"
 
 [node name="MainMenu" type="Control" parent="UILayer" unique_id=426220796 node_paths=PackedStringArray("ui_root", "transition_animations", "next_state", "previous_state")]
 unique_name_in_owner = true
-visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -4132,6 +4131,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 4
 metadata/_edit_lock_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -4236,7 +4236,7 @@ stretch_mode = 4
 layout_mode = 2
 size_flags_vertical = 10
 offset_transform_enabled = true
-offset_transform_position_ratio = Vector2(0, -0.0070479214)
+offset_transform_position_ratio = Vector2(0, -1)
 theme_override_constants/margin_bottom = 80
 
 [node name="ButtonHBox" type="HBoxContainer" parent="UILayer/MainMenu/VBoxContainer/ButtonMargin" unique_id=423159487]
@@ -4293,6 +4293,7 @@ theme_override_styles/focus = SubResource("StyleBoxTexture_3nvdw")
 text = "Exit"
 
 [node name="CharacterMargin" type="MarginContainer" parent="UILayer/MainMenu/VBoxContainer" unique_id=1372258437]
+visible = false
 layout_mode = 2
 size_flags_vertical = 8
 theme_override_constants/margin_bottom = -25
