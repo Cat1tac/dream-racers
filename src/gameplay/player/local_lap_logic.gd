@@ -60,12 +60,12 @@ func add_checkpoint(checkpoint: Checkpoint) -> void:
 	
 	var _next_key_checkpoint : Checkpoint = key_checkpoints[key_checkpoints_passed.size()] # This is the value that we are looking for
 	
-	print("Comparing recieved ID: " + str(checkpoint) + "to the required ID: " + str(_next_key_checkpoint))
+	#print("Comparing recieved ID: " + str(checkpoint) + "to the required ID: " + str(_next_key_checkpoint))
 	if checkpoint == _next_key_checkpoint:
 		key_checkpoints_passed.append(checkpoint)
-		print("LocalLapLogic: Checkpoint #" + str(key_checkpoints_passed.size()) + " was crossed.")
-	else:
-		print("LocalLapLogic: Checkpoint ID: " + str(checkpoint) + " is not a valid checkpoint.")
+		#print("LocalLapLogic: Checkpoint #" + str(key_checkpoints_passed.size()) + " was crossed.")
+	#else:
+		#print("LocalLapLogic: Checkpoint ID: " + str(checkpoint) + " is not a valid checkpoint.")
 
 func add_cpu_zone(zone: CPUArea) -> void:
 	check_passed.emit(zone, parent.playerId)

@@ -2,14 +2,14 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blmhe8xwxvnib"
+uid="uid://b663i1nm07mvu"
 path.s3tc="res://.godot/imported/battleship_MetalPlates004_4K-JPG_NormalGL.jpg-db4bdf854eb5341080c2842d4db15702.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "8b682e2eabf326d7700e784246039fe0"
+"md5": "24e0808c6891a9260790a8f33a8504d0"
 }
 
 [deps]

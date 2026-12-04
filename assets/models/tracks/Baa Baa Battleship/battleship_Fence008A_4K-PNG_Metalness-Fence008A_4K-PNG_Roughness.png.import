@@ -2,14 +2,14 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgh7rye5ef5jl"
+uid="uid://c0cglem7qsnjw"
 path.s3tc="res://.godot/imported/battleship_Fence008A_4K-PNG_Metalness-Fence008A_4K-PNG_Roughness.png-b6caf79baa717dc7507d4a9ce5177e84.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "1c74810f67ad8eb2ce405ab55d820e38"
+"md5": "9d7729998d57b920daddb3b0f9e7180a"
 }
 
 [deps]

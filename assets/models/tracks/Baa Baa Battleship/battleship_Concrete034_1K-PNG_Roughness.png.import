@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsyqjo0asuq5c"
-path.s3tc="res://.godot/imported/battleship_MetalPlates004_4K-JPG_Metalness_19.png-1014120c6a5c77c02db471e83d10479f.s3tc.ctex"
+uid="uid://wkny6knu0to6"
+path.s3tc="res://.godot/imported/battleship_Concrete034_1K-PNG_Roughness.png-1be773dfc2fa936ba224b037cca636ec.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "a11a15c4cb116e7713c3d96bb62bc449"
+"md5": "44f52361a829d1eaeefca469c9fbd51d"
 }
 
 [deps]
 
-source_file="res://assets/models/tracks/Baa Baa Battleship/battleship_MetalPlates004_4K-JPG_Metalness_19.png"
-dest_files=["res://.godot/imported/battleship_MetalPlates004_4K-JPG_Metalness_19.png-1014120c6a5c77c02db471e83d10479f.s3tc.ctex"]
+source_file="res://assets/models/tracks/Baa Baa Battleship/battleship_Concrete034_1K-PNG_Roughness.png"
+dest_files=["res://.godot/imported/battleship_Concrete034_1K-PNG_Roughness.png-1be773dfc2fa936ba224b037cca636ec.s3tc.ctex"]
 
 [params]
 

@@ -12,7 +12,8 @@ class_name Model extends Node3D
 
 enum STATE {
 	IN_RACE,
-	IN_CHARACTER_SELECT
+	IN_CHARACTER_SELECT,
+	HIT
 } 
 
 @export var current_state : STATE
@@ -45,7 +46,6 @@ func _process(_delta: float) -> void:
 			_handle_in_character_select_logic()
 		STATE.IN_RACE:
 			_handle_in_race_logic(_delta)
-	
 			
 func _reset_tween() -> void:
 	if tween:
@@ -68,8 +68,9 @@ func _handle_in_race_logic(_delta : float) -> void:
 	pass
 	#
 func do_trick_anim() -> void:
+	if current_state == STATE.HIT:
+		return
 	_reset_tween()
-	
 	if spinning:
 		var num_spins : float = container.rotation.y / TAU
 		var one_spin : float = num_spins - floor(num_spins)
@@ -86,7 +87,7 @@ func do_trick_anim() -> void:
 	tricking = false
 	
 func do_spin_anim(duration : float) -> void:
-	if spinning:
+	if spinning or current_state == STATE.HIT:
 		return
 	spinning = true
 	_reset_tween()
@@ -96,6 +97,8 @@ func do_spin_anim(duration : float) -> void:
 	container.rotation = Vector3.ZERO
 	
 func do_spin_stop_anim(duration : float) -> void:
+	if current_state == STATE.HIT:
+		return
 	spinning = false
 	_reset_tween()
 	var num_spins : float = container.rotation.y / TAU
@@ -116,6 +119,9 @@ func do_grow_anim(end_scale : Vector3) -> void:
 	tween.tween_property(kart, "scale", kart_model_scale, 0.3)
 	
 func do_spin_hit_anim(direction : float) -> void:
+	current_state = STATE.HIT
+	spinning = false
+	tricking = false
 	container.rotation = Vector3.ZERO
 	_reset_tween()
 	tween.tween_method(func(current_rotation : Vector3) -> void:
@@ -123,8 +129,12 @@ func do_spin_hit_anim(direction : float) -> void:
 		container.rotation, 
 		container.rotation + (Vector3.FORWARD * direction * (PI/4)), 0.4).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT) 
 	tween.tween_property(container, "rotation", Vector3.ZERO, 0.6).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_IN_OUT) 
+	current_state = STATE.IN_RACE
 	
 func do_squashed_anim(_duration : float) -> void:
+	current_state = STATE.HIT
+	spinning = false
+	tricking = false
 	_reset_tween()
 	tween.tween_property(container, "scale", Vector3(1, 0.1, 1), 0.05)
 	await get_tree().create_timer(0.5).timeout
@@ -135,8 +145,12 @@ func do_squashed_anim(_duration : float) -> void:
 	await tween.finished
 	_reset_tween()
 	tween.tween_property(container, "scale", Vector3(1, 1, 1), 0.1)
+	current_state = STATE.IN_RACE
 
 func do_shake_anim(duration : float) -> void:
+	current_state = STATE.HIT
+	spinning = false
+	tricking = false
 	container.rotation = Vector3.ZERO
 	_reset_tween()
 	tween.tween_property(container, "rotation", container.rotation + Vector3.UP * (PI/3), duration * 0.2)
@@ -144,8 +158,12 @@ func do_shake_anim(duration : float) -> void:
 	tween.tween_property(container, "rotation", container.rotation + Vector3.UP * (PI/5), duration * 0.2)
 	tween.tween_property(container, "rotation", container.rotation + Vector3.UP * -(PI/5), duration * 0.2)
 	tween.tween_property(container, "rotation", Vector3.ZERO, 0.8).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	current_state = STATE.IN_RACE
 
 func do_explosion_anim(_duration : float) -> void:
+	current_state = STATE.HIT
+	spinning = false
+	tricking = false
 	container.rotation = Vector3.ZERO
 	_reset_tween()
 	# Sends it up
@@ -167,6 +185,8 @@ func do_explosion_anim(_duration : float) -> void:
 	tween.tween_property(container, "rotation", container.rotation + Vector3.RIGHT * (PI/10), 0.15)
 	tween.tween_property(container, "rotation", container.rotation + Vector3.RIGHT * -(PI/11), 0.15)
 	tween.tween_property(container, "rotation", Vector3.ZERO, 0.8).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	print("rnu")
+	current_state = STATE.IN_RACE
 	
 func set_kart_rotation(current_rotation : Vector3) -> void:
 	kart.rotation = current_rotation

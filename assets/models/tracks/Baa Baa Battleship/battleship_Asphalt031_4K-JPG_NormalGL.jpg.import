@@ -2,14 +2,14 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnvge4xuv6o3g"
+uid="uid://c1wywcprv2fjt"
 path.s3tc="res://.godot/imported/battleship_Asphalt031_4K-JPG_NormalGL.jpg-9fbaea6d706344cf20a4923126a52d40.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "a124e12345fd3af6bd2057d714a07621"
+"md5": "6a80ff93fba754b769e2ef7e787c0c85"
 }
 
 [deps]

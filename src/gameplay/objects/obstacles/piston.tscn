@@ -10,6 +10,9 @@ size = Vector3(10.055, 2.799, 10.098)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lta63"]
 albedo_texture = ExtResource("3_yw1y8")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_yw1y8"]
+size = Vector3(11, 2.799, 11)
+
 [node name="Piston" type="Node3D" unique_id=1628751673]
 script = ExtResource("1_y6gc5")
 
@@ -32,12 +35,13 @@ material_override = SubResource("StandardMaterial3D_lta63")
 
 [node name="ShapeCast3D" type="ShapeCast3D" parent="." unique_id=775449481]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3.6296844, 0)
-shape = SubResource("BoxShape3D_crods")
+shape = SubResource("BoxShape3D_yw1y8")
 collision_mask = 64
 collide_with_areas = true
 collide_with_bodies = false
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="area_entered" from="SlamBox" to="." method="_on_slam_box_area_entered"]
+[connection signal="area_exited" from="SlamBox" to="." method="_on_slam_box_area_exited"]
 
 [editable path="piston"]

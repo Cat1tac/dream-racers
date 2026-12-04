@@ -5,7 +5,6 @@ var scores_array: Array[float]
 
 func _ready() -> void:
 	var number_of_players : int = GameManager.player_list.size()
-
 	Events.on_race_over.connect(_sort_by_time)
 
 ## for dynamic placement
@@ -44,10 +43,15 @@ func _sort_by_time() -> void:
 	
 	scores_array.sort()
 	
+	var final_placement : Array[PlayerDefinition]
+	final_placement.resize(scores_array.size())
+	
 	for player in GameManager.player_list:
 		var time : float = player_scores[player.id]
 		var placement_index : int = scores_array.find(time)
-		Events.on_final_placement.emit(player.id, placement_index)
+		final_placement[placement_index] = player
+		
 		print("player_id: " + str(player.id) + " at placement_index: " + str(placement_index))
+	Events.on_final_placement.emit(final_placement)
 	
 	scores_array.clear()

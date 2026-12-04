@@ -118,7 +118,7 @@ func fill_cpus(max_players: int) -> void:
 	for i in range(max_players - players_connected):
 		var _char_id : int = randi_range(0,2)
 		var new_cpu : PlayerDefinition = PlayerDefinition.new()
-		new_cpu.id = i + 1
+		new_cpu.id = player_list.size()
 		match _char_id: # Randomize cpu characters
 			0:
 				new_cpu.selected_character = SelectedCharacter.SERAPHIM

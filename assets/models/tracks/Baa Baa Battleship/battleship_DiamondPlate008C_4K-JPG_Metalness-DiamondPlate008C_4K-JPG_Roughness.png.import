@@ -2,14 +2,14 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://60l0r75ciau4"
+uid="uid://drub4irkd7oqn"
 path.s3tc="res://.godot/imported/battleship_DiamondPlate008C_4K-JPG_Metalness-DiamondPlate008C_4K-JPG_Roughness.png-7ef3048c9157216d0efece0a1d00e29b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "498e23c82ca78a4bcd7ba88e5243b6fc"
+"md5": "ab0b2d4302f691199ab052eeb9de155b"
 }
 
 [deps]

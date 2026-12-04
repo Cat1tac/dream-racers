@@ -28,15 +28,15 @@ func _ready() -> void:
 #endregion
 
 ## creates a player panel with the selected character and sorts into placement_index
-func _create_new_player_panel(player_id: int, placement_index : int) -> void:
-	var player_panel_instance: PlayerPanel = player_panel.instantiate()
-	players_v_box.add_child(player_panel_instance)
-	players_v_box.move_child(player_panel_instance, placement_index)
-	player_panel_instance.set_character_name(GameManager.player_list[player_id].selected_character)
-	player_panel_instance.player_id = player_id
-	player_panel_instance.update_timer()
-	player_panel_instance.set_placement_number(placement_index)
-	player_panel_array.append(player_panel_instance)
+func _create_new_player_panel(placements : Array[PlayerDefinition]) -> void:
+	for player : PlayerDefinition in placements:
+		var player_panel_instance: PlayerPanel = player_panel.instantiate()
+		players_v_box.add_child(player_panel_instance)
+		player_panel_instance.set_character_name(player.selected_character)
+		player_panel_instance.player_id = player.id
+		player_panel_instance.update_timer()
+		player_panel_instance.set_placement_number(placements.find(player))
+		player_panel_array.append(player_panel_instance)
 
 #region Tweens
 func show_results_screen() -> void:

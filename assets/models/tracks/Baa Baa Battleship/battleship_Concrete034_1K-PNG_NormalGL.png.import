@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b8h0k45vr8121"
-path.s3tc="res://.godot/imported/battleship_Road015C_4K-JPG_Roughness.png-1cfc9d4a1eef4953d72262093b69e9cf.s3tc.ctex"
+uid="uid://burn8u3svh4x8"
+path.s3tc="res://.godot/imported/battleship_Concrete034_1K-PNG_NormalGL.png-98f3e5a5a88450277e0ae685d49cc473.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "aaed4bc4496659e999977862047abdd3"
+"md5": "a77527e95cb4ecbe30d34e4bb8ef1fb4"
 }
 
 [deps]
 
-source_file="res://assets/models/tracks/Baa Baa Battleship/battleship_Road015C_4K-JPG_Roughness.png"
-dest_files=["res://.godot/imported/battleship_Road015C_4K-JPG_Roughness.png-1cfc9d4a1eef4953d72262093b69e9cf.s3tc.ctex"]
+source_file="res://assets/models/tracks/Baa Baa Battleship/battleship_Concrete034_1K-PNG_NormalGL.png"
+dest_files=["res://.godot/imported/battleship_Concrete034_1K-PNG_NormalGL.png-98f3e5a5a88450277e0ae685d49cc473.s3tc.ctex"]
 
 [params]
 
@@ -25,12 +25,12 @@ compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=1
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=0
-roughness/src_normal=""
+roughness/mode=1
+roughness/src_normal="res://assets/models/tracks/Baa Baa Battleship/battleship_Concrete034_1K-PNG_NormalGL.png"
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2

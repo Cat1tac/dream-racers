@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://bved20q18x474"]
 
 [ext_resource type="Script" uid="uid://cprhmbxvp1y2i" path="res://src/tracks/track.gd" id="1_hgstr"]
-[ext_resource type="PackedScene" uid="uid://f1m11f0608mt" path="res://assets/models/tracks/Baa Baa Battleship/battleship.glb" id="2_yg7te"]
+[ext_resource type="PackedScene" uid="uid://do11csxk5ynwd" path="res://assets/models/tracks/Baa Baa Battleship/battleship.glb" id="2_yg7te"]
+[ext_resource type="Shader" uid="uid://baof4rgoq1y48" path="res://src/tracks/baa baa battleship/lava.gdshader" id="3_a1lso"]
 [ext_resource type="Script" uid="uid://dfauwcrapsycj" path="res://src/tracks/lap_logic.gd" id="4_ey2j6"]
+[ext_resource type="Texture2D" uid="uid://clcl21xxo3vgk" path="res://assets/models/tracks/Baa Baa Battleship/Lava004_1K-PNG_Displacement.png" id="4_jode2"]
 [ext_resource type="PackedScene" uid="uid://h5g28721p4cg" path="res://src/gameplay/objects/checkpoint.tscn" id="5_nb2ps"]
 [ext_resource type="PackedScene" uid="uid://dkvtoebjwffgy" path="res://src/gameplay/objects/cpu_area.tscn" id="6_5bsj2"]
 [ext_resource type="PackedScene" uid="uid://ors18lntsr0j" path="res://src/gameplay/objects/obstacles/burner.tscn" id="6_nb2ps"]
@@ -23,8 +25,29 @@
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u5ms0"]
 albedo_color = Color(0.7666196, 0.76661956, 0.76661956, 1)
 
+[sub_resource type="Gradient" id="Gradient_a1lso"]
+colors = PackedColorArray(0.119886674, 0.28, 0.0756, 1, 0.6181667, 1, 0.20999998, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_8yolt"]
+gradient = SubResource("Gradient_a1lso")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hvvfl"]
+render_priority = 0
+shader = ExtResource("3_a1lso")
+shader_parameter/noise_tex = ExtResource("4_jode2")
+shader_parameter/color = SubResource("GradientTexture1D_8yolt")
+shader_parameter/scale = -5.465
+shader_parameter/displacement = 2.96
+shader_parameter/speed = Vector2(1.01, 0.975)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_wlink"]
 size = Vector3(1, 30.63373, 61.588356)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a1lso"]
+size = Vector3(0.155, 11.35, 22.885)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jode2"]
+size = Vector3(0.155, 18.065, 35.285)
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_0o1tg"]
 height = 13.0
@@ -99,280 +122,6 @@ shader_parameter/cloud_thickness = 20.61600097600012
 [sub_resource type="PlaneMesh" id="PlaneMesh_uujsa"]
 subdivide_width = 100
 subdivide_depth = 100
-
-[sub_resource type="Shader" id="Shader_yg7te"]
-code = "shader_type spatial;
-render_mode blend_mix, depth_draw_opaque, depth_test_default, cull_back, diffuse_lambert, specular_schlick_ggx, unshaded;
-
-
-// Varyings
-varying float var_cloud_texture;
-varying float var_max_noise_val;
-
-uniform vec2 Speed_1 = vec2(-0.010000, 0.015000);
-uniform sampler2D Cloud_Noise_1;
-uniform float noise_multiplier : hint_range(0.00999999977648, 10.0) = 0.10000000149012;
-uniform vec2 Speed_2 = vec2(-0.010000, 0.015000);
-uniform sampler2D Cloud_Noise_2;
-uniform vec4 scatter_color : source_color = vec4(0.816633, 0.911976, 0.929008, 1.000000);
-uniform vec4 base_color : source_color = vec4(0.925353, 0.925353, 0.925353, 1.000000);
-uniform float cloud_transparency_threshold : hint_range(0.0, 1.0) = 0.10000000149012;
-uniform float transparency_multiplier = 1.0;
-uniform float cloud_thickness : hint_range(0.10000000149012, 100.0) = 5.0;
-uniform sampler2D depth_tex_frg_30 : hint_depth_texture;
-
-
-
-void vertex() {
-// Input:11
-	vec3 n_out11p0 = VERTEX;
-
-
-// Input:13
-	vec3 n_out13p0 = NORMAL;
-
-
-// Vector2Parameter:3
-	vec2 n_out3p0 = Speed_1;
-
-
-// Input:2
-	float n_out2p0 = TIME;
-
-
-// VectorOp:5
-	vec3 n_out5p0 = vec3(n_out3p0, 0.0) * vec3(n_out2p0);
-
-
-// Input:4
-	vec2 n_out4p0 = UV;
-
-
-// VectorOp:6
-	vec3 n_out6p0 = n_out5p0 + vec3(n_out4p0, 0.0);
-
-
-	vec4 n_out7p0;
-// Texture2D:7
-	n_out7p0 = texture(Cloud_Noise_1, vec2(n_out6p0.xy));
-
-
-	vec3 n_out37p0;
-// Remap:37
-	vec3 n_in37p1 = vec3(0.00000, 0.00000, 0.00000);
-	vec3 n_in37p2 = vec3(1.00000, 1.00000, 1.00000);
-	vec3 n_in37p3 = vec3(0.00000, -1.00000, 0.00000);
-	vec3 n_in37p4 = vec3(1.00000, 1.00000, 1.00000);
-	{
-		vec3 __input_range = n_in37p2 - n_in37p1;
-		vec3 __output_range = n_in37p4 - n_in37p3;
-		n_out37p0 = n_in37p3 + __output_range * ((vec3(n_out7p0.xyz) - n_in37p1) / __input_range);
-	}
-
-
-// FloatParameter:16
-	float n_out16p0 = noise_multiplier;
-
-
-// VectorOp:14
-	vec3 n_out14p0 = n_out37p0 * vec3(n_out16p0);
-
-
-// Vector2Parameter:18
-	vec2 n_out18p0 = Speed_2;
-
-
-// Input:17
-	float n_out17p0 = TIME;
-
-
-// VectorOp:20
-	vec3 n_out20p0 = vec3(n_out18p0, 0.0) * vec3(n_out17p0);
-
-
-// Input:19
-	vec2 n_out19p0 = UV;
-
-
-// VectorOp:21
-	vec3 n_out21p0 = n_out20p0 + vec3(n_out19p0, 0.0);
-
-
-	vec4 n_out31p0;
-// Texture2D:31
-	n_out31p0 = texture(Cloud_Noise_2, vec2(n_out21p0.xy));
-
-
-	vec3 n_out38p0;
-// Remap:38
-	vec3 n_in38p1 = vec3(0.00000, 0.00000, 0.00000);
-	vec3 n_in38p2 = vec3(1.00000, 1.00000, 1.00000);
-	vec3 n_in38p3 = vec3(0.00000, -1.00000, 0.00000);
-	vec3 n_in38p4 = vec3(1.00000, 1.00000, 1.00000);
-	{
-		vec3 __input_range = n_in38p2 - n_in38p1;
-		vec3 __output_range = n_in38p4 - n_in38p3;
-		n_out38p0 = n_in38p3 + __output_range * ((vec3(n_out31p0.xyz) - n_in38p1) / __input_range);
-	}
-
-
-// VectorOp:28
-	vec3 n_out28p0 = vec3(n_out16p0) * n_out38p0;
-
-
-// VectorOp:33
-	vec3 n_out33p0 = n_out14p0 + n_out28p0;
-
-
-// VectorOp:40
-	vec3 n_in40p1 = vec3(2.00000, 2.00000, 2.00000);
-	vec3 n_out40p0 = n_out33p0 / n_in40p1;
-
-
-// VectorFunc:39
-	vec3 n_out39p0 = abs(n_out40p0);
-
-
-// VectorOp:34
-	vec3 n_out34p0 = n_out13p0 * n_out39p0;
-
-
-// VectorOp:35
-	vec3 n_out35p0 = n_out11p0 + n_out34p0;
-
-
-// Output:0
-	VERTEX = n_out35p0;
-
-
-// VectorDecompose:41
-	float n_out41p0 = n_out39p0.x;
-	float n_out41p1 = n_out39p0.y;
-	float n_out41p2 = n_out39p0.z;
-
-
-// VaryingSetter:36
-	var_cloud_texture = n_out41p1;
-
-
-// VaryingSetter:42
-	var_max_noise_val = n_out16p0;
-
-
-}
-
-void fragment() {
-// ColorParameter:7
-	vec4 n_out7p0 = scatter_color;
-
-
-// ColorParameter:8
-	vec4 n_out8p0 = base_color;
-
-
-// VaryingGetter:22
-	float n_out22p0 = var_cloud_texture;
-
-
-// VaryingGetter:29
-	float n_out29p0 = var_max_noise_val;
-
-
-	float n_out28p0;
-// Remap:28
-	float n_in28p1 = 0.00000;
-	float n_in28p3 = 0.00000;
-	float n_in28p4 = 1.00000;
-	{
-		float __input_range = n_out29p0 - n_in28p1;
-		float __output_range = n_in28p4 - n_in28p3;
-		n_out28p0 = n_in28p3 + __output_range * ((n_out22p0 - n_in28p1) / __input_range);
-	}
-
-
-// Mix:23
-	vec3 n_out23p0 = mix(vec3(n_out7p0.xyz), vec3(n_out8p0.xyz), vec3(n_out28p0));
-
-
-// FloatParameter:27
-	float n_out27p0 = cloud_transparency_threshold;
-
-
-// FloatOp:26
-	float n_out26p0 = n_out28p0 + n_out27p0;
-
-
-// FloatParameter:25
-	float n_out25p0 = transparency_multiplier;
-
-
-// FloatOp:24
-	float n_out24p0 = n_out26p0 * n_out25p0;
-
-
-// FloatParameter:31
-	float n_out31p0 = cloud_thickness;
-
-
-	float n_out30p0;
-// ProximityFade:30
-	{
-		float __depth_tex = texture(depth_tex_frg_30, SCREEN_UV).r;
-		vec4 __depth_world_pos = INV_PROJECTION_MATRIX * vec4(SCREEN_UV * 2.0 - 1.0, __depth_tex, 1.0);
-		__depth_world_pos.xyz /= __depth_world_pos.w;
-		n_out30p0 = clamp(1.0 - smoothstep(__depth_world_pos.z + n_out31p0, __depth_world_pos.z, VERTEX.z), 0.0, 1.0);
-	}
-
-
-// FloatOp:32
-	float n_out32p0 = n_out24p0 * n_out30p0;
-
-
-// Output:0
-	ALBEDO = n_out23p0;
-	ALPHA = n_out32p0;
-
-
-}"
-
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_on4u4"]
-frequency = 0.0156
-fractal_octaves = 10
-fractal_lacunarity = 6.96
-fractal_gain = 0.735
-fractal_weighted_strength = 1.0
-
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_kggcj"]
-noise = SubResource("FastNoiseLite_on4u4")
-seamless = true
-seamless_blend_skirt = 0.343
-
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_s6wkr"]
-noise_type = 2
-frequency = 0.013
-fractal_octaves = 10
-fractal_lacunarity = 5.1
-fractal_gain = 0.455
-fractal_weighted_strength = 0.5
-cellular_distance_function = 1
-
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_uot37"]
-noise = SubResource("FastNoiseLite_s6wkr")
-seamless = true
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_hvvfl"]
-render_priority = 0
-shader = SubResource("Shader_yg7te")
-shader_parameter/Speed_1 = Vector2(-0.1, 0.29)
-shader_parameter/Cloud_Noise_1 = SubResource("NoiseTexture2D_kggcj")
-shader_parameter/noise_multiplier = 0.21800000965648
-shader_parameter/Speed_2 = Vector2(0.135, -0.27)
-shader_parameter/Cloud_Noise_2 = SubResource("NoiseTexture2D_uot37")
-shader_parameter/scatter_color = Color(0.6500001, 1, 0, 1)
-shader_parameter/base_color = Color(0.75, 1, 0, 1)
-shader_parameter/cloud_transparency_threshold = 1.0
-shader_parameter/transparency_multiplier = 0.26
-shader_parameter/cloud_thickness = 0.10000000149012
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_expqt"]
 subdivide_width = 500
@@ -450,22 +199,25 @@ willCountdown = true
 
 [node name="battleship" parent="." unique_id=1332841673 instance=ExtResource("2_yg7te")]
 
-[node name="Ship_Body" parent="battleship" index="0" unique_id=1133058224]
-surface_material_override/0 = SubResource("StandardMaterial3D_u5ms0")
-
-[node name="Track" parent="battleship" index="1" unique_id=1228288337]
+[node name="Track" parent="battleship" index="0" unique_id=1151537924]
 layers = 5
 
-[node name="Castle_col" parent="battleship" index="3" unique_id=419558383]
+[node name="Ship_inside_walls_col" parent="battleship" index="3" unique_id=296527093]
 collision_layer = 4
 
-[node name="Ship_Body_col" parent="battleship" index="4" unique_id=1780889319]
+[node name="Ship_Body" parent="battleship" index="4" unique_id=111982909]
+surface_material_override/0 = SubResource("StandardMaterial3D_u5ms0")
+
+[node name="FireBase" parent="battleship" index="5" unique_id=518090308]
+material_override = SubResource("ShaderMaterial_hvvfl")
+
+[node name="Castle_col" parent="battleship" index="7" unique_id=465047582]
 collision_layer = 4
 
-[node name="Ship_inside_walls_col" parent="battleship" index="6" unique_id=979873048]
+[node name="Ship_Body_col" parent="battleship" index="8" unique_id=812528282]
 collision_layer = 4
 
-[node name="Track_col" parent="battleship" index="7" unique_id=76130494]
+[node name="Track_col" parent="battleship" index="9" unique_id=108101512]
 collision_layer = 2
 
 [node name="Spawns" type="Node3D" parent="." unique_id=114101200]
@@ -672,6 +424,10 @@ is_split_path = true
 transform = Transform3D(0.0034177992, 0, -0.99999416, 0, 1, 0, 0.99999416, 0, 0.0034177992, -265.79245, 59.66235, 18.990547)
 is_key_checkpoint = true
 
+[node name="CollisionShape3D" parent="LapLogic/Checkpoints/Checkpoint44" index="0" unique_id=445533381]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -4.656613e-09, 0.49, -20.943907)
+shape = SubResource("BoxShape3D_a1lso")
+
 [node name="Checkpoint45" parent="LapLogic/Checkpoints" unique_id=1510820903 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.0032823212, 0.0009527432, -0.99999416, -0.27875924, 0.960361, 0, 0.9603554, 0.27875763, 0.0034177992, -265.63632, 53.74027, 64.66829)
 
@@ -682,12 +438,15 @@ transform = Transform3D(0.003282316, 0.2548544, -0.96697384, -0.27875924, 0.9288
 transform = Transform3D(0.62614614, 0.39960688, -0.66951853, -0.3703177, 0.9080653, 0.19565731, 0.6861528, 0.12542452, 0.71656334, -256.01273, 31.855934, 138.26735)
 is_key_checkpoint = true
 
+[node name="CollisionShape3D" parent="LapLogic/Checkpoints/Checkpoint47" index="0" unique_id=445533381]
+transform = Transform3D(5, 0, 0, 0, 4.9014397, -0.98787117, 0, 0.98787117, 4.9014397, -2.3841858e-06, 15.624163, -54.82006)
+shape = SubResource("BoxShape3D_jode2")
+
 [node name="Checkpoint48" parent="LapLogic/Checkpoints" unique_id=980197183 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.9571891, 0.28840277, -0.02475065, -0.28945658, 0.9531015, -0.088385105, -0.0019005537, 0.09176548, 0.99577874, -219.62276, 18.584694, 149.74364)
 
 [node name="Checkpoint49" parent="LapLogic/Checkpoints" unique_id=551625289 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.99858814, -0.045792848, -0.02691243, 0.044640977, 0.9981218, -0.04194798, 0.028782872, 0.040687338, 0.9987572, -168.27957, 6.1494694, 141.14471)
-is_key_checkpoint = true
 
 [node name="Checkpoint50" parent="LapLogic/Checkpoints" unique_id=1725275588 instance=ExtResource("5_nb2ps")]
 transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.9999999, -114.33442, 2.7048216, 137.5922)
@@ -940,12 +699,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -239.78476, 56.11686, -86.733
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -289.7907, 56.24334, -86.73304)
 
 [node name="Cannon Explosion7" parent="Obstacles/Cannon Manager" unique_id=463170517 instance=ExtResource("8_86h7a")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.115143, 0.927845, 126.93611)
-full_scale = 30.0
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.27904, 0.927845, 131.48608)
+full_scale = 25.0
 
 [node name="Cannon Explosion8" parent="Obstacles/Cannon Manager" unique_id=1440237154 instance=ExtResource("8_86h7a")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.30878, 0.6407013, 153.74773)
-full_scale = 30.0
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -86.55374, 0.6407013, 148.52368)
+full_scale = 25.0
 
 [node name="Pistons" type="Node3D" parent="Obstacles" unique_id=522171679]
 
@@ -985,7 +744,7 @@ always_on = true
 [node name="CollisionShape3D" parent="Obstacles/Burners/Burner3/FlameBox" parent_id_path=PackedInt32Array(977023878, 1759877824) index="0" unique_id=1340658995]
 transform = Transform3D(2, -5.9604645e-08, 0, 5.9604645e-08, 2, 0, 0, -3.7252903e-09, 2, -0.1335144, 0.28173828, -10.507408)
 
-[node name="Flame" parent="Obstacles/Burners/Burner3/burner" parent_id_path=PackedInt32Array(977023878, 910642151) index="1" unique_id=666464500]
+[node name="Flame" parent="Obstacles/Burners/Burner3/burner" parent_id_path=PackedInt32Array(977023878, 910642151) index="1" unique_id=90975128]
 transform = Transform3D(1, -2.9802322e-08, 0, 2.9802322e-08, 1, 0, 0, -1.8626451e-09, 1, 0, 0, 0)
 
 [node name="SpotLight3D" parent="Obstacles/Burners/Burner3" index="3" unique_id=790235135]
@@ -998,7 +757,7 @@ spot_angle = 54.88
 transform = Transform3D(0.7585542, 0.64872897, 0.06121351, 0.030709842, 0.058245502, -0.9978301, -0.6508866, 0.7587876, 0.024259984, -269.15305, 19.890285, -369.68292)
 always_on = true
 
-[node name="Flame" parent="Obstacles/Burners/Burner4/burner" parent_id_path=PackedInt32Array(1967368030, 910642151) index="1" unique_id=666464500]
+[node name="Flame" parent="Obstacles/Burners/Burner4/burner" parent_id_path=PackedInt32Array(1967368030, 910642151) index="1" unique_id=90975128]
 transform = Transform3D(1, -2.9802322e-08, 0, 2.9802322e-08, 1, 0, 0, -1.8626451e-09, 1, 0, 0, 0)
 
 [node name="SpotLight3D" parent="Obstacles/Burners/Burner4" index="3" unique_id=790235135]
@@ -1011,7 +770,7 @@ spot_angle = 54.88
 transform = Transform3D(0.7585014, 0.6513228, -0.021332394, -0.0319879, 0.004516228, -0.99947834, -0.6508866, 0.7587876, 0.024259984, -316.02948, 30.919582, -282.50034)
 always_on = true
 
-[node name="Flame" parent="Obstacles/Burners/Burner5/burner" parent_id_path=PackedInt32Array(532866762, 910642151) index="1" unique_id=666464500]
+[node name="Flame" parent="Obstacles/Burners/Burner5/burner" parent_id_path=PackedInt32Array(532866762, 910642151) index="1" unique_id=90975128]
 transform = Transform3D(1, -2.9802322e-08, 0, 2.9802322e-08, 1, 0, 0, -1.8626451e-09, 1, 0, 0, 0)
 
 [node name="SpotLight3D" parent="Obstacles/Burners/Burner5" index="3" unique_id=790235135]
@@ -1097,10 +856,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -251.7449, 56.073883, -28.492
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -274.80713, 56.073883, -28.49257)
 
 [node name="Mini Energy18" parent="Objects/Mini Energy" unique_id=2046595340 instance=ExtResource("10_a5x2r")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -57.467903, 0.9504509, 148.53726)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -86.48953, 3.980095, 148.53726)
 
 [node name="Mini Energy19" parent="Objects/Mini Energy" unique_id=857431572 instance=ExtResource("10_a5x2r")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.08541, 0.714766, 132.75577)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.57589, 4.3883796, 132.75577)
 
 [node name="Big Energy" type="Node3D" parent="Objects" unique_id=301700917]
 
@@ -2176,6 +1935,8 @@ parameters/looping = true
 [editable path="LapLogic/Checkpoints/Checkpoint17"]
 [editable path="LapLogic/Checkpoints/Checkpoint42"]
 [editable path="LapLogic/Checkpoints/Checkpoint43"]
+[editable path="LapLogic/Checkpoints/Checkpoint44"]
+[editable path="LapLogic/Checkpoints/Checkpoint47"]
 [editable path="LapLogic/CPUPath/cpuArea9"]
 [editable path="LapLogic/CPUPath/cpuArea13"]
 [editable path="LapLogic/CPUPath/cpuArea20"]

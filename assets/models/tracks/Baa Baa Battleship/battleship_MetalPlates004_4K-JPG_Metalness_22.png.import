@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2g5amxp40e4b"
-path.s3tc="res://.godot/imported/battleship_Road015C_4K-JPG_Color-Road015C_4K-JPG_Roughness.png-40b3a8d04f53043504342e90f78730ee.s3tc.ctex"
+uid="uid://r50pnqkfgcvp"
+path.s3tc="res://.godot/imported/battleship_MetalPlates004_4K-JPG_Metalness_22.png-edda38af168bf4530fc6c0c1bc33c906.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "da5f14e1b534a65b81061c15a18d7df9"
+"md5": "ab0b2d4302f691199ab052eeb9de155b"
 }
 
 [deps]
 
-source_file="res://assets/models/tracks/Baa Baa Battleship/battleship_Road015C_4K-JPG_Color-Road015C_4K-JPG_Roughness.png"
-dest_files=["res://.godot/imported/battleship_Road015C_4K-JPG_Color-Road015C_4K-JPG_Roughness.png-40b3a8d04f53043504342e90f78730ee.s3tc.ctex"]
+source_file="res://assets/models/tracks/Baa Baa Battleship/battleship_MetalPlates004_4K-JPG_Metalness_22.png"
+dest_files=["res://.godot/imported/battleship_MetalPlates004_4K-JPG_Metalness_22.png-edda38af168bf4530fc6c0c1bc33c906.s3tc.ctex"]
 
 [params]
 

@@ -477,6 +477,15 @@ shadow_mesh = SubResource("ArrayMesh_xp3ia")
 [sub_resource type="BoxShape3D" id="BoxShape3D_on71r"]
 size = Vector3(1, 30.63373, 61.588356)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_clfou"]
+size = Vector3(0.155, 6.53, 15.675)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_guolr"]
+size = Vector3(0.155, 6.1987305, 10)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yree7"]
+size = Vector3(0.155, 9.95998, 15.38)
+
 [node name="Dreamy Yggdrasil" type="Node3D" unique_id=2091793635 node_paths=PackedStringArray("player_spawners", "lap_logic")]
 script = ExtResource("1_ldwis")
 player_spawners = [NodePath("P1 Spawn"), NodePath("P2 Spawn"), NodePath("P3 Spawn"), NodePath("P4 Spawn")]
@@ -697,44 +706,47 @@ transform = Transform3D(-3.4767578, 0, -0.5500508, 0, 3.52, 0, 0.5500508, 0, -3.
 [node name="Arrow2" parent="Objects" unique_id=1826455058 instance=ExtResource("7_on71r")]
 transform = Transform3D(1.971086, 0.67125845, -2.3033144, -0.8650795, 2.97931, 0.1279638, 2.2377403, 0.5604906, 2.078315, 114.0841, 44.161167, 2.0620995)
 
-[node name="Arrow" parent="Objects/Arrow2" index="0" unique_id=1146367805]
+[node name="Arrow" parent="Objects/Arrow2" index="0" unique_id=1772390452]
 transform = Transform3D(0.9966793, -0.07036513, -0.040979266, 0.06639898, 0.9936163, -0.09120381, 0.047135085, 0.088179916, 0.99498904, 0, 0, 0)
 surface_material_override/0 = SubResource("StandardMaterial3D_lsb3b")
 
 [node name="DreamyYggdrasil (with Leaves)2" parent="." unique_id=1475172835 instance=ExtResource("10_5tsv1")]
 
-[node name="BG_Clouds_001" parent="DreamyYggdrasil (with Leaves)2" index="1" unique_id=1799979922]
+[node name="BG_Clouds_001" parent="DreamyYggdrasil (with Leaves)2" index="1" unique_id=617784384]
 gi_mode = 2
 surface_material_override/0 = SubResource("ShaderMaterial_exbpp")
 
-[node name="Branches" parent="DreamyYggdrasil (with Leaves)2" index="2" unique_id=458383001]
+[node name="Branches" parent="DreamyYggdrasil (with Leaves)2" index="2" unique_id=1339168550]
 cast_shadow = 0
 
-[node name="Canopy" parent="DreamyYggdrasil (with Leaves)2" index="3" unique_id=1691252459]
+[node name="Canopy" parent="DreamyYggdrasil (with Leaves)2" index="3" unique_id=491802818]
 material_override = SubResource("ShaderMaterial_6mee2")
 cast_shadow = 0
 
-[node name="Bottom_Canopy_1" parent="DreamyYggdrasil (with Leaves)2" index="4" unique_id=1145102307]
+[node name="Bottom_Canopy_1" parent="DreamyYggdrasil (with Leaves)2" index="4" unique_id=2129400497]
 material_override = SubResource("ShaderMaterial_6mee2")
 cast_shadow = 0
 
-[node name="Bottom_Canopy_2" parent="DreamyYggdrasil (with Leaves)2" index="5" unique_id=1127497625]
+[node name="Bottom_Canopy_2" parent="DreamyYggdrasil (with Leaves)2" index="5" unique_id=940591812]
 material_override = SubResource("ShaderMaterial_6mee2")
 cast_shadow = 0
 
-[node name="Road" parent="DreamyYggdrasil (with Leaves)2" index="7" unique_id=1302196222]
+[node name="Road" parent="DreamyYggdrasil (with Leaves)2" index="7" unique_id=229323793]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010043144, 0, -0.02722168)
 
-[node name="Trunk_col" parent="DreamyYggdrasil (with Leaves)2" index="9" unique_id=1208723609]
+[node name="Walls" parent="DreamyYggdrasil (with Leaves)2" index="8" unique_id=66658558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04271698, -0.100631714, 0.02917862)
+
+[node name="Trunk_col" parent="DreamyYggdrasil (with Leaves)2" index="9" unique_id=706488749]
 collision_layer = 4
 
-[node name="Walls_col" parent="DreamyYggdrasil (with Leaves)2" index="10" unique_id=1489685768]
+[node name="Walls_col" parent="DreamyYggdrasil (with Leaves)2" index="10" unique_id=956837014]
 collision_layer = 4
 
-[node name="Road_col" parent="DreamyYggdrasil (with Leaves)2" index="11" unique_id=833746646]
+[node name="Road_col" parent="DreamyYggdrasil (with Leaves)2" index="11" unique_id=320722398]
 collision_layer = 2
 
-[node name="invisible_Walls" parent="DreamyYggdrasil (with Leaves)2" index="12" unique_id=747979533]
+[node name="invisible_Walls" parent="DreamyYggdrasil (with Leaves)2" index="12" unique_id=479277554]
 collision_layer = 4
 
 [node name="Canopy2" type="MeshInstance3D" parent="DreamyYggdrasil (with Leaves)2" unique_id=1747846791]
@@ -841,6 +853,10 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 1
 transform = Transform3D(0.8733314, 0, -0.48712644, 0, 1, 0, 0.48712644, 0, 0.8733314, 71.76734, 34.092804, -142.12465)
 is_key_checkpoint = true
 
+[node name="CollisionShape3D" parent="LapLogic/Checkpoints/Checkpoint8" index="0" unique_id=445533381]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0.49, 16.13314)
+shape = SubResource("BoxShape3D_clfou")
+
 [node name="RespawnPoint" parent="LapLogic/Checkpoints/Checkpoint8" index="1" unique_id=446360075]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.5940933, 0)
 
@@ -872,6 +888,10 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 2
 [node name="Checkpoint13" parent="LapLogic/Checkpoints" unique_id=2009132943 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(-0.9999965, 0, -0.0026715547, 0, 1, 0, 0.0026715547, 0, -0.9999965, 67.760796, 58.434494, -34.058598)
 
+[node name="CollisionShape3D" parent="LapLogic/Checkpoints/Checkpoint13" index="0" unique_id=445533381]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 3.4868279, 0)
+shape = SubResource("BoxShape3D_guolr")
+
 [node name="RespawnPoint" parent="LapLogic/Checkpoints/Checkpoint13" index="1" unique_id=446360075]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -5.038536, 0)
 
@@ -879,24 +899,31 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -
 transform = Transform3D(-0.9999965, 0, -0.0026715547, 0, 1, 0, 0.0026715547, 0, -0.9999965, 11.257532, 59.297985, -34.058598)
 
 [node name="Checkpoint15" parent="LapLogic/Checkpoints" unique_id=1160213319 instance=ExtResource("10_d1fgb")]
-transform = Transform3D(-0.68700564, 0, -0.7266522, 0, 1, 0, 0.7266522, 0, -0.68700564, -21.076315, 55.496105, -26.245607)
+transform = Transform3D(-0.32958, 0, -0.9441278, 0, 1, 0, 0.9441278, 0, -0.32958, -18.821186, 55.496105, -25.458378)
 is_key_checkpoint = true
 is_split_path = true
 
 [node name="Checkpoint16" parent="LapLogic/Checkpoints" unique_id=1408930818 instance=ExtResource("10_d1fgb")]
-transform = Transform3D(0.5231395, 0, -0.8522471, 0, 1, 0, 0.8522471, 0, 0.5231395, -21.076315, 55.496105, 6.2324505)
+transform = Transform3D(0.54353297, 0, -0.83938783, 0, 1, 0, 0.83938783, 0, 0.54353297, -13.875673, 55.496105, 1.8124411)
 is_split_path = true
 
 [node name="Checkpoint17" parent="LapLogic/Checkpoints" unique_id=960968401 instance=ExtResource("10_d1fgb")]
-transform = Transform3D(0.5390369, 0, -0.13215213, 0, 0.555, 0, 0.13215213, 0, 0.5390369, 14.035431, 55.496105, 19.94709)
+transform = Transform3D(0.5390369, 0, -0.13215213, 0, 0.555, 0, 0.13215213, 0, 0.5390369, 14.035431, 62.51569, 19.94709)
 is_split_path = true
 
+[node name="CollisionShape3D" parent="LapLogic/Checkpoints/Checkpoint17" index="0" unique_id=445533381]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -7.6293945e-06, -4.197464, -11.111837)
+shape = SubResource("BoxShape3D_yree7")
+
 [node name="Checkpoint18" parent="LapLogic/Checkpoints" unique_id=552594245 instance=ExtResource("10_d1fgb")]
-transform = Transform3D(0.9958297, 0, 0.091232985, 0, 1, 0, -0.091232985, 0, 0.9958297, 58.32914, 55.496105, 23.403051)
+transform = Transform3D(0.9958297, 0, 0.091232985, 0, 1, 0, -0.091232985, 0, 0.9958297, 58.11005, 55.496105, 21.011646)
 
 [node name="Checkpoint19" parent="LapLogic/Checkpoints" unique_id=1718990923 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(0.9958297, 0, 0.091232985, 0, 1, 0, -0.091232985, 0, 0.9958297, 85.06388, 48.638447, 21.10187)
 is_key_checkpoint = true
+
+[node name="CollisionShape3D" parent="LapLogic/Checkpoints/Checkpoint19" index="0" unique_id=445533381]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0.34040272, 0)
 
 [node name="Checkpoint20" parent="LapLogic/Checkpoints" unique_id=1827487958 instance=ExtResource("10_d1fgb")]
 transform = Transform3D(0.6563959, 0, -0.75441676, 0, 1, 0, 0.75441676, 0, 0.6563959, 105.94874, 38.811146, 27.118872)
@@ -919,7 +946,7 @@ transform = Transform3D(-0.33169943, 0, 0.94338506, 0, 1, 0, -0.94338506, 0, -0.
 transform = Transform3D(-0.07236476, 0, 0.99737823, 0, 1, 0, -0.99737823, 0, -0.07236476, -33.641636, -3.8052635, 21.249622)
 
 [node name="Checkpoint26" parent="LapLogic/Checkpoints" unique_id=58346546 instance=ExtResource("10_d1fgb")]
-transform = Transform3D(0.433416, 0, 0.9011939, 0, 1, 0, -0.9011939, 0, 0.433416, -20.119701, -18.80819, -22.801825)
+transform = Transform3D(0.433416, 0, 0.9011939, 0, 1, 0, -0.9011939, 0, 0.433416, -20.119701, -22.602247, -22.801825)
 is_key_checkpoint = true
 
 [node name="CollisionShape3D" parent="LapLogic/Checkpoints/Checkpoint26" index="0" unique_id=445533381]

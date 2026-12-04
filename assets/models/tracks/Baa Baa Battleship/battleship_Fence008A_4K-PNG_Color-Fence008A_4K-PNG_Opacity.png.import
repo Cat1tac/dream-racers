@@ -2,14 +2,14 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7ohb4s1n8lt6"
+uid="uid://blcxcrder3nlc"
 path.s3tc="res://.godot/imported/battleship_Fence008A_4K-PNG_Color-Fence008A_4K-PNG_Opacity.png-74751c673ec759428ce2b33dfbcc6156.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "3ff1ba33937afb3754d6260289241660"
+"md5": "3c81b2cb067331927d0dbd9b63b880b6"
 }
 
 [deps]

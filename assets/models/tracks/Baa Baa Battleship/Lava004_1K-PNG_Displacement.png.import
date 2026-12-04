@@ -2,20 +2,17 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://viqoc8dspc02"
-path.s3tc="res://.godot/imported/battleship_Road015C_4K-JPG_Color.jpg-00fa7038cf7cfa2616e3803e14ee9247.s3tc.ctex"
+uid="uid://clcl21xxo3vgk"
+path.s3tc="res://.godot/imported/Lava004_1K-PNG_Displacement.png-dabab654a61958c39055a646bea67b38.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={
-"md5": "ea8662fa1e26841436f76f68dbf6bb1b"
-}
 
 [deps]
 
-source_file="res://assets/models/tracks/Baa Baa Battleship/battleship_Road015C_4K-JPG_Color.jpg"
-dest_files=["res://.godot/imported/battleship_Road015C_4K-JPG_Color.jpg-00fa7038cf7cfa2616e3803e14ee9247.s3tc.ctex"]
+source_file="res://assets/models/tracks/Baa Baa Battleship/Lava004_1K-PNG_Displacement.png"
+dest_files=["res://.godot/imported/Lava004_1K-PNG_Displacement.png-dabab654a61958c39055a646bea67b38.s3tc.ctex"]
 
 [params]
 

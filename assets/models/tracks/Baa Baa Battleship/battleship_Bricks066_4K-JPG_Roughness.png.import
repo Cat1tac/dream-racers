@@ -2,14 +2,14 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://de38ulpg8d68v"
+uid="uid://c4fnb67yka8vn"
 path.s3tc="res://.godot/imported/battleship_Bricks066_4K-JPG_Roughness.png-388aa22f78fe7c79ddc255ff8f5d6b23.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "d1e6b21d3bea7d05c710aa3e2755628a"
+"md5": "c3002e4abfdc3ef53fc3976abf9c724f"
 }
 
 [deps]

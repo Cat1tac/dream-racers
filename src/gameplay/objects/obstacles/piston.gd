@@ -21,6 +21,8 @@ enum STAGES {
 	RISE,
 }
 
+var colliding_with_array : Array[SpinHurtBox]
+
 var current_stage : STAGES = STAGES.RISE
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -70,23 +72,29 @@ func update_timer() -> void:
 		STAGES.RISE:
 			timer.start(rise_time + 1)
 
+func _physics_process(_delta: float) -> void:
+	if shape_cast_3d.is_colliding():
+		for i in shape_cast_3d.get_collision_count():
+			var area : SpinHurtBox = shape_cast_3d.get_collider(i)
+			if colliding_with_array.has(area):
+				continue
+			# make it so that if the player is to one side of the opponent, their collision box will not use a collision point that is on the opposite side. Instead it will default to 1 of the opposite sign
+			var collision_point := to_local(shape_cast_3d.get_collision_point(i)).normalized()
+			area.kart_sphere.apply_bounce_force(10, Vector3(collision_point.x, 0, collision_point.z))
+			
 func _on_slam_box_area_entered(area: Area3D) -> void:
 	if area is SpinHurtBox:
-		var kart : Kart_Sphere = area.kart_sphere
-		print("kart_y: " , area.global_position.y, "\nslam box y: ", slam_box.global_position.y)
-		if global_position != start_position:
-			kart.do_hit_effect(kart.HIT_BY.PISTON)
-		else:
-			shape_cast_3d.force_shapecast_update()
-			if shape_cast_3d.is_colliding():
-				for i in shape_cast_3d.get_collision_count():
-				# make it so that if the player is to one side of the opponent, their collision box will not use a collision point that is on the opposite side. Instead it will default to 1 of the opposite sign
-					var collision_point := to_local(shape_cast_3d.get_collision_point(i)).normalized()
-					print("area: " + str(to_local(area.global_position)))
-					#collision_point.x = 1 * signf(to_local(area.global_position).x)
-					kart.apply_bounce_force(10, Vector3(collision_point.x, 0, collision_point.z))
+		var kart : SpinHurtBox = area
+		colliding_with_array.append(kart)
+		kart.kart_sphere.do_hit_effect(kart.kart_sphere.HIT_BY.PISTON)
 			
 func _reset_tween() -> void:
 	if tween:
 		tween.kill()
 	tween = create_tween()
+
+func _on_slam_box_area_exited(area: Area3D) -> void:
+	if area is SpinHurtBox:
+		var kart : SpinHurtBox = area
+		await get_tree().create_timer(0.3).timeout
+		colliding_with_array.erase(kart)
