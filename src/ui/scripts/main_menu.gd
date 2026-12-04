@@ -7,6 +7,10 @@ extends UIState
 @onready var how_to_play_window: = preload("uid://cr8hhutactn1a")
 @onready var sfx: Node = %SFX
 
+@onready var race_dream_panel: Panel = %RaceDreamPanel
+@onready var info_dream_panel: Panel = %InfoDreamPanel
+@onready var exit_dream_panel: Panel = %ExitDreamPanel
+
 var accept_input : bool = true
 var tween : Tween
 
@@ -17,6 +21,10 @@ func _ready() -> void:
 	for button in find_children("*", "Button"):
 		button.focus_entered.connect(sfx.play_ui_up)
 		button.pressed.connect(sfx.play_ui_select)
+		
+		race_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+		info_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+		exit_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
 
 
 func _input(event: InputEvent) -> void:
@@ -28,15 +36,18 @@ func _input(event: InputEvent) -> void:
 	
 	for player : PlayerDefinition in GameManager.player_list:
 		if race_button.has_focus():
+			show_race_dream()
 			if event.is_action_pressed(player.controls.actions["forward"]):
 				race_button.pressed.emit()
 		
 		if info_button.has_focus():
+			show_info_dream()
 			if event.is_action_pressed(player.controls.actions["forward"]):
 				info_button.pressed.emit()
 				GameManager.load_into_path(info_menu_uid, 1)
 			
 		if exit_button.has_focus():
+			show_exit_dream()
 			if event.is_action_pressed(player.controls.actions["forward"]):
 				exit_button.pressed.emit()
 				get_tree().quit()
@@ -44,6 +55,32 @@ func _input(event: InputEvent) -> void:
 		if Input.is_action_just_pressed(player.controls.actions["leave"]):
 			GameManager.remove_player(player)
 
+#region Dream Panels
+func show_race_dream() -> void:
+	_reset_tween()
+	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)
+	tween.tween_property(race_dream_panel, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.3)
+	
+	info_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+	exit_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+
+func show_info_dream() -> void:
+	_reset_tween()
+	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)
+	tween.tween_property(info_dream_panel, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.3)
+	
+	race_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+	exit_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+
+func show_exit_dream() -> void:
+	_reset_tween()
+	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)
+	tween.tween_property(exit_dream_panel, "modulate", Color(1.0, 1.0, 1.0, 1.0), 0.3)
+	
+	info_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+	race_dream_panel.modulate = Color(1.0, 1.0, 1.0, 0.0)
+
+#endregion
 
 func _button_focus_tween(button : Button) -> void:
 	_reset_tween()

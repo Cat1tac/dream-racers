@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://buqdt7lch34oc"]
 
 [ext_resource type="PackedScene" uid="uid://byllamuj5kk5i" path="res://src/ui/components/info menu/info_screen.tscn" id="1_ii5m8"]
-[ext_resource type="Texture2D" uid="uid://1ej7nguurprq" path="res://assets/ui/ui/Graphic.png" id="2_lp74i"]
 [ext_resource type="Script" uid="uid://b2bm86x6xi160" path="res://src/ui/scripts/info menu/controls_screen.gd" id="2_tankw"]
 [ext_resource type="Texture2D" uid="uid://bjykkvwgaxsc" path="res://assets/textures/stickers/nyxsticker.png" id="3_y46en"]
-[ext_resource type="Texture2D" uid="uid://cc8ck4keppajc" path="res://icon.svg" id="4_eii3s"]
+[ext_resource type="Texture2D" uid="uid://baxxxdlnhr6qg" path="res://assets/ui/ui/ControllerGraphic.svg" id="4_y46en"]
+[ext_resource type="Texture2D" uid="uid://bxmk5rq1v1c8s" path="res://assets/ui/ui/KeyboardGraphic.svg" id="5_oxmgd"]
 
 [node name="ControlScreen" unique_id=1631472116 instance=ExtResource("1_ii5m8")]
 script = ExtResource("2_tankw")
@@ -62,17 +62,18 @@ theme_override_constants/margin_bottom = 100
 
 [node name="ControllerControls" type="TextureRect" parent="VBoxContainer/MediaPanel/ControlsMargin" index="0" unique_id=1574454527]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
-texture = ExtResource("2_lp74i")
+texture = ExtResource("4_y46en")
 expand_mode = 4
-stretch_mode = 4
+stretch_mode = 3
 
 [node name="KeyboardControls" type="TextureRect" parent="VBoxContainer/MediaPanel/ControlsMargin" index="1" unique_id=1454290450]
 unique_name_in_owner = true
-visible = false
 layout_mode = 2
-texture = ExtResource("4_eii3s")
+texture = ExtResource("5_oxmgd")
 expand_mode = 4
+stretch_mode = 5
 
 [node name="DescriptionPanel" parent="VBoxContainer" index="1" unique_id=1031682619]
 visible = false

@@ -45,6 +45,7 @@ func _input(event: InputEvent) -> void:
 			
 			current_state = State.MAIN_MENU
 			main_menu.set_initial_focus(race_button)
+			main_menu.show_race_dream()
 		
 		elif event.is_action_pressed(player.controls.actions["backwards"]) and current_state == State.MAIN_MENU:
 			main_menu.transition_to_state(title_screen)

@@ -26,34 +26,48 @@ func _set_overview_text() -> void:
 	body.text = "∘₊✦--- Creator & Team Lead ---✦₊∘
 				Wayne Powell
 				
+				
 				✦--- Producer ---✦
 				Jason Do
+				
 				
 				</> Programmers </>
 				Wayne Powell, Jason Do, Robyn Mwakamui,
 				Liam M
 				
+				
 				•┈••✦ Artists ✦••┈•
-				Kumar, Clark, Krystal, Steven, Steve, Jason Rosen, Vi
-				& Wayne
+				Kumar, Clark, Krystal Perez, Steven, Jason Rosen, Vi
+				
 				
 				♫♪* Sound *♪♬
-				Gaston, Adam Mesbahi, Hunter, Nevin, Cole, Steve, Emily
+				Gaston, Adam Mesbahi, Hunter,
+				Nevin \"Hooded Edge\", Cole, Steve, Emily
 				"
 
 func _set_programming_text() -> void:
 	header.text = "Programming Team"
 	body.text = "Wayne Powell – Lead Programmer
-				(John Programmer)
+				(Overall)
+				
 				
 				Jason Do – UI Programmer
 				(Main Menu, Placement System, Info Menus)
 				
+				
 				Robyn Mwakamui - Systems/CPU Programmer
 				(CPUs, Obstacles, Checkpoints)
 				
+				
 				Liam M - Programmer
 				(Stats Menu, Additional Speeds)
+				
+				
+				
+				
+				
+				
+				If you read this, you are cool :)
 				"
 
 func _set_art_text() -> void:
@@ -61,15 +75,20 @@ func _set_art_text() -> void:
 	body.text = "Kumar - 2D Artist & 3D Modeler
 				(Character Textures & Models)
 				
+				
 				Clark - 2D Artist
 				(Concept Art, Icons, Key Art, Stickers) 
 				
-				Krystal - 2D UI Artist
-				(Logo, HUD, Menu UI, Stickers)
+				
+				Krystal Perez - UI/HUD Designer
+				(Logo, HUD, Menu UI, Stickers, Clouds)
+				
+				
+				Vi - 3D Modeler
+				
 				
 				Steven - Background Artist
-				
-				Steve
+				(Main Menu Sky Background)
 				"
 
 func _set_sound_text() -> void:
@@ -85,12 +104,15 @@ func _set_sound_text() -> void:
 				(Baa Baa Battleship)
 				
 				--- SFX ---
-				Nevin - In-Game Sound Designer
+				Nevin \"Hooded Edge\" - In-Game SFX Designer
+				(Kart, Interactables, Techniques)
 				
-				Cole - UI Sound Designer
+				Cole - UI SFX Designer
 				
-				Steve - UI Sound Designer
+				Steve - UI SFX Designer
+				(UI Navigation)
 				
-				Emily - SFX
+				Emily - Misc. SFX
+				(Countdown)
 				"
 #endregion

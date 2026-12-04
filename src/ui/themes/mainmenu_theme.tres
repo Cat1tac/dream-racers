@@ -4,12 +4,21 @@
 [ext_resource type="Texture2D" uid="uid://bbwy1243tnie6" path="res://assets/ui/main menu/base images/cloudbutton.PNG" id="1_f55i1"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_chrih"]
-content_margin_left = 200.0
-content_margin_right = 200.0
+content_margin_left = 75.0
+content_margin_right = 75.0
 texture = ExtResource("1_f55i1")
 expand_margin_top = 75.0
 expand_margin_bottom = 75.0
 region_rect = Rect2(48, 113, 1404, 822)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_tqyv2"]
+load_path = "res://.godot/imported/cloudbutton.PNG-d48553055c05cbd614c5c44d1f331597.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_f55i1"]
+texture = SubResource("CompressedTexture2D_tqyv2")
+expand_margin_left = 95.0
+expand_margin_right = 95.0
+modulate_color = Color(1, 0.6204696, 0.85218585, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bblcq"]
 bg_color = Color(0, 0, 0, 0.5294118)
@@ -70,6 +79,7 @@ DescriptionBody/base_type = &"Label"
 DescriptionBody/font_sizes/font_size = 36
 DescriptionHeader/base_type = &"Label"
 DescriptionHeader/font_sizes/font_size = 48
+Panel/styles/panel = SubResource("StyleBoxTexture_f55i1")
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_bblcq")
 TabContainer/constants/outline_size = 4
 TabContainer/font_sizes/font_size = 40
