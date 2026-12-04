@@ -30,7 +30,7 @@ func _process(_delta: float) -> void:
 		var placement_index : int = scores_array.find(score) + players_finished
 		Events.on_placement_update.emit(player.id, placement_index)
 	scores_array.clear()
-	print("live placement")
+	#print("live placement")
 
 ## on race completion, players will be sorted by completion time
 func _sort_by_time() -> void:
