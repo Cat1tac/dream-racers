@@ -26,6 +26,7 @@ enum State {
 	TRACK_SELECT,
 	}
 
+	
 # TODO set & auto detect what UI state is active based on which is visible
 func _ready() -> void:
 	_default_music_bus_fx()
@@ -34,6 +35,7 @@ func _ready() -> void:
 	if title_screen.visible:
 		current_state = State.TITLE_SCREEN
 		main_menu.set_initial_focus(race_button)
+	
 
 func _input(event: InputEvent) -> void:
 	for player : PlayerDefinition in GameManager.player_list:

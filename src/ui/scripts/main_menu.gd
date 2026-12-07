@@ -42,13 +42,13 @@ func _input(event: InputEvent) -> void:
 		
 		if info_button.has_focus():
 			show_info_dream()
-			if event.is_action_pressed(player.controls.actions["forward"]):
+			if event.is_action_pressed(player.controls.actions["forward"]) or event.is_action_pressed("ui_accept"):
 				info_button.pressed.emit()
 				GameManager.load_into_path(info_menu_uid, 1)
 			
 		if exit_button.has_focus():
 			show_exit_dream()
-			if event.is_action_pressed(player.controls.actions["forward"]):
+			if event.is_action_pressed(player.controls.actions["forward"]) or event.is_action_pressed("ui_accept"):
 				exit_button.pressed.emit()
 				get_tree().quit()
 		

@@ -124,10 +124,6 @@ shader_parameter/cloud_thickness = 20.61600097600012
 subdivide_width = 100
 subdivide_depth = 100
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_expqt"]
-subdivide_width = 500
-subdivide_depth = 500
-
 [sub_resource type="Gradient" id="Gradient_1hjx5"]
 offsets = PackedFloat32Array(0, 0.74375)
 colors = PackedColorArray(0.9967044, 0.0007190734, 0.98008484, 1, 0, 1, 0.116666794, 1)
@@ -190,6 +186,9 @@ adjustment_enabled = true
 adjustment_brightness = 1.19
 adjustment_contrast = 1.25
 adjustment_saturation = 1.34
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3806y"]
+size = Vector3(16.76, 1, 15.9)
 
 [node name="Baa Baa Battleship" type="Node3D" unique_id=669950304 node_paths=PackedStringArray("player_spawners", "lap_logic")]
 script = ExtResource("1_hgstr")
@@ -603,14 +602,14 @@ transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
 shape = SubResource("CylinderShape3D_jode2")
 
 [node name="cpuArea37" parent="LapLogic/CPUPath" unique_id=1383810810 instance=ExtResource("6_5bsj2")]
-transform = Transform3D(-0.9995923, -0.026461186, -0.010753661, -0.026605245, 0.9995551, 0.013481488, 0.01039198, 0.013762088, -0.9998512, -250.07439, 56.91694, -104.92411)
+transform = Transform3D(-0.9995923, -0.026461186, -0.010753661, -0.026605245, 0.9995551, 0.013481488, 0.01039198, 0.013762088, -0.9998512, -277.98322, 56.174114, -104.633965)
 
 [node name="CollisionShape3D" parent="LapLogic/CPUPath/cpuArea37" index="0" unique_id=1827679746]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 1.1875628, 5.0931703e-10, 11.078028)
 shape = SubResource("CylinderShape3D_jode2")
 
 [node name="cpuArea38" parent="LapLogic/CPUPath" unique_id=917423163 instance=ExtResource("6_5bsj2")]
-transform = Transform3D(-0.9995923, -0.026461186, -0.010753661, -0.026605245, 0.9995551, 0.013481488, 0.01039198, 0.013762088, -0.9998512, -250.2523, 56.35742, -64.62805)
+transform = Transform3D(-0.9995923, -0.026461186, -0.010753661, -0.026605245, 0.9995551, 0.013481488, 0.01039198, 0.013762088, -0.9998512, -279.3056, 55.584133, -64.326004)
 
 [node name="CollisionShape3D" parent="LapLogic/CPUPath/cpuArea38" index="0" unique_id=1827679746]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
@@ -939,13 +938,6 @@ transform = Transform3D(5000, 0, 0, 0, 500, 0, 0, 0, 5000, -98.5885, -32.760906,
 layers = 2
 material_override = SubResource("ShaderMaterial_5bsj2")
 mesh = SubResource("PlaneMesh_uujsa")
-
-[node name="Flame Bed" type="MeshInstance3D" parent="Effects" unique_id=1075454595]
-transform = Transform3D(118.775, 0, 0, 0, 75, 0, 0, 0, 134.795, 16.053, -10.430342, -225.33083)
-visible = false
-material_override = SubResource("ShaderMaterial_hvvfl")
-cast_shadow = 0
-mesh = SubResource("PlaneMesh_expqt")
 
 [node name="Lighting" type="Node" parent="." unique_id=665852205]
 
@@ -1925,6 +1917,10 @@ omni_shadow_mode = 0
 [node name="OutOfBounds" parent="Out of Bounds" unique_id=2017124765 instance=ExtResource("14_s6wkr")]
 transform = Transform3D(47.005, 0, 0, 0, 47.005, 0, 0, 0, 47.005, 0, -47.543003, 0)
 
+[node name="CollisionShape3D" parent="Out of Bounds/OutOfBounds" index="0" unique_id=1150197033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.077168, 0.3369529, -2.2527742)
+shape = SubResource("BoxShape3D_3806y")
+
 [node name="MusicHolder" parent="." unique_id=601645172 instance=ExtResource("15_uot37")]
 
 [node name="Loop" parent="MusicHolder" index="1" unique_id=1654185185]
@@ -1964,4 +1960,5 @@ parameters/looping = true
 [editable path="Obstacles/Burners/Burner4/burner"]
 [editable path="Obstacles/Burners/Burner5"]
 [editable path="Obstacles/Burners/Burner5/burner"]
+[editable path="Out of Bounds/OutOfBounds"]
 [editable path="MusicHolder"]

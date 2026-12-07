@@ -26,19 +26,15 @@ func _set_overview_text() -> void:
 	body.text = "∘₊✦--- Creator & Team Lead ---✦₊∘
 				Wayne Powell
 				
-				
 				✦--- Producer ---✦
 				Jason Do
-				
 				
 				</> Programmers </>
 				Wayne Powell, Jason Do, Robyn Mwakamui,
 				Liam M
 				
-				
 				•┈••✦ Artists ✦••┈•
 				Kumar, Clark, Krystal Perez, Steven, Jason Rosen, Vi
-				
 				
 				♫♪* Sound *♪♬
 				Gaston, Adam Mesbahi, Hunter,
@@ -50,42 +46,27 @@ func _set_programming_text() -> void:
 	body.text = "Wayne Powell – Lead Programmer
 				(Overall)
 				
-				
 				Jason Do – UI Programmer
 				(Main Menu, Placement System, Info Menus)
-				
 				
 				Robyn Mwakamui - Systems/CPU Programmer
 				(CPUs, Obstacles, Checkpoints)
 				
-				
 				Liam M - Programmer
-				(Stats Menu, Additional Speeds)
-				
-				
-				
-				
-				
-				
-				If you read this, you are cool :)
-				"
+				(Stats Menu, Additional Speeds)"
 
 func _set_art_text() -> void:
 	header.text = "Art Team"
 	body.text = "Kumar - 2D Artist & 3D Modeler
 				(Character Textures & Models)
 				
-				
-				Clark - 2D Artist
+				Clark Fulgham - 2D Artist
 				(Concept Art, Icons, Key Art, Stickers) 
-				
 				
 				Krystal Perez - UI/HUD Designer
 				(Logo, HUD, Menu UI, Stickers, Clouds)
 				
-				
 				Vi - 3D Modeler
-				
 				
 				Steven - Background Artist
 				(Main Menu Sky Background)

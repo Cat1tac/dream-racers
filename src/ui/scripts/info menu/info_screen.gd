@@ -13,7 +13,7 @@ func _ready() -> void:
 	_enter_animation()
 	get_node("%Button").grab_focus()
 
-func _input(event: InputEvent) -> void:
+func _input(_event: InputEvent) -> void:
 	for player : PlayerDefinition in GameManager.player_list:
 		if player.is_cpu:
 			return

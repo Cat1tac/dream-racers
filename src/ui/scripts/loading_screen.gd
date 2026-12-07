@@ -1,4 +1,4 @@
-extends Control
+class_name LoadingScreen extends Control
 
 signal loading_screen_ready
 ## emit when loading screen gone to instantiate ui and start cutscene

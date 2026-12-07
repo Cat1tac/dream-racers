@@ -63,6 +63,12 @@ func _init() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	load_keyboard_controls()
 
+func _ready() -> void:
+	get_tree().node_removed.connect(_node_removed)
+
+func _node_removed(node : Node) -> void:
+	print("Node exiting tree: ", node.name)
+	
 ## Will be used to read player input and see if another player has joined the game
 func _input(event: InputEvent) -> void:
 	if players_connected == 4:
@@ -207,8 +213,8 @@ func load_into_path(path : NodePath, screen_type : int) -> void:
 	is_loading = true
 	set_path_to_load(path)
 	
-	var new_loading_layer = loading_layer.instantiate()
-	var loading_screen : Control = new_loading_layer.get_child(0)
+	var new_loading_layer := loading_layer.instantiate()
+	var loading_screen : LoadingScreen = new_loading_layer.get_child(0)
 	loading_screen.set_loading_screen_type(screen_type)
 	add_child(new_loading_layer)
 	
@@ -227,7 +233,7 @@ func start_load(path: NodePath) -> void:
 
 func _finish_loading() -> void:
 	var new_packed_scene: PackedScene = ResourceLoader.load_threaded_get(path_to_load)
-	var new_scene = new_packed_scene.instantiate()
+	var new_scene := new_packed_scene.instantiate()
 	load_finished.emit()
 	
 	# adds new the new scene and gets rid of old one
@@ -236,5 +242,5 @@ func _finish_loading() -> void:
 	get_tree().current_scene = new_scene
 #endregion
 
-func change_current_speed(ammount:int):
+func change_current_speed(ammount:int) -> void:
 	current_speed = wrapi(current_speed + ammount, 0, len(speeds))

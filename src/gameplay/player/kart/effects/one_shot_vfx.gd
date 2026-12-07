@@ -8,10 +8,7 @@ func _ready() -> void:
 			particles.append(child)
 
 func _process(_delta: float) -> void:
-	for effect in particles:
-		await effect.finished
-		particles.erase(effect)
-		effect.queue_free()
+	
 	if get_child_count() == 0:
 		queue_free()
 
@@ -20,3 +17,8 @@ func play_vfx(point : Vector3) -> void:
 	global_position = point
 	for effect in particles:
 		effect.emitting = true
+		
+	for effect in particles:
+		await effect.finished
+		particles.erase(effect)
+		effect.queue_free()

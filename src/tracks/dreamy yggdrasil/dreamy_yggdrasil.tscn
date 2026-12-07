@@ -490,7 +490,6 @@ size = Vector3(0.155, 9.95998, 15.38)
 script = ExtResource("1_ldwis")
 player_spawners = [NodePath("P1 Spawn"), NodePath("P2 Spawn"), NodePath("P3 Spawn"), NodePath("P4 Spawn")]
 lap_logic = NodePath("LapLogic")
-lap_count = 1
 willCountdown = true
 
 [node name="Lighting" type="Node" parent="." unique_id=1242540067]
