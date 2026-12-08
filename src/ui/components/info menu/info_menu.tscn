@@ -175,3 +175,4 @@ volume_db = -2.0
 pitch_scale = 0.83
 autoplay = true
 bus = &"Music"
+parameters/looping = true

@@ -34,7 +34,7 @@ func toggle_stats() -> void:
 	
 func set_stats(character_stats : Stats) -> void:
 	var duration:float = 0.1
-	var new_stats = [(character_stats.speed + 1)/2,
+	var new_stats := [(character_stats.speed + 1)/2,
 				(character_stats.acceleration + 1)/2,
 				((character_stats.max_steering_angle_fast + character_stats.max_steering_angle_slow)/2 + 1)/2,
 				(character_stats.weight + 1)/2,

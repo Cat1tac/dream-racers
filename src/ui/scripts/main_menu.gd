@@ -4,7 +4,6 @@ extends UIState
 @onready var info_button: Button = %InfoButton
 @onready var exit_button: Button = %ExitButton
 @onready var info_menu_uid: String = "uid://dp6d5y1bceddg"
-@onready var how_to_play_window: = preload("uid://cr8hhutactn1a")
 @onready var sfx: Node = %SFX
 
 @onready var race_dream_panel: Panel = %RaceDreamPanel
@@ -97,7 +96,7 @@ func _toggle_main_menu_input(how_to_play_open : bool) -> void:
 	info_button.disabled = !how_to_play_open
 	exit_button.disabled = !how_to_play_open
 
-func _reset_tween():
+func _reset_tween() -> void:
 	if tween:
 		tween.kill()
 	tween = create_tween()

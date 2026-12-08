@@ -1,5 +1,4 @@
 extends UIState
-#TODO when first going into character select screen make the game show the character being hovered over initially
 @export var character_buttons : Array[CharacterButton]
 @export var character_views : Array[CharacterView]
 @onready var next_button: NavButton = $NextButtonMargin/NextButton

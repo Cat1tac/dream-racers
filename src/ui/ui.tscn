@@ -6,7 +6,6 @@
 [ext_resource type="Script" uid="uid://cp1d4g0ts4gle" path="res://src/ui/scripts/main_menu.gd" id="2_8wxmc"]
 [ext_resource type="Texture2D" uid="uid://dfnx0uwraggs8" path="res://assets/ui/logos/logo1.png" id="3_d1hbf"]
 [ext_resource type="Script" uid="uid://cvt0e2rfrgy70" path="res://src/ui/scripts/character_select.gd" id="4_7abqo"]
-[ext_resource type="PackedScene" uid="uid://b7iut7u3n03vi" path="res://src/gameplay/player/character/seraphim.tscn" id="5_1kq2p"]
 [ext_resource type="PackedScene" uid="uid://boc2lxjb0h4fk" path="res://src/ui/components/main menu/character_button.tscn" id="6_1kq2p"]
 [ext_resource type="PackedScene" uid="uid://dmgpxiaj15x20" path="res://src/ui/components/main menu/back_button.tscn" id="6_2auc3"]
 [ext_resource type="Texture2D" uid="uid://b6kddgbl40e0c" path="res://assets/ui/main menu/race_menu.png" id="6_3hone"]
@@ -17,7 +16,6 @@
 [ext_resource type="PackedScene" uid="uid://c7hrqc4lwuvyo" path="res://src/ui/MenuBackgrounds.tscn" id="7_gucsq"]
 [ext_resource type="Texture2D" uid="uid://6jwe5nn3qfmt" path="res://assets/ui/main menu/info_menu.png" id="7_tqyv2"]
 [ext_resource type="Texture2D" uid="uid://cyrwh44fd8r5t" path="res://assets/ui/main menu/exit_menu.png" id="8_5esps"]
-[ext_resource type="PackedScene" uid="uid://bxn0ntd0iqflh" path="res://src/gameplay/player/character/nyx.tscn" id="8_5kva4"]
 [ext_resource type="Shader" uid="uid://cmy3tvafck7h0" path="res://src/shaders/changeGradientColor.gdshader" id="8_6s7ef"]
 [ext_resource type="Texture2D" uid="uid://2y5mfmko4n1q" path="res://assets/ui/main menu/chambo_menu.png" id="8_pah4f"]
 [ext_resource type="Script" uid="uid://du4i8k5okij7w" path="res://src/ui/scripts/main menu/character_view.gd" id="9_5kva4"]
@@ -27,7 +25,6 @@
 [ext_resource type="Texture2D" uid="uid://bhxa25h4gc0p0" path="res://assets/ui/main menu/gradients/bg_noise_tex.tres" id="11_1kq2p"]
 [ext_resource type="PackedScene" uid="uid://dkisc0g5e2d7t" path="res://src/ui/components/main menu/track_button.tscn" id="11_gq7f2"]
 [ext_resource type="Texture2D" uid="uid://5c7g1b2beiti" path="res://assets/ui/main menu/gradients/sunset_gradient.tres" id="12_5kva4"]
-[ext_resource type="PackedScene" uid="uid://b4jxtlyw5rb8o" path="res://src/gameplay/player/character/chambo.tscn" id="12_f2dn1"]
 [ext_resource type="Texture2D" uid="uid://cwx2m4gn17vf5" path="res://assets/ui/main menu/gradients/clouds_night_gradient.tres" id="13_2auc3"]
 [ext_resource type="Texture2D" uid="uid://d4fc7uh24338m" path="res://assets/ui/main menu/gradients/cloud_twilight_gradient.tres" id="14_ba7qp"]
 [ext_resource type="Texture2D" uid="uid://07uowprv713g" path="res://assets/ui/main menu/gradients/cloud_noise_tex.tres" id="15_tlfe1"]
@@ -4354,7 +4351,6 @@ theme_override_constants/margin_top = 6
 
 [node name="BackButton" parent="UILayer/CharacterSelect/BackButtonMargin" unique_id=1394668878 instance=ExtResource("6_2auc3")]
 layout_mode = 2
-offscreen_vector_ratio = Vector2(0, -1.2)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="UILayer/CharacterSelect" unique_id=674948339]
 layout_mode = 1
@@ -4392,7 +4388,7 @@ theme_override_constants/separation = 131
 
 [node name="CharFrame1" parent="UILayer/CharacterSelect/VBoxContainer/CharacterPortraitMargin/CharacterPortraitHBox" unique_id=1964031069 instance=ExtResource("6_1kq2p")]
 layout_mode = 2
-character_model = ExtResource("5_1kq2p")
+character_uid = "uid://b7iut7u3n03vi"
 character_enum = 1
 nametag_name = "Seraphim"
 
@@ -4416,7 +4412,7 @@ texture = ExtResource("17_5esps")
 [node name="CharFrame2" parent="UILayer/CharacterSelect/VBoxContainer/CharacterPortraitMargin/CharacterPortraitHBox" unique_id=1918381952 instance=ExtResource("6_1kq2p")]
 layout_mode = 2
 offset_transform_enabled = true
-character_model = ExtResource("8_5kva4")
+character_uid = "uid://bxn0ntd0iqflh"
 character_enum = 2
 nametag_name = "Nyx"
 
@@ -4438,7 +4434,7 @@ texture = ExtResource("19_d3cge")
 
 [node name="CharFrame3" parent="UILayer/CharacterSelect/VBoxContainer/CharacterPortraitMargin/CharacterPortraitHBox" unique_id=1116421373 instance=ExtResource("6_1kq2p")]
 layout_mode = 2
-character_model = ExtResource("12_f2dn1")
+character_uid = "uid://b4jxtlyw5rb8o"
 character_enum = 3
 nametag_name = "Chambo"
 
@@ -5057,7 +5053,7 @@ layout_mode = 2
 size_flags_horizontal = 1
 size_flags_vertical = 1
 stretch_mode = 5
-offscreen_vector_ratio = Vector2(3, 0)
+offscreen_vector_ratio = Vector2(-5, 0)
 
 [node name="PromptMargin" type="MarginContainer" parent="UILayer/CharacterSelect" unique_id=149968529]
 modulate = Color(1, 1, 1, 0)
@@ -5100,10 +5096,10 @@ size_flags_vertical = 3
 mouse_filter = 2
 theme = ExtResource("1_jlntk")
 script = ExtResource("6_gucsq")
-track_names = Array[String](["dreamy yggdrasil", "baa baa battleship", "NA", "NA"])
-track_images = Array[Texture]([ExtResource("19_7nkoj"), ExtResource("20_2x7qr"), null, null])
+track_names = Array[String](["Dreamy Yggdrasil", "Baa Baa Battleship"])
+track_images = Array[Texture]([ExtResource("19_7nkoj"), ExtResource("20_2x7qr")])
 speed_names = Array[String](["Sleepwalk", "Night Chase"])
-speed_colors = Array[Color]([Color(0.23934636, 0.62674135, 0.9124947, 1), Color(0.63349044, 0.30063316, 0.7675375, 1)])
+speed_colors = Array[Color]([Color(0.04150001, 0.42260817, 0.83, 1), Color(0.4103998, 0.11399999, 0.57, 1)])
 ui_root = NodePath("../..")
 transition_animations = NodePath("TrackSelectAnimations")
 previous_state = NodePath("../CharacterSelect")
@@ -5283,7 +5279,7 @@ layout_mode = 2
 size_flags_horizontal = 1
 size_flags_vertical = 1
 stretch_mode = 5
-offscreen_vector_ratio = Vector2(3, 0)
+offscreen_vector_ratio = Vector2(-5, 0)
 
 [node name="PromptMargin" type="MarginContainer" parent="UILayer/TrackSelect" unique_id=750966226]
 modulate = Color(1, 1, 1, 0)
@@ -5360,8 +5356,8 @@ unique_name_in_owner = true
 [connection signal="pressed" from="UILayer/TrackSelect/BackButtonMargin/BackButton" to="UILayer/TrackSelect" method="_back_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon1/TrackButton" to="UILayer/TrackSelect" method="_track_1_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon2/TrackButton" to="UILayer/TrackSelect" method="_track_2_button_pressed"]
-[connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_on_track_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_track_3_button_pressed"]
+[connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon3/TrackButton" to="UILayer/TrackSelect" method="_on_track_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/VBoxContainer/TrackViewMargin/TrackViewHBox/TrackIcon4/TrackButton" to="UILayer/TrackSelect" method="_track_4_button_pressed"]
 [connection signal="pressed" from="UILayer/TrackSelect/NextButtonMargin/NextButton" to="." method="_track_next_button_pressed"]
 

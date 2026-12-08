@@ -27,7 +27,8 @@ func _ready() -> void:
 	self.visibility_changed.connect(_show_back_button)
 	
 	if GameManager.current_track == GameManager.SelectedTrack.NONE:
-		next_button.exit()
+		pass
+		#next_button.exit()
 	
 	for button in find_children("TrackButton", "Button"):
 		button.focus_entered.connect(sfx.play_ui_up)

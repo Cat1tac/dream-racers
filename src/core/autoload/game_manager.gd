@@ -62,12 +62,6 @@ var current_speed: speeds = speeds.Sleepwalk
 func _init() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	load_keyboard_controls()
-
-func _ready() -> void:
-	get_tree().node_removed.connect(_node_removed)
-
-func _node_removed(node : Node) -> void:
-	print("Node exiting tree: ", node.name)
 	
 ## Will be used to read player input and see if another player has joined the game
 func _input(event: InputEvent) -> void:
@@ -237,10 +231,24 @@ func _finish_loading() -> void:
 	load_finished.emit()
 	
 	# adds new the new scene and gets rid of old one
-	get_tree().root.add_child(new_scene)
+	#get_tree().root.add_child(new_scene)
+	#_debug_free_children(get_tree().current_scene, get_tree().current_scene)
 	get_tree().current_scene.queue_free()
-	get_tree().current_scene = new_scene
+	#get_tree().current_scene = new_scene
+	get_tree().change_scene_to_node(new_scene)
 #endregion
 
 func change_current_speed(ammount:int) -> void:
 	current_speed = wrapi(current_speed + ammount, 0, len(speeds))
+
+func _debug_free_children(node : Node, root : Node) -> void:
+	while node.get_child_count() > 0:
+		_debug_free_children(node.get_child(node.get_child_count() - 1), root)
+	#if root == node:
+		#return
+	var child_name := node.name
+	var before := Performance.get_monitor(Performance.OBJECT_COUNT)
+	node.free()
+	var after := Performance.get_monitor(Performance.OBJECT_COUNT)
+	# Expect count to drop by at least 1; if it stays the same or increases, check this child
+	print(child_name, " -> delta: ", after - before)

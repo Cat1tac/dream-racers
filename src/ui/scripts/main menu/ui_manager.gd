@@ -126,6 +126,8 @@ func _process(delta: float) -> void:
 		set_process_input(true)
 	
 	music_time += delta
+	if !is_instance_valid(main_music):
+		return
 	if main_music.get_playback_position() >= music_stage_end:
 		print("Audio: Loop End Passed")
 		music_time = 0

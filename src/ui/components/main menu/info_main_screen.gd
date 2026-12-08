@@ -13,10 +13,10 @@ var last_focus : Control
 
 @onready var root: Node = $".."
 # SCREENS
-@onready var controls_screen : PackedScene = preload("uid://buqdt7lch34oc")
-@onready var techniques_screen : PackedScene = preload("uid://co2fqii1ymis7")
-@onready var interactables_screen : PackedScene = preload("uid://cregn2by6jp8h")
-@onready var credits_screen : PackedScene = preload("uid://cmbvotuw1fwyx")
+var controls_screen : PackedScene = load("uid://buqdt7lch34oc")
+var techniques_screen : PackedScene = load("uid://co2fqii1ymis7")
+var interactables_screen : PackedScene = load("uid://cregn2by6jp8h")
+var credits_screen : PackedScene = load("uid://cmbvotuw1fwyx")
 
 func _ready() -> void:
 	controls_button.grab_focus()
